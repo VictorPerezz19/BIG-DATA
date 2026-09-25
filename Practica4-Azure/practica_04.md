@@ -10,7 +10,7 @@
 He utilizado la calculadora de precios de Azure para estimar los costes de la máquina virtual (Standard_B2s), el disco (Standard SSD 32 GiB) y la IP Pública.
 
 ### Cálculos de los tres escenarios (72 horas máximo):
-*Nota: Coste 72 h = Coste mensual × 72 / 730*
+Coste 72 h = Coste mensual × 72 / 730*
 
 | Escenario | Horas de cómputo | Coste cómputo | Coste disco (72 h) | Coste IP (72 h) | Total estimado |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -18,7 +18,6 @@ He utilizado la calculadora de precios de Azure para estimar los costes de la m�
 | B. VM con apagado automático nocturno (≈ 12 h/día) | 36 | 1,65 US$ | 0,25 US$ | 0,36 US$ | 2,26 US$ |
 | C. VM encendida solo 8 h en total | 8 | 0,37 US$ | 0,25 US$ | 0,36 US$ | 0,98 US$ |
 
-> 📸 **CAPTURA 1:** Haz una captura de pantalla de la estimación guardada o exportada en el Pricing Calculator.
 > ![Estimación de costes](img/captura-1a-estimacion-vm.png)
 > ![Estimación de costes](img/captura-1b-estimacion-disco.png)
 > ![Estimación de costes](img/captura-1c-estimacion-ip.png)
@@ -33,7 +32,6 @@ He utilizado la calculadora de precios de Azure para estimar los costes de la m�
 
 Se ha creado el Resource Group `rg-practica04-vm-alumno17` en la región `Spain Center` con las etiquetas solicitadas.
 
-> 📸 **CAPTURA 2:** Haz una captura de pantalla en el portal de Azure mostrando tu Resource Group recién creado donde se vean claramente las etiquetas (Tags) aplicadas.
 > ![Resource Group y Tags](img/captura-2-rg-etiquetas.png)
 
 ---
@@ -44,7 +42,6 @@ Se ha configurado un Budget a nivel de Resource Group basado en el importe del E
 
 * **Importe del Budget configurado:** 3 USD
 
-> 📸 **CAPTURA 3:** Haz una captura de pantalla de la configuración final de tu Budget donde se vean las condiciones de alerta (50%, 80%, 100% Actual y 100% Forecasted).
 > ![Configuración del Budget](img/captura-3-budget-alertas.png)
 
 **Predicción para el Día 2:**
@@ -61,7 +58,6 @@ Sí, la alerta Forecasted (Previsión) probablemente será la primera en activar
 | Precio por hora según tu estimación | 0,045 USD/hr (Estimación original B2s) |
 | Fecha y hora de creación | 22/09/2026, 20:28 |
 
-> 📸 **CAPTURA 4:** Haz una captura de pantalla de la pestaña "Review + create" antes de darle a crear, donde se vea el precio por hora y la validación superada.
 > ![Review and Create VM](img/captura-4-vm-review-create.png)
 
 ---
@@ -77,7 +73,7 @@ Sí, la alerta Forecasted (Previsión) probablemente será la primera en activar
 | vm-practica04-alumno17-nsg | Network security group | Sí | No | 
 | vnet-spaincentral-1 | Virtual network | Sí | No |
 
-> 📸 **CAPTURA 5:** ![alt text](img/captura-5-recursos-etiquetados.png)
+> **CAPTURA 5:** ![alt text](img/captura-5-recursos-etiquetados.png)
 > 
 
 ---
@@ -94,7 +90,7 @@ Sí, la alerta Forecasted (Previsión) probablemente será la primera en activar
 | Otros | 0.00 € | 
 | **Total (Actual Cost)** | **0.07 €** | 
 
-> 📸 **CAPTURA 6:** ![alt text](img/captura-6-cost-analysis-dia2.png)
+> **CAPTURA 6:** ![alt text](img/captura-6-cost-analysis-dia2.png)
 
 **Paso 6. Consultar la previsión:**
 
@@ -122,7 +118,7 @@ No se ha podido cumplir ni comprobar todavía. Al ser el Día 2 y tener la máqu
 
 ## Sección 9 — Experimento: apagar no es lo mismo que desasignar (Día 3)
 
-> 📸 **CAPTURA 7:** ![alt text](img/captura-7a-vm-deallocated.png)
+> **CAPTURA 7:** ![alt text](img/captura-7a-vm-deallocated.png)
 ![alt text](img/captura-7b-cost-analysis-dia3.png)
 
 **Efecto al día siguiente (Costes diarios por medidor):**
@@ -179,7 +175,7 @@ No se ha podido cumplir ni comprobar todavía. Al ser el Día 2 y tener la máqu
 
 ## Sección 11 — Limpieza
 
-> 📸 **CAPTURA 8:** ![alt text](img/captura-8-recursos-eliminados.png)
+> **CAPTURA 8:** ![alt text](img/captura-8-recursos-eliminados.png)
 
 ---
 

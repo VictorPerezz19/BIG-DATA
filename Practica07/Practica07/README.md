@@ -28,5 +28,3 @@ Practica07/
 3. Ejecuta las consultas de cada ejercicio en SSMS.
 4. Comprueba los resultados con las capturas de la carpeta `img/`.
 5. Consulta `Practica07.pdf` si necesitas la versión imprimible.
-
-> Este repositorio contiene la documentación y las capturas de la práctica. No incluye un archivo `.sql` ejecutable ni los datos de `SonoraDB`.

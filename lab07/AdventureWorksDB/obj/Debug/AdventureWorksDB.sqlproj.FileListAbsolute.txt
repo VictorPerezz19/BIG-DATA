@@ -1,0 +1,6 @@
+C:\Users\Victor\Desktop\lab07\AdventureWorksDB\bin\Debug\AdventureWorksDB.dacpac
+C:\Users\Victor\Desktop\lab07\AdventureWorksDB\obj\Debug\Model.xml
+C:\Users\Victor\Desktop\lab07\AdventureWorksDB\obj\Debug\refactor.xml
+C:\Users\Victor\Desktop\lab07\AdventureWorksDB\obj\Debug\postdeploy.sql
+C:\Users\Victor\Desktop\lab07\AdventureWorksDB\obj\Debug\predeploy.sql
+C:\Users\Victor\Desktop\lab07\AdventureWorksDB\obj\Debug\preplan.sql

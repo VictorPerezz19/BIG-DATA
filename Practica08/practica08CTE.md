@@ -8,13 +8,13 @@
 2. Las siguientes imágenes muestran el paso paso de una CTE recursiva. Ejecuta el código y muestra la salida. Es el último ejercicio del script: `01_CTE.sql`
 3. Una vez finalizado el apartado 2 crear un ejemplo propio de CTE recursiva. 
 
-![alt text](image-11.png)
+![alt text](img/cte_recursiva_script_paso_1.png)
 
-![alt text](image-12.png)
+![alt text](img/cte_recursiva_script_paso_2.png)
 
-![alt text](image-13.png)
+![alt text](img/cte_recursiva_script_paso_3.png)
 
-![alt text](image-14.png)
+![alt text](img/cte_recursiva_script_paso_4.png)
 
 </aside>
 
@@ -29,7 +29,7 @@ Ejecuta los ejemplos que se muestran a continuación. Para cada ejemplo de CTE a
 
 # Ejemplos propio CTE recursiva
 
-![alt text](image-15.png)
+![alt text](img/cte_arbol_fabricacion_consulta.png)
 
 ```sql
 -- Nos aseguramos de estar en tu nueva base de datos
@@ -74,7 +74,7 @@ ORDER BY Ruta; -- Ordenar por ruta mantiene las ramas del árbol juntas
 
 **Salida:**
 
-![alt text](image-16.png)
+![alt text](img/cte_arbol_fabricacion_resultado.png)
 
 ### Ejemplo 9. CTE simple
 
@@ -105,7 +105,7 @@ ORDER BY reproducciones_validas DESC, c.titulo;
 | Corriente Alterna | 3 |
 | Galaxia Dembow | 3 |
 
-![alt text](image-17.png)
+![alt text](img/cte_simple_top3.png)
 
 **Subconsulta:**
 
@@ -167,7 +167,7 @@ ORDER BY minutos DESC, genero;
 | Hip Hop | 2 | 7.1 |
 | Metal | 2 | 7.1 |
 
-![alt text](image-18.png)
+![alt text](img/cte_pipeline_generos.png)
 
 > Para depurar un pipeline de CTE, cambia el `SELECT` final por `SELECT * FROM limpias` o `SELECT * FROM enriquecidas` y revisa cada paso por separado. Se divide en `60.0` y no en `60` para evitar la división entera.
 > 
@@ -252,7 +252,7 @@ ORDER BY ruta;
 > Los dos `CAST(... AS nvarchar(200))` son obligatorios. Sin ellos, el ancla devuelve `nvarchar(50)` (el tipo de `nombre`) y el miembro recursivo un `nvarchar` más largo, y SQL Server lanza el error Msg 240 por tipos distintos.
 > 
 
-![alt text](image-19.png)
+![alt text](img/cte_arbol_generos.png)
 
 ### Ejemplo 12. CTE recursiva combinada con agregación
 
@@ -299,7 +299,7 @@ ORDER BY reproducciones_validas DESC;
 > Fíjate en que el ancla combina una CTE con una subconsulta escalar para localizar la raíz sin escribir su id a mano.
 > 
 
-![alt text](image-20.png)
+![alt text](img/cte_agregacion_genero_principal.png)
 
 ### Ejemplo 13. CTE recursiva para generar fechas y `MAXRECURSION`
 
@@ -342,7 +342,7 @@ OPTION (MAXRECURSION 400);
 > Aquí solo hay 8 recursiones, pero si generas un año completo (365 días) sin `OPTION (MAXRECURSION ...)`, la consulta falla con el error Msg 530 al llegar a 100. En las próximas sesiones veremos `GENERATE_SERIES`, que genera series sin recursión y es la opción preferente en SQL Server 2022 y 2025.
 > 
 
-![alt text](image-21.png)
+![alt text](img/cte_generar_fechas.png)
 
 ### Ejemplo 14. CTE frente a subconsulta: reutilizar un resultado
 
@@ -373,7 +373,7 @@ ORDER BY t.segundos DESC;
 | juanpi | 1719 | 904 |
 | alexbeats | 1038 | 904 |
 
-![alt text](image-22.png)
+![alt text](img/cte_reutilizacion_totales.png)
 
 La misma consulta con tablas derivadas obliga a repetir el bloque de agregación en cada sitio donde se usa:
 
@@ -391,7 +391,7 @@ WHERE t.segundos > (SELECT AVG(t2.segundos)
                           GROUP BY usuario_id) AS t2)
 ORDER BY t.segundos DESC;
 ```
-![alt text](image-23.png)
+![alt text](img/subconsulta_reutilizacion_totales.png)
 
 | Criterio | Subconsulta / tabla derivada | CTE |
 | --- | --- | --- |
@@ -442,7 +442,7 @@ ORDER BY c.duracion_seg DESC;
 
 ```
 
-![alt text](image-24.png)
+![alt text](img/subconsulta_max_luna_roja.png)
 
 ### Ejercicio 2
 
@@ -480,6 +480,8 @@ WHERE c.cancion_id IN(
 ) ORDER BY titulo ASC;
 
 ```
+la salida es otra:
+![alt text](img/subconsulta_in_smart_tv.png)
 
 ### Ejercicio 3
 
@@ -505,6 +507,8 @@ WHERE NOT EXISTS(
 )
 ```
 
+![alt text](img/not_exists_artista_sin_canciones.png)
+
 ### Ejercicio 4
 
 El equipo comercial quiere ofrecer un descuento en Premium a los usuarios que han escuchado al menos un anuncio. Obtén su nombre de usuario y su plan con `EXISTS`. Ordena por nombre de usuario.
@@ -528,6 +532,8 @@ WHERE EXISTS (
 )ORDER BY u.nombre_usuario;
 ```
 
+![alt text](img/exists_usuarios_anuncios.png)
+
 ### Ejercicio 5
 
 Obtén los usuarios con 4 o más reproducciones válidas, mostrando cuántas tienen. Resuélvelo dos veces: primero con una tabla derivada en `FROM` y después reescríbelo con una CTE. Ordena por número de reproducciones descendente y, en caso de empate, por nombre de usuario.
@@ -543,18 +549,26 @@ Obtén los usuarios con 4 o más reproducciones válidas, mostrando cuántas tie
 | sofi.trap | 4 |
 
 ```sql
-SELECT u.nombre_usuario, v.reproducciones_validas
-FROM usuarios u
+SELECT 
+    u.nombre_usuario, 
+    tabla_derivada.reproducciones_validas
+FROM usuarios AS u
 JOIN (
-    SELECT usuario_id, COUNT(*) AS reproducciones_validas
+    SELECT 
+        usuario_id, 
+        COUNT(reproduccion_id) AS reproducciones_validas
     FROM reproducciones
-    WHERE tipo_contenido = 'Canción' 
-      AND segundos_escuchados >= 30
+    WHERE segundos_escuchados > 30
     GROUP BY usuario_id
-    HAVING COUNT(*) >= 4
-) AS v ON u.usuario_id = v.usuario_id
-ORDER BY v.reproducciones_validas DESC, u.nombre_usuario;
+    HAVING COUNT(reproduccion_id) >= 4
+) AS tabla_derivada 
+    ON u.usuario_id = tabla_derivada.usuario_id
+ORDER BY 
+    tabla_derivada.reproducciones_validas DESC, 
+    u.nombre_usuario ASC;
 ```
+
+![alt text](img/tabla_derivada_reproducciones_validas.png)
 
 ```sql
 WITH validas AS (
@@ -570,6 +584,9 @@ FROM validas AS v
 JOIN usuarios AS u ON u.usuario_id = v.usuario_id
 ORDER BY v.reproducciones_validas DESC, u.nombre_usuario;
 ```
+
+![alt text](img/cte_reproducciones_validas.png)
+
 ### Ejercicio 6
 
 Para las canciones de Nébula y DJ Coral, muestra el título y el número total de reproducciones (válidas o no) de cada una, **incluidas las que no tienen ninguna**. Usa una subconsulta correlacionada en el `SELECT` para el conteo y una subconsulta de lista para filtrar los artistas por nombre. Ordena por número de reproducciones descendente y por título.
@@ -585,8 +602,22 @@ Para las canciones de Nébula y DJ Coral, muestra el título y el número total 
 | Latido | 0 |
 
 ```sql
+SELECT c.titulo, (
+	SELECT COUNT(r.reproduccion_id) 
+	FROM reproducciones r
+	WHERE r.segundos_escuchados > 0
+	AND r.cancion_id = c.cancion_id
+) AS total_reproducciones
+FROM canciones c
+WHERE artista_id IN (
+	SELECT artista_id
+	FROM artistas
+	WHERE nombre = 'Nébula' OR nombre = 'DJ Coral')
+ORDER BY total_reproducciones DESC, titulo;
 
 ```
+
+![alt text](img/subconsulta_correlacionada_recuento_artistas.png)
 
 ### Ejercicio 7
 
@@ -604,6 +635,8 @@ WHERE cancion_id NOT IN (
 ```
 
 Explica por qué falla y reescríbela correctamente con `NOT EXISTS`. Ordena por título.
+
+Al comparar cualquier cosa con null el resultado es UNKNOWN (Desconocido). Como el WHERE exige que la condición sea estrictamente Verdadera para mostrar la fila, la base de datos devuelve 0 resultados.
 
 **Salida esperada:**
 
@@ -640,8 +673,19 @@ Verano en Bucle
 ---
 
 ```sql
-
+SELECT c.titulo
+FROM dbo.canciones AS c
+WHERE NOT EXISTS (
+    SELECT 1
+    FROM dbo.reproducciones AS r
+    JOIN dbo.usuarios AS u ON u.usuario_id = r.usuario_id
+    WHERE r.cancion_id = c.cancion_id
+    AND u.plan_suscripcion = N'Free'
+)
+ORDER BY c.titulo ASC;
 ```
+
+![alt text](img/not_exists_canciones_sin_escuchas_free.png)
 
 ### Ejercicio 8
 
@@ -657,7 +701,26 @@ La tabla `stg_usuarios` contiene el último lote de altas. Algunos usuarios ya e
 **Salida esperada de la carga:** `(2 rows affected)` en la primera ejecución, `(0 rows affected)` en la segunda. La tabla `usuarios` queda con 10 filas.
 
 ```sql
+SELECT su.usuario_id, su.nombre_usuario, su.plan_suscripcion
+FROM stg_usuarios AS su
+WHERE NOT EXISTS (
+    SELECT 1
+    FROM usuarios AS u
+    WHERE u.usuario_id = su.usuario_id
+);
+```
 
+![alt text](img/carga_incremental_usuarios_consulta.png)
+
+```sql
+INSERT INTO usuarios (usuario_id, nombre_usuario, email, pais, plan_suscripcion, fecha_alta)
+SELECT su.usuario_id, su.nombre_usuario, su.email, su.pais, su.plan_suscripcion, su.fecha_alta
+FROM stg_usuarios AS su
+WHERE NOT EXISTS (
+    SELECT 1
+    FROM usuarios AS u
+    WHERE u.usuario_id = su.usuario_id
+);
 ```
 
 ### Ejercicio 9
@@ -676,8 +739,35 @@ El equipo de finanzas quiere saber cuánta música válida se consume según el 
 | MX | Free | 3 | 9.7 |
 
 ```sql
-
+WITH limpias AS (          
+    SELECT usuario_id, segundos_escuchados
+    FROM dbo.reproducciones
+    WHERE tipo_contenido = N'Canción' 
+      AND segundos_escuchados >= 30
+),
+enriquecidas AS (          
+    SELECT 
+        l.segundos_escuchados, 
+        u.pais, 
+        u.plan_suscripcion
+    FROM limpias AS l
+    JOIN dbo.usuarios AS u ON u.usuario_id = l.usuario_id
+),
+agregadas AS (             
+    SELECT 
+        pais,
+        plan_suscripcion,
+        COUNT(*) AS reproducciones,
+        CAST(SUM(segundos_escuchados) / 60.0 AS decimal(6,1)) AS minutos
+    FROM enriquecidas
+    GROUP BY pais, plan_suscripcion
+)
+SELECT pais, plan_suscripcion, reproducciones, minutos
+FROM agregadas
+ORDER BY minutos DESC;
 ```
+
+![alt text](img/cte_pipeline_pais_plan.png)
 
 ### Ejercicio 10
 
@@ -699,8 +789,37 @@ Recursos Humanos necesita el organigrama completo de Sonora. Con una CTE recursi
 | Pablo Ortega | Data Engineer | 3 | Irene Salas > Tomás Vidal > Raúl Benet > Pablo Ortega |
 
 ```sql
-
+WITH Organigrama AS (
+    SELECT 
+        empleado_id,
+        nombre,
+        puesto,
+        0 AS nivel,
+        CAST(nombre AS VARCHAR(1000)) AS ruta 
+    FROM dbo.empleados
+    WHERE jefe_id IS NULL 
+    
+    UNION ALL
+        SELECT 
+        e.empleado_id,
+        e.nombre,
+        e.puesto,
+        cte.nivel + 1 AS nivel,
+        CAST(cte.ruta + ' > ' + e.nombre AS VARCHAR(1000)) AS ruta
+    FROM dbo.empleados AS e
+    JOIN Organigrama AS cte ON e.jefe_id = cte.empleado_id
+)
+SELECT 
+    nombre, 
+    puesto, 
+    nivel, 
+    ruta
+FROM Organigrama
+ORDER BY ruta;
 ```
+
+![alt text](img/cte_organigrama_consulta.png)
+![alt text](img/cte_organigrama_resultado.png)
 
 ### Ejercicio 11
 
@@ -719,8 +838,35 @@ El equipo editorial prepara una playlist “Todo Urbano”. Obtén todas las can
 | Sin Cobertura | Trap | Nébula |
 
 ```sql
-
+WITH generos_urbano AS (
+    SELECT 
+        genero_id, 
+        nombre AS genero
+    FROM dbo.generos
+    WHERE nombre = N'Urbano'
+    
+    UNION ALL
+    
+    SELECT 
+        g.genero_id, 
+        g.nombre AS genero
+    FROM dbo.generos AS g
+    JOIN generos_urbano AS cte ON g.genero_padre_id = cte.genero_id
+)
+SELECT 
+    c.titulo, 
+    cte.genero, 
+    a.nombre AS artista
+FROM dbo.canciones AS c
+JOIN generos_urbano AS cte ON c.genero_id = cte.genero_id
+JOIN dbo.artistas AS a ON c.artista_id = a.artista_id
+ORDER BY 
+    cte.genero ASC, 
+    c.titulo ASC;
 ```
+
+![alt text](img/cte_playlist_urbano_consulta.png)
+![alt text](img/cte_playlist_urbano_resultado.png)
 
 ### Ejercicio 12
 
@@ -737,5 +883,34 @@ El CTO, Tomás Vidal, quiere saber quién forma parte de su área, directa o ind
 | Pablo Ortega | Data Engineer | 2 |
 
 ```sql
-
+WITH AreaCTO AS (
+    SELECT 
+        empleado_id, 
+        nombre, 
+        puesto, 
+        0 AS nivel
+    FROM dbo.empleados
+    WHERE nombre = N'Tomás Vidal'
+    
+    UNION ALL
+    
+    SELECT 
+        e.empleado_id, 
+        e.nombre, 
+        e.puesto, 
+        cte.nivel + 1 AS nivel
+    FROM dbo.empleados AS e
+    JOIN AreaCTO AS cte ON e.jefe_id = cte.empleado_id
+)
+SELECT 
+    nombre, 
+    puesto, 
+    nivel
+FROM AreaCTO
+WHERE nivel > 0
+ORDER BY 
+    nivel ASC, 
+    nombre ASC;
 ```
+
+![alt text](img/cte_area_cto.png)

@@ -40,7 +40,7 @@ ORDER BY duracion_seg DESC;
 | Forja | 305 |
 | Corriente Alterna | 234 |
 
-![alt text](image.png)
+![alt text](img/subconsulta_escalar_where_media_catalogo.png)
 
 ### Ejemplo 2. Subconsulta escalar en `SELECT`
 
@@ -63,7 +63,7 @@ WHERE artista_id = 1;
 | Verano en Bucle | 185 | 232 | -47 |
 | Neón | 201 | 232 | -31 |
 
-![alt text](image-1.png)
+![alt text](img/subconsulta_escalar_select_diferencia_media.png)
 
 > Para obtener la media con decimales basta con forzar un tipo decimal: `AVG(duracion_seg * 1.0)` devuelve **232.200000**. En ingeniería de datos este truncamiento silencioso es una fuente clásica de errores en informes.
 > 
@@ -103,7 +103,7 @@ ORDER BY nombre_usuario;
 > `IN` elimina duplicados de forma natural: alexbeats ha escuchado varias veces a Nébula, pero aparece una sola vez. Con un `JOIN` habría que añadir `DISTINCT`.
 > 
 
-![alt text](image-2.png)
+![alt text](img/subconsulta_in_lista_nebula_usuarios.png)
 
 ### Ejemplo 4. Tabla derivada en `FROM`
 
@@ -133,7 +133,7 @@ ORDER BY t.num_reproducciones DESC, u.nombre_usuario;
 | juanpi | Premium | 5 |
 | sofi.trap | Familiar | 5 |
 
-![alt text](image-3.png)
+![alt text](img/tabla_derivada_reproducciones_usuario.png)
 
 ### Ejemplo 5. Subconsulta correlacionada
 
@@ -170,7 +170,7 @@ ORDER BY r.fecha_hora;
 > `vale_indie` no aparece porque no tiene reproducciones. Conceptualmente, la subconsulta se evalúa una vez por cada fila externa; el optimizador suele reescribirla de forma eficiente, pero en tablas grandes conviene revisar el plan de ejecución (lo veremos en la Sesión 13).
 > 
 
-![alt text](image-4.png)
+![alt text](img/subconsulta_correlacionada_ultima_reproduccion.png)
 
 ### Ejemplo 6. `EXISTS`
 
@@ -201,7 +201,7 @@ ORDER BY a.nombre;
 > `EXISTS` se detiene en cuanto encuentra la primera fila que cumple la condición. No le importa cuántas canciones haya: solo si hay alguna.
 > 
 
-![alt text](image-5.png)
+![alt text](img/exists_artistas_canciones_2026.png)
 
 ### Ejemplo 7. La trampa de `NOT IN` con valores `NULL`
 
@@ -217,7 +217,7 @@ WHERE cancion_id NOT IN (SELECT cancion_id FROM dbo.reproducciones);
 
 **Salida:** 0 filas. Sin error y sin aviso.
 
-![alt text](image-6.png)
+![alt text](img/not_in_nulos_salida_vacia.png)
 
 **Paso 2.** Entender por qué. La subconsulta devuelve también los `NULL` de los anuncios. `NOT IN (101, 103, NULL, ...)` equivale a `cancion_id <> 101 AND cancion_id <> 103 AND cancion_id <> NULL ...`, y cualquier comparación con `NULL` da `UNKNOWN`. Como la condición completa nunca llega a ser `TRUE`, no se devuelve ninguna fila.
 
@@ -243,7 +243,7 @@ WHERE NOT EXISTS (
 > **Regla práctica:** para “lo que no está en”, usa `NOT EXISTS`. Si usas `NOT IN`, filtra los nulos dentro de la subconsulta (`WHERE cancion_id IS NOT NULL`). Este fallo es especialmente peligroso en pipelines porque no rompe nada: simplemente deja de cargar datos.
 > 
 
-![alt text](image-7.png)
+![alt text](img/not_exists_canciones_no_reproducidas.png)
 
 ### Ejemplo 8. `NOT EXISTS` como anti-join para la carga incremental
 
@@ -272,7 +272,7 @@ ORDER BY s.reproduccion_id;
 | 37 | 5 | NULL | 2026-09-21 22:00:00 |
 | 38 | 5 | 104 | 2026-09-21 22:01:00 |
 
-![alt text](image-8.png)
+![alt text](img/carga_incremental_nuevas_reproducciones_consulta.png)
 
 **Paso 2.** Convertir esa consulta en la carga:
 
@@ -291,11 +291,11 @@ WHERE NOT EXISTS (
 
 **Salida esperada (pestaña Messages de SSMS):** `(5 rows affected)`. La tabla `reproducciones` pasa de 33 a 38 filas.
 
-![alt text](image-9.png)
+![alt text](img/carga_incremental_resultado_inicial.png)
 
 **Paso 3.** Ejecutar la misma carga una segunda vez: `(0 rows affected)`. La carga es **idempotente**: repetirla no duplica datos. Este patrón es la base de la carga incremental que automatizaremos en las próximas sesiones.
 
-![alt text](image-10.png)
+![alt text](img/carga_incremental_resultado_idempotente.png)
 
 > **A partir de aquí, todos los ejemplos y ejercicios asumen que esta carga ya se ha realizado** (38 reproducciones).
 >

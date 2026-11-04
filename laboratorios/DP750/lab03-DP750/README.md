@@ -4,8 +4,7 @@
 
 - **Proyecto:** Lakeside University Analytics Platform
 - **Laboratorio:** Crear y organizar objetos en Unity Catalog
-- **Autor:** AlumnoM_AI
-- **Rol:** Data Engineer
+- **Autor:** Víctor Pérez Martínez
 - **Plataforma:** Azure Databricks
 - **Catalogo creado:** `edu_dev`
 

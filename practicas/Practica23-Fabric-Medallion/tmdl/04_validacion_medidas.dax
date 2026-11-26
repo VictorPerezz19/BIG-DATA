@@ -1,0 +1,20 @@
+// Validación de medidas de SM_Ventas (comparar con T-SQL en WH_Gold)
+EVALUATE
+ROW(
+    "Ventas Netas", [Ventas Netas],
+    "Ventas Brutas", [Ventas Brutas],
+    "Descuento Total", [Descuento Total],
+    "Unidades", [Unidades],
+    "Num Pedidos", [Num Pedidos],
+    "Ticket Medio", [Ticket Medio],
+    "% Descuento", [% Descuento],
+    "Ventas Netas por Envio", [Ventas Netas por Envio]
+)
+
+EVALUATE
+SUMMARIZECOLUMNS(
+    Dim_Product[Category],
+    "Ventas Netas", [Ventas Netas],
+    "Unidades", [Unidades]
+)
+ORDER BY Dim_Product[Category]

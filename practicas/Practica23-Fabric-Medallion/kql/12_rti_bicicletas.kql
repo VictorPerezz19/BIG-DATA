@@ -1,0 +1,10 @@
+// Caso Real-Time Intelligence: Eventstream (origen de ejemplo Bicycles) -> Eventhouse EH_Ventas_RT
+// Esquema de la tabla bicicletas_rt: BikepointID, Street, Neighbourhood, Latitude, Longitude, No_Bikes, No_Empty_Docks
+bicicletas_rt
+| getschema
+
+// Resumen por barrio
+bicicletas_rt
+| summarize Estaciones = dcount(BikepointID), Bicis = sum(No_Bikes), Huecos = sum(No_Empty_Docks),
+            Eventos = count(), UltimaCarga = max(ingestion_time()) by Neighbourhood
+| order by Bicis desc

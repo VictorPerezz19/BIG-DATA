@@ -1,0 +1,75 @@
+createOrReplace
+
+	ref table Dim_Date
+
+		column MonthName
+			dataType: string
+			sortByColumn: Month
+			sourceColumn: MonthName
+
+		column DayName
+			dataType: string
+			sortByColumn: DayOfWeek
+			sourceColumn: DayName
+
+		column DateKey
+			dataType: int64
+			isHidden
+			summarizeBy: none
+			sourceColumn: DateKey
+
+	ref table Dim_Product
+
+		column ProductKey
+			dataType: int64
+			isHidden
+			summarizeBy: none
+			sourceColumn: ProductKey
+
+	ref table Dim_Customer
+
+		column CustomerKey
+			dataType: int64
+			isHidden
+			summarizeBy: none
+			sourceColumn: CustomerKey
+
+	ref table Dim_Store
+
+		column StoreKey
+			dataType: int64
+			isHidden
+			summarizeBy: none
+			sourceColumn: StoreKey
+
+	ref table Fact_Sales
+
+		column ProductKey
+			dataType: int64
+			isHidden
+			summarizeBy: none
+			sourceColumn: ProductKey
+
+		column CustomerKey
+			dataType: int64
+			isHidden
+			summarizeBy: none
+			sourceColumn: CustomerKey
+
+		column StoreKey
+			dataType: int64
+			isHidden
+			summarizeBy: none
+			sourceColumn: StoreKey
+
+		column OrderDateKey
+			dataType: int64
+			isHidden
+			summarizeBy: none
+			sourceColumn: OrderDateKey
+
+		column ShipDateKey
+			dataType: int64
+			isHidden
+			summarizeBy: none
+			sourceColumn: ShipDateKey

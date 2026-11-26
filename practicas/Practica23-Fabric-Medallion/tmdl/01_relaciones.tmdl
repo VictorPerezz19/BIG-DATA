@@ -1,0 +1,22 @@
+createOrReplace
+
+	relationship Fact_Product
+		fromColumn: Fact_Sales.ProductKey
+		toColumn: Dim_Product.ProductKey
+
+	relationship Fact_Customer
+		fromColumn: Fact_Sales.CustomerKey
+		toColumn: Dim_Customer.CustomerKey
+
+	relationship Fact_Store
+		fromColumn: Fact_Sales.StoreKey
+		toColumn: Dim_Store.StoreKey
+
+	relationship Fact_OrderDate
+		fromColumn: Fact_Sales.OrderDateKey
+		toColumn: Dim_Date.DateKey
+
+	relationship Fact_ShipDate
+		isActive: false
+		fromColumn: Fact_Sales.ShipDateKey
+		toColumn: Dim_Date.DateKey

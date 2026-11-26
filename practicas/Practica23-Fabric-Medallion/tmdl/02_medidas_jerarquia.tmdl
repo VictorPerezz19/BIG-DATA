@@ -1,0 +1,60 @@
+createOrReplace
+
+	ref table Fact_Sales
+
+		measure 'Ventas Netas' = SUM(Fact_Sales[NetAmount])
+			formatString: #,0.00 "€"
+			displayFolder: Ventas
+
+		measure 'Ventas Brutas' = SUM(Fact_Sales[GrossAmount])
+			formatString: #,0.00 "€"
+			displayFolder: Ventas
+
+		measure 'Descuento Total' = SUM(Fact_Sales[DiscountAmount])
+			formatString: #,0.00 "€"
+			displayFolder: Ventas
+
+		measure Unidades = SUM(Fact_Sales[Quantity])
+			formatString: #,0
+			displayFolder: Ventas
+
+		measure 'Num Pedidos' = DISTINCTCOUNT(Fact_Sales[OrderNumber])
+			formatString: #,0
+			displayFolder: Ventas
+
+		measure 'Ticket Medio' = DIVIDE([Ventas Netas], [Num Pedidos])
+			formatString: #,0.00 "€"
+			displayFolder: Ventas
+
+		measure '% Descuento' = DIVIDE([Descuento Total], [Ventas Brutas])
+			formatString: 0.0%
+			displayFolder: Ventas
+
+		measure 'Ventas Netas por Envio' = CALCULATE([Ventas Netas], USERELATIONSHIP(Fact_Sales[ShipDateKey], Dim_Date[DateKey]))
+			formatString: #,0.00 "€"
+			displayFolder: Fechas
+
+		measure 'Ventas Netas YTD' = TOTALYTD([Ventas Netas], Dim_Date[Date])
+			formatString: #,0.00 "€"
+			displayFolder: Fechas
+
+		measure 'Ventas Netas Año Anterior' = CALCULATE([Ventas Netas], SAMEPERIODLASTYEAR(Dim_Date[Date]))
+			formatString: #,0.00 "€"
+			displayFolder: Fechas
+
+		measure 'Var % vs Año Anterior' = DIVIDE([Ventas Netas] - [Ventas Netas Año Anterior], [Ventas Netas Año Anterior])
+			formatString: 0.0%
+			displayFolder: Fechas
+
+	ref table Dim_Product
+
+		hierarchy 'Jerarquia Producto'
+
+			level Categoria
+				column: Category
+
+			level Subcategoria
+				column: Subcategory
+
+			level Producto
+				column: ProductName

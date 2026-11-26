@@ -1,0 +1,27 @@
+createOrReplace
+
+	ref table Fact_Sales
+
+		measure 'Ticket Medio' = DIVIDE([Ventas Netas], [Num Pedidos])
+			formatString: #,0.00 "€"
+			displayFolder: Ventas
+
+		measure '% Descuento' = DIVIDE([Descuento Total], [Ventas Brutas])
+			formatString: 0.0%
+			displayFolder: Ventas
+
+		measure 'Ventas Netas por Envio' = CALCULATE([Ventas Netas], USERELATIONSHIP(Fact_Sales[ShipDateKey], Dim_Date[DateKey]))
+			formatString: #,0.00 "€"
+			displayFolder: Fechas
+
+		measure 'Ventas Netas YTD' = TOTALYTD([Ventas Netas], Dim_Date[Date])
+			formatString: #,0.00 "€"
+			displayFolder: Fechas
+
+		measure 'Ventas Netas Año Anterior' = CALCULATE([Ventas Netas], SAMEPERIODLASTYEAR(Dim_Date[Date]))
+			formatString: #,0.00 "€"
+			displayFolder: Fechas
+
+		measure 'Var % vs Año Anterior' = VAR PY = CALCULATE([Ventas Netas], SAMEPERIODLASTYEAR(Dim_Date[Date])) RETURN DIVIDE([Ventas Netas] - PY, PY)
+			formatString: 0.0%
+			displayFolder: Fechas

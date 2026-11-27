@@ -1,0 +1,2001 @@
+venta_id,fecha,cliente_id,producto_id,cantidad,precio_unitario,descuento,canal,estado
+V1,2024-07-23,81,19,3,784.53,25.00,Web,Completado
+V2,2024-09-14,83,15,4,146.15,22.00,App Móvil,Devuelto
+V3,2024-03-24,79,19,5,609.69,8.00,Tienda Física,Completado
+V4,2024-02-09,60,16,4,647.66,6.00,Tienda Física,Completado
+V5,2024-06-09,36,16,5,120.44,17.00,App Móvil,Devuelto
+V6,2024-11-23,12,16,4,405.01,17.00,Tienda Física,Devuelto
+V7,2024-12-18,35,18,2,258.43,30.00,App Móvil,Completado
+V8,2024-04-24,98,12,3,1084.09,5.00,Tienda Física,Completado
+V9,2024-12-18,7,1,2,981.10,18.00,Tienda Física,Devuelto
+V10,2024-08-15,33,19,4,94.29,20.00,Web,Completado
+V11,2024-03-26,32,17,4,1030.06,12.00,Teléfono,Devuelto
+V12,2024-05-28,73,7,5,138.01,8.00,Web,Completado
+V13,2024-04-06,53,10,5,52.11,22.00,Teléfono,Completado
+V14,2024-11-08,81,9,2,712.49,26.00,App Móvil,Completado
+V15,2024-01-06,73,9,4,898.39,16.00,Teléfono,Devuelto
+V16,20/02/2024,42,19,1,1250.87,18.00,Web,Completado
+V17,2024-10-02,67,16,3,765.08,2.00,Teléfono,Completado
+V18,2024-07-11,21,18,4,1229.30,1.00,Teléfono,Completado
+V19,2024-06-09,52,7,1,709.95,16.00,Tienda Física,Pendiente
+V20,2024-08-21,35,20,3,910.74,25.00,App Móvil,Completado
+V21,18/05/2024,29,16,1,161.53,29.00,Tienda Física,Pendiente
+V22,2024-12-09,61,5,5,255.89,27.00,Web,Completado
+V23,2024-07-11,1,5,3,758.10,14.00,Teléfono,Completado
+V24,2024-06-18,42,2,2,311.30,10.00,Teléfono,Devuelto
+V25,2024-07-22,20,4,1,1255.31,27.00,Teléfono,Completado
+V26,15/09/2024,84,13,1,1260.27,20.00,Web,Completado
+V27,2024-11-28,81,10,4,56.31,7.00,Web,Devuelto
+V28,2024-02-25,57,10,3,69.33,11.00,Tienda Física,Devuelto
+V29,2024-03-08,24,16,1,503.48,29.00,App Móvil,Completado
+V30,2024-08-21,2,15,4,884.12,30.00,Tienda Física,Pendiente
+V31,2024-05-21,59,13,2,1110.80,18.00,Tienda Física,Pendiente
+V32,2024-05-23,85,2,1,894.68,29.00,Teléfono,Completado
+V33,2024-04-20,25,10,2,1175.39,25.00,Teléfono,Completado
+V34,2024-10-12,38,12,4,180.49,16.00,Tienda Física,Completado
+V35,2024-05-27,38,8,3,614.15,27.00,Teléfono,Pendiente
+V36,2024-06-03,NULL,13,4,976.22,26.00,Tienda Física,Completado
+V37,2024-11-08,72,10,5,91.55,20.00,Teléfono,Completado
+V38,2024-03-02,64,18,2,185.01,13.00,App Móvil,Devuelto
+V39,2024-11-04,36,12,3,583.66,3.00,Tienda Física,Pendiente
+V40,2024-11-12,16,1,4,283.62,1.00,Tienda Física,Completado
+V41,2024-03-26,98,5,5,1131.91,25.00,Web,Completado
+V42,2024-03-05,15,19,1,472.13,10.00,Web,Completado
+V43,2024-05-02,15,15,4,477.03,16.00,App Móvil,Pendiente
+V44,2024-01-24,67,4,1,627.89,15.00,Teléfono,Completado
+V45,2024-02-11,36,17,5,429.49,9.00,Teléfono,Pendiente
+V46,2024-10-14,84,8,5,287.38,13.00,Tienda Física,Devuelto
+V47,2024-07-14,41,3,3,896.00,26.00,Web,Completado
+V48,2024-07-04,17,14,5,734.57,11.00,Teléfono,Completado
+V49,2024-05-20,65,12,4,149.60,3.00,Tienda Física,Pendiente
+V50,2024-04-26,99,9,5,728.19,0.00,App Móvil,Completado
+V51,2024-12-25,1,1,2,527.01,2.00,App Móvil,Devuelto
+V52,2024-07-15,93,20,5,1149.51,1.00,Web,Completado
+V53,2024-08-22,54,19,5,564.59,15.00,Tienda Física,Completado
+V54,2024-04-13,27,4,2,995.77,0.00,Teléfono,Devuelto
+V55,2024-03-05,65,1,3,1121.68,14.00,Web,Completado
+V56,2024-10-14,54,20,4,428.95,14.00,Tienda Física,Completado
+V57,2024-07-28,52,6,4,972.09,2.00,Web,Pendiente
+V58,2024-09-07,94,20,2,198.91,4.00,Web,Completado
+V59,2024-11-16,75,11,5,1282.63,4.00,Teléfono,Completado
+V60,2024-08-15,76,12,5,605.65,26.00,Tienda Física,Completado
+V61,2024-11-28,77,2,4,1240.96,14.00,App Móvil,Completado
+V62,2024-10-16,58,2,3,118.78,7.00,Teléfono,Devuelto
+V63,2024-09-17,37,11,3,77.55,2.00,Tienda Física,Completado
+V64,2024-09-22,85,5,5,440.04,29.00,Tienda Física,Completado
+V65,2024-11-23,91,5,3,840.11,21.00,Web,Devuelto
+V66,12/09/2024,28,10,4,1299.97,27.00,Web,Pendiente
+V67,2024-09-27,85,20,5,495.97,25.00,App Móvil,Devuelto
+V68,2024-01-14,57,16,4,318.53,28.00,App Móvil,Completado
+V69,2024-11-19,37,20,5,1256.49,4.00,Tienda Física,Completado
+V70,2024-11-16,14,9,5,377.73,14.00,App Móvil,Devuelto
+V71,2024-02-08,4,12,4,314.15,7.00,Web,Completado
+V72,2024-02-27,19,16,3,619.47,14.00,Web,Completado
+V73,2024-01-09,94,2,4,381.65,7.00,Teléfono,Pendiente
+V74,2024-08-03,77,1,5,936.92,19.00,Tienda Física,Completado
+V75,2024-10-14,68,17,1,711.87,17.00,Web,Devuelto
+V76,2024-08-02,33,4,3,454.80,24.00,Tienda Física,Completado
+V77,2024-01-12,23,5,4,627.31,2.00,Teléfono,Completado
+V78,07/05/2024,6,9,3,1285.97,1.00,App Móvil,Completado
+V79,2024-06-28,43,13,3,526.03,10.00,App Móvil,Devuelto
+V80,2024-12-16,35,18,4,787.16,9.00,Tienda Física,Completado
+V81,2024-02-11,78,12,2,463.50,19.00,Teléfono,Completado
+V82,2024-11-26,82,5,5,886.44,27.00,Teléfono,Completado
+V83,2024-03-03,47,12,5,207.94,11.00,Teléfono,Completado
+V84,2024-10-05,84,18,1,250.00,3.00,Tienda Física,Completado
+V85,2024-12-15,89,6,4,185.09,28.00,Teléfono,Completado
+V86,2024-11-28,91,6,5,396.94,25.00,Tienda Física,Pendiente
+V87,2024-04-04,31,18,1,748.24,4.00,Web,Completado
+V88,2024-05-13,68,3,4,105.14,14.00,Teléfono,Pendiente
+V89,2024-06-05,82,4,2,1184.82,16.00,App Móvil,Completado
+V90,2024-03-06,45,18,5,1101.25,8.00,App Móvil,Completado
+V91,2024-10-18,76,11,2,815.58,26.00,Web,Completado
+V92,2024-02-02,34,18,5,834.30,9.00,Tienda Física,Devuelto
+V93,2024-04-26,59,11,1,546.15,19.00,App Móvil,Completado
+V94,2024-12-11,52,4,3,146.98,8.00,Teléfono,Completado
+V95,2024-03-04,79,7,2,1214.54,24.00,App Móvil,Devuelto
+V96,2024-09-15,3,12,4,1257.03,1.00,Web,Completado
+V97,2024-08-20,61,12,1,565.90,24.00,Teléfono,Completado
+V98,2024-01-13,47,20,1,590.96,21.00,Web,Completado
+V99,2024-02-13,72,2,2,666.77,1.00,App Móvil,Completado
+V100,2024-08-17,66,10,5,516.91,18.00,Tienda Física,Pendiente
+V101,2024-09-18,61,10,3,151.39,25.00,Web,Pendiente
+V102,2024-08-09,100,20,2,762.75,24.00,Teléfono,Completado
+V103,08/11/2024,15,14,4,205.35,16.00,Teléfono,Completado
+V104,2024-12-05,85,11,4,233.41,17.00,Tienda Física,Completado
+V105,2024-10-16,72,16,3,919.32,10.00,Teléfono,Completado
+V106,2024-09-26,74,5,4,518.95,9.00,Web,Completado
+V107,2024-12-03,33,9,2,704.77,4.00,Web,Pendiente
+V108,2024-12-19,68,4,2,543.16,21.00,App Móvil,Completado
+V109,2024-09-06,61,2,2,380.55,29.00,Web,Pendiente
+V110,2024-04-18,5,2,2,1090.51,26.00,Teléfono,Devuelto
+V111,2024-03-24,5,10,-1,148.42,14.00,Teléfono,Completado
+V111,2024-09-15,43,11,4,936.99,25.00,Tienda Física,Pendiente
+V113,2024-11-25,82,6,4,121.89,4.00,Teléfono,Completado
+V113,2024-04-01,97,12,3,942.52,22.00,App Móvil,Completado
+V115,2024-11-04,88,12,3,833.94,19.00,App Móvil,Completado
+V116,2024-03-16,78,7,5,986.98,24.00,App Móvil,Pendiente
+V117,2024-02-17,10,19,1,716.47,17.00,App Móvil,Completado
+V118,2024-06-28,27,15,4,668.38,4.00,Teléfono,Devuelto
+V119,2024-10-02,40,3,4,13.89,1.00,Teléfono,Completado
+V120,2024-12-03,9,14,4,537.44,11.00,Teléfono,Devuelto
+V121,2024-07-13,70,5,3,1290.77,23.00,App Móvil,Completado
+V122,2024-01-10,55,4,2,456.55,1.00,Teléfono,Pendiente
+V123,2024-01-08,5,18,1,67.07,6.00,Web,Completado
+V124,2024-09-10,74,5,5,1065.71,21.00,App Móvil,Devuelto
+V125,2024-05-09,95,13,4,70.48,25.00,Tienda Física,Devuelto
+V126,2024-07-05,69,2,2,922.77,17.00,Teléfono,Devuelto
+V127,2024-09-17,27,7,1,1102.80,1.00,Tienda Física,Devuelto
+V128,2024-11-20,25,11,5,730.92,9.00,Web,Completado
+V129,2024-04-24,62,11,5,521.66,24.00,Tienda Física,Devuelto
+V130,2024-08-18,47,11,4,1045.63,29.00,App Móvil,Completado
+V131,14/06/2024,95,10,3,763.40,4.00,App Móvil,Completado
+V132,2024-04-13,71,16,3,1069.85,14.00,App Móvil,Completado
+V133,2024-03-05,70,2,1,1092.40,24.00,Web,Devuelto
+V134,2024-03-27,20,20,-1,491.43,29.00,Teléfono,Devuelto
+V135,2024-01-01,3,14,3,379.83,25.00,App Móvil,Completado
+V136,2024-02-17,68,13,3,522.00,14.00,App Móvil,Completado
+V137,2024-05-22,84,1,1,496.55,22.00,App Móvil,Completado
+V138,2024-08-28,73,19,1,1195.71,15.00,Tienda Física,Completado
+V139,2024-02-22,73,19,2,415.69,4.00,Teléfono,Completado
+V140,2024-05-06,50,3,5,984.74,16.00,Tienda Física,Completado
+V141,2024-02-14,78,9,5,1007.89,25.00,Teléfono,Devuelto
+V142,2024-04-12,24,3,4,808.01,2.00,Tienda Física,Completado
+V143,2024-07-23,50,9,1,1226.42,3.00,App Móvil,Completado
+V144,2024-03-14,53,11,1,130.05,27.00,Teléfono,Completado
+V145,2024-05-14,72,5,2,228.76,8.00,Tienda Física,Completado
+V146,2024-08-05,54,16,1,1228.05,19.00,App Móvil,Devuelto
+V147,2024-02-05,43,20,4,435.11,4.00,Tienda Física,Completado
+V148,2024-10-23,51,8,3,826.44,10.00,Teléfono,Completado
+V149,2024-07-12,76,15,2,719.63,30.00,App Móvil,Devuelto
+V150,2024-05-27,53,14,2,322.21,25.00,Teléfono,Completado
+V151,2024-08-20,65,18,4,1030.03,19.00,Web,Completado
+V152,2024-04-22,79,4,4,437.76,0.00,Web,Completado
+V153,2024-04-17,89,17,4,607.35,4.00,Tienda Física,Completado
+V154,2024-08-04,11,17,2,452.56,15.00,Tienda Física,Devuelto
+V155,2024-02-15,9,6,1,452.57,29.00,App Móvil,Pendiente
+V156,2024-03-18,60,13,4,250.44,0.00,App Móvil,Devuelto
+V157,2024-10-14,27,12,1,1041.36,10.00,App Móvil,Devuelto
+V158,2024-02-09,82,15,4,767.24,19.00,App Móvil,Completado
+V159,2024-10-19,16,14,1,904.53,19.00,App Móvil,Pendiente
+V160,2024-07-14,89,11,2,641.64,26.00,Teléfono,Pendiente
+V161,2024-01-28,NULL,16,4,662.02,13.00,Teléfono,Devuelto
+V162,2024-03-03,29,19,3,382.38,23.00,Teléfono,Pendiente
+V163,2024-09-04,70,15,3,986.25,17.00,App Móvil,Devuelto
+V164,2024-02-24,39,15,1,459.66,27.00,Web,Completado
+V165,2024-04-26,91,7,4,189.61,25.00,Web,Pendiente
+V166,2024-06-18,42,4,3,354.87,4.00,Teléfono,Completado
+V167,2024-05-28,17,16,3,992.30,4.00,Tienda Física,Devuelto
+V168,2024-07-15,99,15,5,906.17,30.00,Teléfono,Completado
+V169,2024-10-01,12,18,4,909.50,12.00,App Móvil,Devuelto
+V170,2024-04-16,44,2,2,636.09,1.00,Web,Devuelto
+V171,2024-01-04,59,5,-1,270.99,28.00,Tienda Física,Completado
+V172,2024-05-03,48,8,2,817.03,13.00,Web,Completado
+V173,2024-01-07,29,4,4,-99.99,27.00,Teléfono,Completado
+V174,2024-08-03,14,5,3,186.90,20.00,App Móvil,Completado
+V175,19/09/2024,57,15,2,205.27,27.00,App Móvil,Completado
+V176,2024-02-05,50,3,4,190.38,7.00,Tienda Física,Completado
+V177,2024-11-10,25,8,3,1021.10,15.00,Teléfono,Completado
+V178,2024-04-16,2,12,3,1120.45,17.00,App Móvil,Devuelto
+V179,2024-02-01,NULL,17,1,523.39,24.00,Teléfono,Devuelto
+V180,2024-12-13,79,5,1,669.58,17.00,Tienda Física,Devuelto
+V181,2024-10-21,83,3,4,1101.94,29.00,Teléfono,Completado
+V182,2024-08-20,95,6,2,923.19,15.00,Tienda Física,Pendiente
+V183,2024-09-26,48,11,3,162.29,25.00,Teléfono,Completado
+V184,2024-09-03,81,6,4,81.52,11.00,App Móvil,Completado
+V185,2024-02-19,95,12,1,25.85,12.00,App Móvil,Completado
+V186,2024-01-18,84,3,3,1191.45,18.00,Tienda Física,Completado
+V187,2024-09-22,67,10,4,609.97,10.00,Web,Pendiente
+V188,2024-08-01,39,7,2,773.28,23.00,App Móvil,Completado
+V189,14/01/2024,82,10,1,11.89,3.00,App Móvil,Pendiente
+V190,2024-04-14,19,14,1,308.60,22.00,Tienda Física,Devuelto
+V191,2024-12-03,82,5,1,90.34,7.00,Tienda Física,Completado
+V192,2024-06-26,42,19,3,1227.19,3.00,App Móvil,Completado
+V193,2024-03-15,69,3,2,607.72,5.00,Tienda Física,Pendiente
+V194,2024-01-07,12,6,3,73.15,0.00,Teléfono,Devuelto
+V195,2024-09-24,14,8,2,89.55,4.00,App Móvil,Devuelto
+V196,2024-06-22,75,15,1,93.17,25.00,App Móvil,Completado
+V197,04/06/2024,22,14,4,519.55,5.00,Tienda Física,Completado
+V198,2024-03-09,5,18,5,390.69,15.00,Web,Completado
+V199,2024-05-13,68,12,5,1286.33,15.00,Teléfono,Completado
+V200,2024-10-17,4,16,2,1055.79,16.00,Tienda Física,Pendiente
+V201,2024-04-06,35,13,1,1232.67,11.00,App Móvil,Completado
+V202,2024-04-19,46,5,1,463.67,18.00,App Móvil,Devuelto
+V203,2024-09-10,8,11,2,-99.99,29.00,App Móvil,Completado
+V204,2024-06-23,42,17,2,1193.22,27.00,Tienda Física,Completado
+V205,2024-06-23,13,16,3,213.18,20.00,Tienda Física,Completado
+V206,2024-12-18,46,10,5,498.12,4.00,App Móvil,Completado
+V207,2024-12-19,73,19,5,1053.36,3.00,Teléfono,Completado
+V208,2024-06-24,41,11,1,874.33,14.00,Web,Completado
+V209,2024-04-08,14,14,1,955.03,15.00,Teléfono,Completado
+V210,2024-09-13,74,10,2,105.09,0.00,Tienda Física,Completado
+V211,2024-02-03,21,20,5,1271.67,28.00,Teléfono,Completado
+V212,2024-07-21,21,18,3,255.08,8.00,Tienda Física,Completado
+V213,04/04/2024,63,20,3,-99.99,15.00,App Móvil,Completado
+V214,2024-01-07,11,9,1,522.73,2.00,Teléfono,Completado
+V215,2024-06-13,34,4,3,356.44,2.00,Tienda Física,Pendiente
+V216,2024-07-25,50,19,4,896.32,28.00,App Móvil,Devuelto
+V217,2024-05-03,5,4,5,884.02,30.00,Teléfono,Completado
+V218,2024-03-07,55,20,4,1071.11,8.00,Tienda Física,Completado
+V219,2024-02-13,36,14,1,813.74,3.00,Teléfono,Completado
+V220,2024-03-19,13,12,5,1023.61,28.00,Teléfono,Completado
+V221,2024-07-21,5,2,4,795.17,12.00,Tienda Física,Completado
+V222,2024-01-24,48,4,3,1097.27,27.00,App Móvil,Completado
+V223,2024-05-24,35,14,5,252.44,23.00,Teléfono,Pendiente
+V224,2024-06-27,9,19,5,1016.87,0.00,App Móvil,Completado
+V225,2024-04-27,7,4,2,1072.32,21.00,Web,Completado
+V226,2024-06-16,61,3,3,1090.57,9.00,Web,Devuelto
+V227,2024-01-06,28,1,2,357.12,27.00,Web,Devuelto
+V228,2024-03-21,29,13,3,925.08,27.00,Tienda Física,Devuelto
+V229,2024-05-07,80,12,1,-99.99,17.00,Tienda Física,Completado
+V230,2024-11-04,36,10,3,927.31,6.00,App Móvil,Pendiente
+V231,2024-04-02,77,10,3,940.46,8.00,Teléfono,Devuelto
+V232,24/07/2024,74,16,3,296.85,29.00,Tienda Física,Pendiente
+V233,2024-05-28,72,18,1,965.79,24.00,App Móvil,Completado
+V234,2024-11-03,40,4,3,765.39,15.00,Web,Pendiente
+V235,2024-10-20,65,5,4,542.91,4.00,App Móvil,Completado
+V236,2024-07-19,19,6,2,638.98,10.00,Web,Completado
+V237,2024-08-09,74,14,4,1015.88,20.00,Teléfono,Devuelto
+V238,2024-07-16,26,1,1,986.33,21.00,Web,Completado
+V239,2024-04-23,14,10,5,94.22,14.00,Tienda Física,Devuelto
+V240,2024-11-05,46,8,2,1194.48,7.00,App Móvil,Completado
+V241,2024-12-01,47,20,1,836.01,1.00,Web,Completado
+V242,27/11/2024,54,1,1,621.97,9.00,Teléfono,Completado
+V243,2024-11-17,18,4,1,806.83,15.00,App Móvil,Pendiente
+V244,2024-04-25,26,7,4,60.83,22.00,Teléfono,Completado
+V245,01/04/2024,15,4,4,126.21,28.00,Tienda Física,Completado
+V246,2024-08-10,23,4,3,883.03,3.00,Web,Completado
+V247,2024-03-22,57,6,3,129.91,3.00,Teléfono,Devuelto
+V248,2024-08-09,62,6,2,908.06,3.00,Teléfono,Pendiente
+V249,2024-08-26,79,5,3,1122.72,15.00,Teléfono,Completado
+V250,15/07/2024,41,19,-1,687.02,7.00,Tienda Física,Pendiente
+V251,2024-09-23,85,18,4,882.42,28.00,Web,Completado
+V252,2024-11-06,64,9,1,423.62,1.00,App Móvil,Pendiente
+V253,2024-11-13,59,4,5,1115.00,15.00,Web,Completado
+V254,14/07/2024,12,15,5,1158.24,30.00,Tienda Física,Completado
+V255,2024-01-27,72,4,5,857.75,3.00,App Móvil,Completado
+V256,2024-06-12,38,5,3,69.05,26.00,Teléfono,Completado
+V257,2024-05-20,51,19,2,149.02,3.00,Teléfono,Devuelto
+V258,2024-11-19,64,19,-1,723.66,15.00,App Móvil,Pendiente
+V259,2024-03-24,85,8,3,506.21,8.00,Teléfono,Completado
+V260,2024-05-15,78,18,5,914.93,20.00,App Móvil,Completado
+V261,2024-04-20,87,4,2,905.66,24.00,Tienda Física,Pendiente
+V262,2024-08-19,54,17,5,1103.02,3.00,Web,Devuelto
+V263,2024-03-02,97,10,3,198.89,6.00,Web,Completado
+V264,2024-08-04,72,10,5,669.09,22.00,Web,Devuelto
+V265,2024-07-14,41,20,1,-99.99,27.00,Teléfono,Completado
+V266,2024-11-23,76,15,5,945.14,5.00,Web,Completado
+V267,2024-03-24,55,11,3,763.34,14.00,App Móvil,Completado
+V268,2024-03-11,81,11,3,748.75,16.00,App Móvil,Completado
+V269,2024-09-03,70,11,1,1149.58,11.00,Tienda Física,Completado
+V270,2024-10-17,97,20,1,456.35,29.00,App Móvil,Completado
+V271,2024-11-11,15,12,5,41.87,16.00,Teléfono,Devuelto
+V272,2024-01-10,66,1,1,1243.60,20.00,Web,Completado
+V273,2024-11-21,55,14,2,916.54,20.00,Web,Completado
+V274,2024-01-15,10,9,3,751.70,13.00,Teléfono,Devuelto
+V275,2024-11-13,NULL,3,5,-99.99,24.00,Web,Completado
+V276,2024-06-17,39,1,3,574.60,15.00,App Móvil,Pendiente
+V277,2024-04-05,70,12,2,1154.20,30.00,Web,Pendiente
+V278,2024-09-05,NULL,12,5,119.81,6.00,Teléfono,Pendiente
+V279,2024-03-06,33,18,2,741.81,14.00,Web,Completado
+V280,2024-11-03,75,10,3,875.97,19.00,Web,Completado
+V281,2024-06-16,40,14,2,480.20,5.00,Web,Completado
+V282,2024-04-26,56,15,3,955.53,14.00,Tienda Física,Completado
+V283,2024-08-18,11,3,2,263.40,23.00,Web,Completado
+V284,21/09/2024,52,18,2,721.56,15.00,App Móvil,Completado
+V285,2024-07-08,38,8,5,521.85,27.00,App Móvil,Pendiente
+V286,2024-03-15,73,8,2,633.72,24.00,Teléfono,Completado
+V287,2024-02-09,27,2,3,1194.09,20.00,Tienda Física,Completado
+V288,2024-12-17,95,19,5,495.89,20.00,Web,Pendiente
+V289,2024-05-13,52,17,3,631.92,28.00,App Móvil,Devuelto
+V290,2024-03-08,28,8,2,935.32,13.00,Tienda Física,Completado
+V291,2024-08-22,21,6,4,65.66,4.00,Web,Pendiente
+V292,2024-03-02,67,10,5,832.53,30.00,Web,Completado
+V293,2024-08-20,22,6,4,1035.05,19.00,Tienda Física,Completado
+V294,2024-12-22,76,17,4,150.06,21.00,Teléfono,Completado
+V295,2024-10-04,77,5,5,161.60,28.00,Web,Devuelto
+V296,2024-09-14,68,19,4,501.80,3.00,Teléfono,Completado
+V297,2024-05-16,11,1,5,253.84,18.00,Web,Pendiente
+V298,2024-01-13,41,18,1,850.53,13.00,Tienda Física,Pendiente
+V299,2024-05-22,71,10,4,731.23,18.00,Tienda Física,Devuelto
+V300,2024-12-05,96,18,2,665.76,19.00,Web,Completado
+V301,21/07/2024,19,3,5,92.66,19.00,Web,Devuelto
+V302,2024-07-20,77,17,2,576.27,9.00,App Móvil,Completado
+V303,2024-10-17,22,9,3,10.37,24.00,Teléfono,Completado
+V304,2024-11-13,2,18,1,718.97,29.00,Tienda Física,Completado
+V305,2024-05-08,52,17,3,663.05,9.00,Tienda Física,Completado
+V306,2024-09-09,74,11,4,736.49,30.00,Teléfono,Devuelto
+V307,28/10/2024,9,12,2,306.61,16.00,Web,Completado
+V308,2024-04-10,44,9,2,466.06,5.00,App Móvil,Devuelto
+V309,2024-12-07,34,4,2,1088.87,3.00,Web,Devuelto
+V310,2024-10-01,6,19,3,645.12,27.00,Tienda Física,Devuelto
+V311,2024-03-25,29,18,2,1041.06,1.00,Tienda Física,Devuelto
+V312,2024-11-25,90,19,3,25.25,3.00,Tienda Física,Completado
+V313,2024-10-28,31,14,5,247.25,22.00,Tienda Física,Completado
+V314,2024-07-09,74,13,1,1047.27,6.00,App Móvil,Completado
+V315,26/08/2024,18,9,5,417.29,17.00,Web,Devuelto
+V316,2024-02-23,33,18,1,441.71,17.00,Tienda Física,Completado
+V317,2024-01-14,78,10,5,704.59,11.00,Tienda Física,Pendiente
+V318,2024-08-25,49,11,4,196.85,13.00,Teléfono,Completado
+V319,2024-02-06,84,12,3,520.14,23.00,Teléfono,Devuelto
+V320,2024-03-06,31,16,1,522.19,17.00,Web,Completado
+V321,2024-07-17,34,8,1,1152.26,23.00,Tienda Física,Devuelto
+V322,2024-11-05,4,18,3,429.51,29.00,Tienda Física,Pendiente
+V323,2024-08-05,23,17,4,830.25,20.00,Tienda Física,Completado
+V324,2024-08-18,40,5,3,23.62,11.00,Tienda Física,Devuelto
+V325,2024-09-01,97,1,1,1039.37,17.00,Tienda Física,Completado
+V326,2024-07-18,92,8,4,294.56,16.00,Tienda Física,Completado
+V327,2024-11-24,25,15,2,152.36,8.00,Teléfono,Completado
+V328,2024-06-01,3,1,1,171.30,7.00,Web,Completado
+V329,2024-01-16,64,5,4,50.94,1.00,Tienda Física,Devuelto
+V330,2024-02-18,33,15,1,1000.91,7.00,Web,Completado
+V331,2024-08-24,27,18,3,214.61,16.00,Web,Completado
+V332,2024-08-21,7,1,2,314.40,5.00,Tienda Física,Pendiente
+V333,2024-02-13,NULL,8,4,209.94,5.00,Teléfono,Completado
+V334,2024-11-20,98,4,1,208.55,4.00,Teléfono,Completado
+V335,2024-06-18,57,2,1,472.04,15.00,Teléfono,Pendiente
+V336,2024-05-18,24,18,3,365.17,5.00,Web,Pendiente
+V336,2024-03-15,47,12,5,249.34,24.00,App Móvil,Completado
+V338,2024-12-03,50,14,4,208.83,20.00,Tienda Física,Completado
+V339,2024-02-17,17,19,1,636.13,20.00,Teléfono,Devuelto
+V340,2024-09-20,47,16,1,-99.99,29.00,Web,Devuelto
+V341,2024-11-02,54,3,1,352.90,26.00,Tienda Física,Completado
+V342,2024-04-17,69,6,2,330.90,17.00,Teléfono,Completado
+V343,2024-11-19,86,11,1,242.71,21.00,App Móvil,Pendiente
+V344,2024-10-15,71,11,3,541.92,19.00,App Móvil,Pendiente
+V345,2024-09-07,96,10,4,522.25,19.00,Web,Pendiente
+V346,10/03/2024,28,18,1,1226.92,16.00,App Móvil,Completado
+V347,2024-01-15,47,13,2,1056.29,18.00,App Móvil,Completado
+V348,2024-12-11,89,19,1,397.51,12.00,Web,Completado
+V349,2024-06-12,16,13,2,1105.83,1.00,Tienda Física,Pendiente
+V350,2024-01-11,65,15,2,953.74,24.00,Web,Completado
+V351,2024-07-10,44,13,5,717.12,16.00,Teléfono,Completado
+V352,2024-03-16,84,3,5,959.01,8.00,Teléfono,Completado
+V353,2024-11-19,55,10,2,776.10,5.00,Tienda Física,Pendiente
+V354,2024-08-20,30,2,3,949.75,7.00,App Móvil,Completado
+V355,2024-01-11,58,17,3,704.03,24.00,Tienda Física,Pendiente
+V356,2024-08-20,90,6,4,865.95,1.00,Tienda Física,Completado
+V357,2024-12-20,2,4,3,1187.60,0.00,Tienda Física,Devuelto
+V358,2024-04-13,41,15,5,250.48,17.00,Web,Completado
+V359,2024-04-17,96,17,3,468.44,8.00,Web,Completado
+V360,2024-07-27,36,13,3,857.44,16.00,App Móvil,Devuelto
+V361,2024-04-19,78,7,5,851.69,27.00,App Móvil,Completado
+V362,2024-12-23,56,3,2,738.65,17.00,Web,Completado
+V363,2024-06-27,98,9,4,401.32,4.00,App Móvil,Completado
+V364,06/03/2024,79,1,5,779.31,11.00,Web,Devuelto
+V365,2024-03-17,84,2,4,187.39,13.00,Web,Completado
+V366,2024-07-08,97,16,2,1281.46,22.00,Tienda Física,Devuelto
+V367,2024-04-14,95,18,3,1221.49,16.00,Web,Pendiente
+V368,2024-02-15,32,2,4,60.63,6.00,Tienda Física,Devuelto
+V369,2024-07-10,22,15,5,900.04,26.00,Teléfono,Completado
+V370,2024-12-17,90,19,4,591.64,28.00,App Móvil,Devuelto
+V371,2024-02-09,92,3,1,921.03,16.00,Teléfono,Pendiente
+V372,2024-10-06,99,5,3,860.79,5.00,Web,Devuelto
+V372,2024-05-10,37,9,1,1248.96,0.00,Teléfono,Devuelto
+V374,2024-08-18,64,20,5,595.32,19.00,Web,Completado
+V375,2024-09-09,27,2,2,460.24,21.00,Tienda Física,Completado
+V376,2024-02-02,21,18,5,912.80,5.00,Teléfono,Pendiente
+V377,2024-06-02,48,16,1,1097.87,4.00,Web,Completado
+V378,2024-06-17,27,3,1,1273.36,15.00,Tienda Física,Devuelto
+V379,2024-10-28,80,16,2,650.35,15.00,App Móvil,Pendiente
+V380,2024-04-23,16,14,1,277.46,13.00,Web,Completado
+V381,2024-06-18,82,18,3,97.51,10.00,Web,Completado
+V382,2024-11-11,79,16,2,1085.63,29.00,Teléfono,Completado
+V383,2024-11-05,69,17,4,544.00,9.00,Tienda Física,Pendiente
+V384,2024-09-01,46,18,2,50.21,26.00,App Móvil,Pendiente
+V385,2024-10-13,97,8,3,360.23,11.00,Teléfono,Completado
+V386,2024-04-17,5,17,1,42.17,4.00,App Móvil,Completado
+V387,2024-08-24,42,5,1,1220.05,6.00,Web,Devuelto
+V388,2024-07-23,40,4,5,439.94,16.00,Tienda Física,Completado
+V389,2024-10-25,42,4,3,421.70,8.00,App Móvil,Completado
+V390,04/05/2024,66,10,5,420.85,18.00,App Móvil,Completado
+V391,2024-02-10,57,2,1,881.39,2.00,Teléfono,Devuelto
+V392,2024-03-23,89,18,5,438.71,2.00,Teléfono,Pendiente
+V393,2024-03-03,60,8,3,926.18,30.00,App Móvil,Completado
+V394,2024-10-09,90,1,3,1148.30,2.00,Teléfono,Completado
+V395,2024-06-16,99,4,5,142.78,10.00,Web,Completado
+V396,2024-09-15,80,19,2,505.12,13.00,Teléfono,Pendiente
+V397,2024-06-18,86,11,5,157.48,17.00,Web,Devuelto
+V398,2024-03-10,14,2,5,498.80,2.00,App Móvil,Completado
+V399,2024-10-25,NULL,15,2,386.04,6.00,App Móvil,Completado
+V400,2024-05-19,56,17,3,761.72,12.00,App Móvil,Completado
+V401,2024-01-12,1,14,3,374.05,22.00,Teléfono,Completado
+V402,2024-12-13,28,12,4,726.49,26.00,Teléfono,Completado
+V403,2024-05-28,10,5,2,637.84,2.00,App Móvil,Devuelto
+V404,2024-08-26,80,8,5,1067.89,5.00,Teléfono,Pendiente
+V405,2024-01-19,92,2,4,753.49,18.00,Teléfono,Completado
+V406,2024-02-19,19,15,5,1278.93,16.00,Web,Pendiente
+V407,2024-10-03,85,20,1,705.56,1.00,Tienda Física,Pendiente
+V408,2024-01-16,74,6,4,1271.31,1.00,Tienda Física,Pendiente
+V409,2024-05-02,74,3,3,815.37,4.00,Web,Completado
+V410,2024-05-05,33,5,-1,235.25,21.00,Teléfono,Completado
+V411,2024-03-09,24,5,1,118.88,26.00,Teléfono,Devuelto
+V412,2024-07-08,22,2,3,351.07,5.00,Teléfono,Devuelto
+V413,2024-08-10,69,1,4,197.24,9.00,Teléfono,Devuelto
+V414,2024-11-11,6,9,5,1243.48,10.00,Tienda Física,Completado
+V415,2024-02-09,99,11,2,769.45,21.00,App Móvil,Completado
+V416,2024-09-01,2,10,5,585.27,8.00,App Móvil,Completado
+V417,2024-01-20,85,4,2,833.13,2.00,App Móvil,Devuelto
+V418,2024-11-25,24,15,2,612.37,29.00,Tienda Física,Devuelto
+V419,2024-12-22,21,2,3,503.81,8.00,Tienda Física,Completado
+V420,2024-08-03,79,20,4,707.42,20.00,Web,Devuelto
+V421,2024-12-09,74,1,4,-99.99,29.00,Web,Devuelto
+V422,2024-05-05,74,13,-1,1004.58,27.00,Web,Pendiente
+V423,2024-04-01,100,10,5,1289.17,12.00,Web,Completado
+V424,2024-06-18,59,13,3,237.84,21.00,App Móvil,Completado
+V425,2024-12-13,46,19,4,190.53,7.00,Teléfono,Devuelto
+V426,2024-02-26,69,11,4,31.18,25.00,Web,Devuelto
+V427,2024-02-07,59,2,5,757.36,23.00,App Móvil,Devuelto
+V428,2024-11-01,6,10,2,-99.99,26.00,Web,Devuelto
+V429,2024-10-06,14,14,5,294.54,10.00,Teléfono,Completado
+V430,2024-02-22,28,14,5,91.56,5.00,Tienda Física,Pendiente
+V431,2024-03-15,18,3,5,213.50,0.00,Web,Completado
+V432,2024-02-23,54,17,4,275.95,14.00,Teléfono,Completado
+V433,2024-03-20,92,1,1,1019.53,17.00,App Móvil,Completado
+V434,2024-02-17,98,9,5,1003.73,1.00,App Móvil,Completado
+V435,2024-03-22,64,9,1,479.81,10.00,Teléfono,Completado
+V436,2024-02-24,21,15,4,101.41,18.00,Tienda Física,Devuelto
+V437,2024-04-24,100,13,2,961.69,28.00,App Móvil,Completado
+V438,2024-08-19,19,7,5,509.66,20.00,Tienda Física,Completado
+V439,2024-04-11,8,11,1,601.57,7.00,Tienda Física,Pendiente
+V440,2024-03-26,22,16,5,121.55,27.00,App Móvil,Pendiente
+V441,2024-08-27,NULL,19,2,570.18,30.00,App Móvil,Pendiente
+V442,2024-01-14,61,4,5,695.15,14.00,Teléfono,Completado
+V443,2024-02-18,53,1,2,318.39,15.00,Tienda Física,Completado
+V444,2024-12-15,4,12,4,1137.72,20.00,Teléfono,Completado
+V445,2024-11-03,68,19,4,910.49,25.00,App Móvil,Completado
+V446,2024-10-11,87,12,1,481.61,11.00,App Móvil,Pendiente
+V447,2024-12-03,18,19,2,847.26,27.00,App Móvil,Completado
+V448,2024-06-12,55,4,1,593.61,15.00,Tienda Física,Devuelto
+V449,2024-10-12,9,3,4,513.98,3.00,App Móvil,Completado
+V450,2024-02-23,27,5,1,1260.75,15.00,Tienda Física,Devuelto
+V451,2024-08-24,9,19,2,680.31,10.00,Tienda Física,Devuelto
+V452,2024-10-22,57,9,5,1028.26,7.00,Teléfono,Completado
+V453,2024-05-25,37,6,2,217.42,5.00,App Móvil,Completado
+V454,04/04/2024,17,11,3,735.61,11.00,App Móvil,Completado
+V455,2024-08-18,16,11,4,1001.39,4.00,Web,Pendiente
+V456,2024-09-11,38,15,5,1041.45,10.00,Web,Devuelto
+V457,2024-01-05,4,7,2,129.30,18.00,App Móvil,Completado
+V458,2024-04-01,87,20,1,518.81,19.00,Web,Completado
+V459,2024-07-05,50,18,3,407.43,2.00,App Móvil,Devuelto
+V460,2024-12-14,94,20,4,544.31,2.00,App Móvil,Completado
+V461,2024-05-16,43,9,5,124.10,13.00,App Móvil,Pendiente
+V462,2024-08-23,26,10,4,642.86,26.00,Tienda Física,Devuelto
+V463,2024-09-24,NULL,16,-1,1243.27,3.00,Tienda Física,Devuelto
+V464,2024-03-16,4,12,3,1262.11,18.00,Teléfono,Pendiente
+V465,2024-07-28,89,6,3,752.09,18.00,Web,Completado
+V466,2024-06-15,21,10,3,1186.61,9.00,Web,Pendiente
+V467,2024-04-25,77,10,5,417.91,8.00,Tienda Física,Completado
+V468,2024-09-19,18,6,3,541.47,3.00,App Móvil,Completado
+V469,2024-09-08,72,4,5,929.19,13.00,Teléfono,Completado
+V470,2024-02-27,NULL,17,3,580.10,24.00,Tienda Física,Completado
+V471,10/12/2024,29,3,2,406.58,13.00,Web,Completado
+V472,2024-01-25,26,2,5,615.12,2.00,Tienda Física,Completado
+V473,2024-02-26,76,9,2,47.74,30.00,Tienda Física,Completado
+V473,2024-03-28,31,7,1,755.79,22.00,App Móvil,Completado
+V475,2024-03-25,13,6,5,622.38,14.00,Web,Completado
+V476,2024-06-13,53,12,3,152.31,22.00,Tienda Física,Pendiente
+V477,2024-12-02,50,8,5,896.29,17.00,Teléfono,Completado
+V478,2024-07-07,61,4,3,1298.35,12.00,Teléfono,Pendiente
+V479,2024-11-22,52,12,1,1161.23,6.00,Tienda Física,Completado
+V480,2024-10-28,55,13,3,998.10,11.00,Teléfono,Pendiente
+V481,2024-07-16,59,1,3,307.76,3.00,Web,Completado
+V482,22/08/2024,78,17,2,813.97,24.00,Teléfono,Devuelto
+V483,2024-04-10,34,14,5,1238.83,28.00,Web,Devuelto
+V484,2024-08-11,5,6,5,1015.40,15.00,Teléfono,Completado
+V485,2024-05-23,73,6,5,748.15,16.00,Web,Devuelto
+V486,2024-05-16,87,12,3,46.31,11.00,Web,Completado
+V487,2024-07-04,53,3,2,846.03,27.00,Tienda Física,Completado
+V488,06/06/2024,59,16,4,1172.82,18.00,Web,Completado
+V489,2024-07-19,63,11,2,658.57,5.00,Tienda Física,Completado
+V490,2024-07-07,10,19,5,352.05,12.00,App Móvil,Pendiente
+V491,2024-12-03,76,12,1,695.07,25.00,Web,Completado
+V492,2024-09-26,41,18,4,674.83,5.00,Web,Pendiente
+V493,2024-03-19,96,14,3,697.21,29.00,Web,Pendiente
+V494,2024-04-12,96,3,3,539.24,20.00,App Móvil,Devuelto
+V495,2024-05-27,88,10,4,203.45,14.00,Teléfono,Pendiente
+V496,2024-07-14,21,6,1,1046.56,20.00,Web,Devuelto
+V497,2024-01-02,78,3,1,535.04,12.00,App Móvil,Completado
+V498,2024-02-19,67,3,5,1211.71,7.00,Web,Completado
+V499,2024-06-27,96,9,4,147.79,14.00,Teléfono,Completado
+V500,2024-10-02,15,5,4,327.79,11.00,Teléfono,Completado
+V501,2024-05-01,5,18,1,1027.56,12.00,Tienda Física,Completado
+V502,2024-11-04,57,8,4,1194.13,9.00,App Móvil,Completado
+V503,2024-08-21,83,16,1,113.32,15.00,Teléfono,Completado
+V504,2024-12-14,21,18,5,552.92,23.00,Tienda Física,Devuelto
+V505,2024-12-01,24,10,2,-99.99,10.00,Web,Completado
+V506,2024-03-08,84,16,5,1032.51,27.00,App Móvil,Completado
+V507,2024-03-22,37,19,4,517.61,7.00,Web,Completado
+V508,2024-09-21,12,20,2,1108.86,13.00,Tienda Física,Completado
+V509,2024-02-12,2,16,4,1207.49,3.00,App Móvil,Completado
+V510,2024-04-28,96,10,2,276.52,23.00,App Móvil,Devuelto
+V511,2024-03-14,NULL,15,2,1180.45,2.00,Web,Devuelto
+V512,2024-03-28,88,4,4,959.57,17.00,Web,Completado
+V512,2024-06-08,78,17,5,1054.71,19.00,Teléfono,Completado
+V514,2024-07-22,72,15,2,659.83,4.00,Web,Completado
+V515,2024-12-17,41,12,2,1265.65,29.00,Teléfono,Completado
+V516,2024-05-20,67,5,2,1292.99,17.00,Teléfono,Completado
+V517,2024-04-05,61,2,4,1293.81,14.00,Tienda Física,Pendiente
+V518,2024-08-15,19,17,1,376.51,26.00,Tienda Física,Pendiente
+V519,2024-11-19,1,16,5,1197.33,21.00,Web,Completado
+V520,2024-01-10,51,16,1,208.37,14.00,Tienda Física,Pendiente
+V521,2024-11-01,80,19,3,1299.77,4.00,App Móvil,Completado
+V522,2024-11-10,10,13,5,524.53,2.00,Web,Completado
+V523,2024-03-13,97,10,2,643.19,28.00,App Móvil,Completado
+V524,2024-11-04,63,14,4,736.34,25.00,Tienda Física,Pendiente
+V525,2024-03-14,66,16,4,845.42,16.00,Web,Completado
+V526,2024-08-14,39,14,2,397.53,9.00,Web,Pendiente
+V527,2024-02-02,53,17,5,468.54,0.00,Web,Devuelto
+V528,2024-03-26,11,15,3,944.08,19.00,Tienda Física,Completado
+V529,2024-03-07,78,1,1,33.11,5.00,Teléfono,Devuelto
+V530,2024-12-13,78,13,3,1266.36,25.00,Tienda Física,Completado
+V531,05/03/2024,3,8,2,279.91,13.00,App Móvil,Completado
+V532,2024-05-25,3,1,2,584.39,27.00,Teléfono,Pendiente
+V533,2024-04-07,51,14,1,1103.44,27.00,Teléfono,Pendiente
+V534,2024-10-24,63,16,5,798.83,7.00,Web,Pendiente
+V535,2024-01-14,35,12,4,160.85,14.00,Teléfono,Completado
+V536,2024-03-10,57,15,2,893.62,4.00,Tienda Física,Devuelto
+V537,2024-07-27,47,16,2,374.37,4.00,App Móvil,Completado
+V538,2024-03-20,64,9,2,1299.05,11.00,App Móvil,Completado
+V539,2024-09-02,15,12,1,637.41,24.00,Web,Pendiente
+V540,2024-05-05,78,4,1,574.80,3.00,Web,Pendiente
+V541,2024-01-17,27,16,2,923.53,23.00,Web,Completado
+V542,2024-11-12,26,16,4,18.50,10.00,Tienda Física,Pendiente
+V543,2024-03-03,54,8,2,982.02,4.00,Teléfono,Devuelto
+V544,2024-07-15,88,17,1,1003.50,30.00,Web,Completado
+V545,2024-06-11,56,2,1,837.49,20.00,Tienda Física,Devuelto
+V546,2024-07-22,93,17,3,-99.99,19.00,App Móvil,Devuelto
+V547,2024-08-21,80,7,3,1018.22,28.00,Tienda Física,Completado
+V548,2024-01-18,95,18,5,376.27,9.00,Tienda Física,Completado
+V549,2024-01-01,34,2,3,1283.17,26.00,Tienda Física,Completado
+V550,2024-11-17,84,8,4,960.55,25.00,App Móvil,Completado
+V551,2024-05-10,74,19,4,329.45,6.00,Tienda Física,Devuelto
+V552,2024-02-05,11,12,4,624.37,21.00,Teléfono,Pendiente
+V553,2024-09-17,75,14,4,898.83,26.00,App Móvil,Completado
+V554,2024-09-05,91,6,5,284.31,30.00,Tienda Física,Completado
+V555,2024-10-28,74,10,5,489.19,9.00,Teléfono,Completado
+V555,2024-03-05,40,18,2,964.16,11.00,Web,Completado
+V557,2024-07-16,44,5,4,1085.45,16.00,Teléfono,Devuelto
+V558,2024-11-15,12,18,5,310.34,1.00,Teléfono,Completado
+V559,2024-11-03,74,7,3,169.68,30.00,Web,Pendiente
+V560,2024-09-07,3,8,5,34.48,26.00,Teléfono,Completado
+V561,2024-09-20,63,17,1,242.86,10.00,Teléfono,Completado
+V562,2024-02-04,37,6,3,208.95,1.00,Tienda Física,Completado
+V563,2024-01-23,41,2,3,1224.63,6.00,App Móvil,Pendiente
+V564,2024-10-08,50,16,3,609.62,0.00,Teléfono,Completado
+V565,2024-01-09,13,15,5,171.99,2.00,App Móvil,Completado
+V566,2024-06-18,69,20,5,11.29,9.00,App Móvil,Completado
+V567,2024-01-16,88,10,3,284.45,1.00,App Móvil,Pendiente
+V568,2024-10-03,16,17,5,1142.98,30.00,Tienda Física,Completado
+V569,2024-11-09,35,1,3,603.14,29.00,App Móvil,Completado
+V570,16/10/2024,NULL,18,5,917.26,2.00,Web,Pendiente
+V571,2024-01-27,16,1,4,471.78,3.00,Teléfono,Completado
+V572,15/04/2024,98,8,3,1063.00,7.00,Teléfono,Completado
+V573,2024-01-09,78,9,2,833.58,18.00,Teléfono,Completado
+V574,2024-09-07,88,9,2,175.44,29.00,App Móvil,Pendiente
+V575,2024-12-26,3,1,5,888.08,30.00,Teléfono,Completado
+V576,2024-06-14,16,8,4,677.26,1.00,Tienda Física,Devuelto
+V577,2024-09-15,43,14,5,1287.44,30.00,Web,Completado
+V578,2024-04-06,81,11,4,40.99,26.00,Tienda Física,Completado
+V579,2024-02-16,7,20,5,1227.18,14.00,Web,Devuelto
+V580,2024-10-04,5,2,1,89.98,9.00,Teléfono,Completado
+V581,2024-02-22,49,20,5,310.71,0.00,Teléfono,Devuelto
+V582,2024-08-26,13,4,1,433.37,0.00,Web,Pendiente
+V583,2024-04-19,46,2,5,323.67,4.00,Tienda Física,Pendiente
+V584,2024-07-17,40,11,5,200.16,9.00,Tienda Física,Completado
+V585,2024-09-19,31,7,5,554.46,20.00,App Móvil,Completado
+V586,2024-06-07,60,10,3,740.27,13.00,Tienda Física,Completado
+V587,2024-02-15,64,7,1,904.25,7.00,Teléfono,Completado
+V588,2024-12-13,1,15,1,725.55,6.00,Tienda Física,Completado
+V589,2024-01-07,34,6,3,327.29,26.00,Tienda Física,Completado
+V590,2024-01-27,15,6,2,319.79,30.00,Teléfono,Completado
+V591,2024-02-05,25,8,4,420.16,29.00,Web,Pendiente
+V592,2024-10-07,20,17,1,371.29,30.00,Teléfono,Completado
+V593,2024-12-03,79,12,5,1148.32,15.00,Teléfono,Completado
+V594,2024-06-23,92,19,4,527.22,20.00,Web,Completado
+V595,2024-04-07,28,18,4,1216.79,2.00,App Móvil,Completado
+V596,2024-05-15,6,12,5,591.99,25.00,Teléfono,Completado
+V597,13/05/2024,34,18,3,389.93,20.00,Web,Completado
+V598,2024-04-04,70,9,2,332.53,6.00,App Móvil,Pendiente
+V599,2024-05-01,45,1,4,1070.20,15.00,App Móvil,Devuelto
+V600,2024-04-08,30,3,5,942.04,10.00,App Móvil,Devuelto
+V601,2024-12-14,72,1,2,175.57,15.00,Tienda Física,Completado
+V602,2024-04-14,98,2,5,767.17,29.00,App Móvil,Completado
+V603,2024-06-19,78,18,4,273.42,12.00,App Móvil,Devuelto
+V604,2024-02-11,39,20,1,239.15,15.00,Web,Completado
+V605,2024-04-03,27,6,5,84.11,10.00,Teléfono,Devuelto
+V606,2024-03-04,96,16,2,275.32,5.00,Tienda Física,Pendiente
+V607,2024-04-17,26,8,-1,92.52,16.00,Tienda Física,Pendiente
+V608,2024-08-15,12,13,4,1097.00,19.00,App Móvil,Devuelto
+V609,2024-04-06,59,2,2,133.24,7.00,App Móvil,Completado
+V610,2024-11-18,90,4,2,540.55,11.00,Web,Completado
+V611,2024-09-25,22,15,5,44.47,12.00,Tienda Física,Devuelto
+V612,13/04/2024,91,3,3,608.88,17.00,App Móvil,Devuelto
+V613,2024-03-16,22,13,5,389.45,5.00,Web,Completado
+V614,2024-11-09,28,17,5,908.80,20.00,Web,Devuelto
+V615,2024-12-10,7,3,2,493.29,0.00,Teléfono,Completado
+V616,2024-01-11,9,6,1,1081.28,1.00,Teléfono,Pendiente
+V617,2024-02-27,25,4,5,561.97,11.00,Tienda Física,Completado
+V618,2024-01-13,NULL,12,2,1061.46,1.00,Web,Completado
+V619,2024-07-10,14,13,5,1247.15,21.00,App Móvil,Completado
+V620,2024-03-21,86,15,3,-99.99,12.00,App Móvil,Pendiente
+V621,2024-10-23,79,20,1,961.91,2.00,Web,Completado
+V622,2024-06-16,27,11,2,781.52,4.00,Tienda Física,Completado
+V623,2024-11-26,54,11,3,305.42,7.00,App Móvil,Pendiente
+V624,2024-01-22,90,1,5,682.70,2.00,Teléfono,Completado
+V625,2024-04-02,27,8,2,1082.27,16.00,Web,Devuelto
+V626,2024-12-15,32,7,5,378.11,8.00,Teléfono,Completado
+V627,2024-06-13,55,1,4,1067.29,24.00,Teléfono,Devuelto
+V628,2024-02-25,69,13,2,608.11,17.00,Teléfono,Completado
+V629,2024-06-05,25,13,-1,952.18,29.00,Teléfono,Devuelto
+V630,2024-12-12,76,6,1,170.58,6.00,Teléfono,Completado
+V631,2024-12-12,89,8,1,1205.21,15.00,Web,Completado
+V632,2024-11-23,83,20,5,888.58,18.00,App Móvil,Completado
+V633,2024-02-25,50,14,5,113.65,5.00,Teléfono,Completado
+V634,2024-12-10,49,4,4,1202.37,20.00,Tienda Física,Completado
+V635,2024-05-24,90,14,2,12.04,16.00,Teléfono,Completado
+V636,2024-12-14,91,7,4,1233.54,5.00,App Móvil,Completado
+V637,2024-12-06,53,3,5,831.00,12.00,Web,Completado
+V638,11/02/2024,63,1,1,-99.99,21.00,Web,Completado
+V639,2024-04-17,67,14,3,620.47,10.00,Tienda Física,Completado
+V640,2024-06-27,52,1,1,1136.27,14.00,Teléfono,Completado
+V641,2024-01-20,90,16,2,807.67,16.00,Teléfono,Completado
+V642,2024-01-21,3,8,1,959.20,19.00,Teléfono,Devuelto
+V643,2024-12-20,61,5,1,389.08,27.00,Web,Completado
+V644,2024-08-26,71,18,4,585.71,7.00,App Móvil,Completado
+V645,2024-03-25,14,9,1,1208.37,7.00,Tienda Física,Devuelto
+V646,2024-11-04,82,19,1,439.31,24.00,Web,Completado
+V647,2024-07-23,84,9,5,573.68,3.00,Tienda Física,Completado
+V648,2024-02-03,25,13,1,174.37,18.00,Web,Completado
+V649,2024-01-19,55,20,3,1214.76,18.00,App Móvil,Completado
+V650,2024-07-01,19,20,3,654.78,9.00,App Móvil,Completado
+V651,2024-10-11,16,13,5,1079.01,1.00,Tienda Física,Completado
+V652,2024-12-07,29,13,1,1011.09,9.00,App Móvil,Completado
+V653,2024-09-13,45,7,4,947.51,22.00,Teléfono,Completado
+V654,2024-03-11,7,16,3,221.17,9.00,App Móvil,Completado
+V655,2024-04-26,2,13,5,1023.29,30.00,Teléfono,Completado
+V656,2024-01-04,7,13,5,775.48,7.00,Web,Completado
+V657,2024-04-13,23,3,4,1288.60,24.00,Teléfono,Devuelto
+V658,2024-05-21,16,1,1,872.74,18.00,Teléfono,Completado
+V659,2024-12-24,50,18,4,171.56,5.00,Teléfono,Completado
+V660,2024-07-18,68,4,5,705.29,24.00,App Móvil,Completado
+V661,2024-03-28,72,6,3,176.17,2.00,Tienda Física,Completado
+V662,2024-02-04,70,10,1,69.55,21.00,Teléfono,Completado
+V663,2024-10-16,46,8,5,137.72,1.00,App Móvil,Completado
+V664,2024-05-28,78,3,5,175.75,17.00,Tienda Física,Completado
+V665,2024-07-21,11,9,4,194.78,20.00,App Móvil,Completado
+V666,2024-10-22,21,20,2,1026.24,7.00,Web,Completado
+V667,2024-02-18,9,8,1,440.24,8.00,Web,Completado
+V668,2024-07-08,16,12,3,1050.77,22.00,Tienda Física,Pendiente
+V669,2024-05-20,41,18,4,1049.85,17.00,Teléfono,Devuelto
+V670,2024-10-05,92,12,2,742.15,22.00,App Móvil,Pendiente
+V671,2024-07-23,46,8,5,1238.88,9.00,Web,Completado
+V672,2024-07-25,11,10,2,223.00,17.00,Teléfono,Completado
+V673,2024-07-22,62,1,5,533.06,22.00,Teléfono,Pendiente
+V674,2024-12-12,68,17,1,1254.40,28.00,App Móvil,Completado
+V675,2024-02-12,7,8,4,1260.95,26.00,Web,Completado
+V676,2024-05-16,95,17,4,403.22,26.00,Web,Devuelto
+V677,2024-10-28,79,6,3,16.65,12.00,Tienda Física,Completado
+V678,2024-02-14,66,9,4,638.76,7.00,Teléfono,Devuelto
+V679,2024-06-10,69,5,1,856.60,11.00,Teléfono,Completado
+V680,2024-06-28,37,7,4,437.27,30.00,Teléfono,Completado
+V681,2024-02-14,88,13,3,1016.64,4.00,Web,Completado
+V682,2024-01-05,99,1,1,451.36,13.00,Teléfono,Completado
+V683,2024-05-16,80,9,5,372.67,22.00,App Móvil,Devuelto
+V684,2024-04-16,90,5,5,1290.39,7.00,Web,Completado
+V685,2024-07-02,19,17,5,1125.01,9.00,App Móvil,Completado
+V686,2024-06-14,83,14,1,371.92,7.00,Tienda Física,Completado
+V687,02/03/2024,42,9,4,792.41,30.00,Teléfono,Completado
+V688,2024-06-10,88,19,2,966.27,16.00,Tienda Física,Completado
+V689,2024-11-09,14,7,5,766.66,6.00,Teléfono,Completado
+V690,2024-02-18,61,14,2,208.24,17.00,Tienda Física,Pendiente
+V691,2024-06-12,56,6,4,1238.65,19.00,Tienda Física,Completado
+V692,2024-05-02,89,3,4,696.89,5.00,Teléfono,Pendiente
+V693,2024-07-18,35,17,1,290.97,14.00,Tienda Física,Completado
+V694,2024-04-10,22,9,5,60.43,29.00,App Móvil,Completado
+V695,2024-01-21,27,11,1,826.16,2.00,Tienda Física,Completado
+V696,2024-07-20,81,1,3,1255.14,17.00,Web,Devuelto
+V697,2024-11-09,71,13,4,356.74,4.00,Teléfono,Completado
+V698,2024-12-24,62,19,2,1062.12,15.00,App Móvil,Completado
+V699,2024-01-10,51,13,2,102.94,3.00,App Móvil,Completado
+V700,2024-10-04,NULL,20,1,1003.45,0.00,Web,Completado
+V701,2024-09-24,11,10,4,1161.18,10.00,Teléfono,Completado
+V702,2024-04-02,70,14,1,392.79,4.00,Web,Completado
+V703,2024-01-08,84,16,4,932.16,5.00,Web,Completado
+V704,2024-02-10,16,17,1,789.81,10.00,App Móvil,Devuelto
+V705,2024-03-22,37,9,1,654.03,25.00,Web,Completado
+V706,2024-03-25,50,9,4,155.98,4.00,Web,Completado
+V707,2024-03-06,64,8,4,831.22,12.00,Teléfono,Pendiente
+V708,2024-08-18,30,8,5,689.76,22.00,Web,Completado
+V709,2024-06-01,47,5,2,86.85,9.00,Teléfono,Completado
+V710,2024-09-14,8,1,1,918.11,22.00,Teléfono,Completado
+V711,2024-01-23,62,3,2,481.17,0.00,Teléfono,Completado
+V712,2024-03-16,90,1,4,445.16,9.00,Web,Completado
+V713,21/01/2024,65,18,4,887.08,22.00,Tienda Física,Pendiente
+V714,2024-09-10,21,7,1,1271.52,12.00,Web,Completado
+V715,2024-07-06,78,13,4,851.98,5.00,Web,Completado
+V716,2024-11-14,10,3,3,374.05,6.00,Web,Completado
+V717,2024-04-18,31,2,5,737.22,1.00,Tienda Física,Completado
+V718,2024-05-01,51,4,3,946.14,10.00,Teléfono,Pendiente
+V719,2024-02-17,76,5,4,1109.11,21.00,Teléfono,Completado
+V720,2024-11-03,28,17,2,217.75,23.00,Tienda Física,Devuelto
+V721,2024-03-11,56,5,4,1296.14,18.00,Teléfono,Completado
+V722,2024-01-05,12,9,4,1214.93,18.00,Tienda Física,Completado
+V723,2024-02-03,34,4,3,580.24,18.00,Teléfono,Completado
+V724,2024-06-28,80,11,2,671.10,11.00,Web,Devuelto
+V725,2024-09-15,88,1,1,325.81,4.00,Web,Completado
+V726,2024-07-06,29,18,4,460.13,28.00,Teléfono,Completado
+V727,2024-02-06,51,20,2,93.17,15.00,App Móvil,Devuelto
+V728,2024-02-09,61,13,2,50.41,1.00,Tienda Física,Devuelto
+V729,2024-08-07,98,9,3,237.18,12.00,Web,Completado
+V730,2024-12-15,86,11,2,129.25,30.00,Tienda Física,Completado
+V731,2024-04-12,69,19,2,573.45,12.00,Web,Pendiente
+V732,2024-10-07,79,5,3,-99.99,15.00,Tienda Física,Completado
+V733,2024-11-14,58,2,2,834.20,6.00,App Móvil,Devuelto
+V733,2024-12-18,28,12,2,754.12,0.00,Tienda Física,Completado
+V735,2024-09-27,84,17,4,464.35,24.00,Tienda Física,Completado
+V736,2024-03-15,77,14,4,1100.17,20.00,Tienda Física,Pendiente
+V737,2024-02-03,84,20,-1,143.74,29.00,Web,Devuelto
+V738,2024-09-19,54,4,4,157.71,11.00,Teléfono,Devuelto
+V739,2024-11-23,48,14,5,1144.69,21.00,App Móvil,Completado
+V740,02/07/2024,48,19,5,783.93,13.00,App Móvil,Pendiente
+V741,2024-07-07,7,6,5,1221.82,12.00,Tienda Física,Pendiente
+V742,2024-03-14,17,9,5,1097.51,26.00,App Móvil,Completado
+V743,2024-04-03,81,3,2,922.77,18.00,Teléfono,Completado
+V744,2024-12-24,81,18,2,1168.30,26.00,App Móvil,Devuelto
+V745,2024-05-22,19,4,5,153.10,3.00,App Móvil,Completado
+V746,2024-05-06,47,3,2,643.44,15.00,Web,Completado
+V747,2024-11-14,58,20,2,1175.69,27.00,Web,Completado
+V748,2024-06-12,70,20,-1,338.31,0.00,Web,Pendiente
+V749,2024-09-25,15,5,1,293.49,8.00,Tienda Física,Devuelto
+V750,2024-04-03,38,9,4,1230.79,5.00,App Móvil,Completado
+V751,2024-07-04,40,14,2,639.30,19.00,Tienda Física,Completado
+V752,2024-10-04,73,9,1,1157.39,18.00,Teléfono,Completado
+V753,2024-10-27,68,6,1,1053.66,11.00,App Móvil,Completado
+V754,2024-04-22,41,19,3,934.68,25.00,Tienda Física,Completado
+V755,2024-09-03,68,3,5,794.20,18.00,Teléfono,Devuelto
+V756,2024-06-27,64,11,3,170.08,18.00,Teléfono,Completado
+V757,2024-10-01,74,18,4,1095.72,29.00,Web,Completado
+V758,2024-11-01,54,11,3,456.11,15.00,Web,Devuelto
+V759,2024-05-23,83,8,1,1219.64,1.00,Web,Completado
+V760,2024-02-11,29,18,2,1057.84,0.00,Web,Completado
+V761,04/01/2024,34,5,5,499.63,18.00,Teléfono,Completado
+V762,2024-03-11,53,16,1,320.28,8.00,Tienda Física,Devuelto
+V763,2024-04-03,11,3,2,958.50,2.00,Teléfono,Completado
+V764,2024-04-01,50,17,1,1060.05,27.00,Tienda Física,Completado
+V765,2024-12-15,14,20,2,507.39,16.00,App Móvil,Devuelto
+V766,2024-04-03,40,4,5,200.00,7.00,Web,Devuelto
+V767,09/03/2024,58,5,1,118.45,12.00,Teléfono,Pendiente
+V768,2024-06-02,7,9,4,254.39,16.00,Teléfono,Pendiente
+V769,2024-07-04,15,18,1,752.05,3.00,Tienda Física,Completado
+V770,2024-10-23,13,10,3,230.63,22.00,Tienda Física,Completado
+V771,2024-02-06,62,11,2,889.06,28.00,Teléfono,Completado
+V771,2024-01-22,23,12,1,990.74,15.00,Web,Devuelto
+V773,2024-04-16,73,5,3,687.60,24.00,Web,Completado
+V774,2024-05-26,95,1,5,637.58,26.00,Tienda Física,Completado
+V775,2024-12-11,77,14,3,949.40,27.00,App Móvil,Completado
+V776,16/06/2024,90,13,3,125.16,20.00,Web,Completado
+V777,2024-11-22,68,9,3,514.42,9.00,App Móvil,Completado
+V778,2024-10-17,16,4,4,1032.36,0.00,Teléfono,Completado
+V779,2024-08-22,80,1,2,381.86,14.00,Web,Completado
+V780,2024-05-27,40,5,-1,1086.00,11.00,Tienda Física,Pendiente
+V781,2024-11-25,92,2,2,1194.56,15.00,Tienda Física,Completado
+V782,2024-11-21,13,11,3,233.56,25.00,App Móvil,Completado
+V783,2024-05-05,40,14,5,604.89,3.00,App Móvil,Pendiente
+V784,2024-08-23,92,1,3,552.45,29.00,Web,Devuelto
+V785,2024-02-25,32,10,3,710.82,1.00,Teléfono,Completado
+V786,22/07/2024,67,4,1,358.53,10.00,Web,Completado
+V787,2024-10-16,16,5,5,78.40,17.00,Teléfono,Completado
+V788,2024-04-22,81,3,1,814.53,0.00,App Móvil,Pendiente
+V789,2024-02-17,61,13,5,81.79,15.00,App Móvil,Completado
+V790,2024-09-09,85,8,4,37.94,5.00,App Móvil,Devuelto
+V791,2024-08-10,76,14,3,909.97,26.00,Teléfono,Completado
+V792,2024-01-10,2,2,1,1162.26,29.00,Tienda Física,Completado
+V793,2024-08-24,NULL,17,5,659.14,12.00,Web,Completado
+V794,2024-11-05,44,13,2,993.76,2.00,Teléfono,Devuelto
+V795,2024-08-20,65,19,5,910.12,11.00,Teléfono,Completado
+V796,2024-01-01,13,8,4,624.57,3.00,App Móvil,Devuelto
+V797,2024-07-03,5,1,1,492.88,29.00,App Móvil,Completado
+V798,2024-02-23,82,8,2,643.52,6.00,App Móvil,Devuelto
+V799,2024-09-26,4,12,1,1054.91,24.00,Teléfono,Pendiente
+V800,2024-09-28,94,16,5,1083.80,16.00,Tienda Física,Completado
+V801,2024-10-18,57,17,4,744.21,9.00,Web,Completado
+V802,2024-08-08,3,3,3,334.28,27.00,App Móvil,Completado
+V803,2024-02-18,79,19,4,714.26,15.00,Tienda Física,Completado
+V804,2024-01-11,98,2,2,956.70,7.00,Teléfono,Completado
+V805,2024-10-20,5,3,1,781.61,28.00,Teléfono,Completado
+V806,24/05/2024,65,8,3,401.41,0.00,Web,Completado
+V807,2024-04-18,88,5,5,509.39,13.00,Teléfono,Pendiente
+V808,2024-03-04,48,19,3,84.72,0.00,App Móvil,Devuelto
+V809,2024-12-25,73,2,1,332.40,4.00,Teléfono,Completado
+V810,2024-05-02,32,3,2,627.52,2.00,Tienda Física,Pendiente
+V811,2024-04-16,29,8,3,1016.47,16.00,Tienda Física,Completado
+V812,2024-12-18,53,17,5,111.20,7.00,Tienda Física,Pendiente
+V813,2024-04-04,19,4,2,848.38,0.00,Teléfono,Completado
+V814,2024-05-09,11,15,5,34.31,1.00,App Móvil,Completado
+V815,2024-07-06,85,11,5,1219.02,29.00,Tienda Física,Pendiente
+V816,25/04/2024,80,4,4,1207.85,17.00,Teléfono,Completado
+V817,2024-09-15,99,8,2,612.86,4.00,Web,Completado
+V818,2024-11-09,70,9,5,804.06,25.00,Web,Completado
+V819,2024-05-19,23,16,1,611.71,20.00,App Móvil,Devuelto
+V820,2024-01-19,79,9,1,342.83,27.00,Teléfono,Completado
+V821,2024-04-21,84,15,1,247.69,18.00,Tienda Física,Completado
+V822,2024-09-23,34,2,1,1116.16,19.00,App Móvil,Completado
+V823,2024-02-03,10,3,3,1079.59,20.00,Teléfono,Completado
+V824,2024-03-01,43,6,3,1265.82,11.00,Web,Completado
+V825,19/03/2024,41,13,5,929.56,26.00,Web,Completado
+V826,2024-07-25,10,14,2,1297.18,17.00,Web,Pendiente
+V827,2024-01-20,57,8,2,388.05,25.00,Tienda Física,Completado
+V828,2024-08-11,31,12,4,464.06,20.00,Teléfono,Pendiente
+V829,2024-04-15,17,5,2,535.83,19.00,Tienda Física,Completado
+V830,2024-06-11,65,6,5,1147.06,28.00,Teléfono,Completado
+V831,2024-03-04,92,6,1,53.96,2.00,App Móvil,Pendiente
+V832,2024-09-13,52,11,2,163.55,18.00,Web,Completado
+V833,2024-02-24,53,6,4,625.47,23.00,Web,Completado
+V834,2024-01-19,59,4,4,942.07,7.00,Tienda Física,Devuelto
+V835,2024-06-02,75,5,4,505.45,1.00,App Móvil,Devuelto
+V836,2024-09-09,13,6,2,363.26,9.00,Tienda Física,Pendiente
+V837,2024-02-08,27,18,5,45.28,17.00,App Móvil,Completado
+V838,2024-08-27,37,15,5,583.82,9.00,Web,Completado
+V839,2024-08-14,18,8,1,1046.70,23.00,Web,Completado
+V840,2024-03-17,95,14,1,416.10,3.00,Tienda Física,Completado
+V841,2024-09-22,82,7,2,495.31,8.00,Teléfono,Completado
+V842,2024-08-27,17,1,1,1115.73,13.00,Web,Devuelto
+V843,2024-09-20,54,16,5,763.23,16.00,App Móvil,Completado
+V844,2024-04-10,81,10,3,391.09,13.00,Teléfono,Completado
+V845,2024-04-22,41,16,3,919.22,26.00,Teléfono,Pendiente
+V846,2024-07-22,65,11,4,1005.62,13.00,Teléfono,Devuelto
+V847,2024-07-13,63,8,3,68.86,18.00,App Móvil,Pendiente
+V848,2024-04-25,79,13,2,35.70,2.00,Tienda Física,Completado
+V849,2024-09-03,47,10,2,520.23,25.00,App Móvil,Completado
+V850,2024-06-14,2,16,1,689.26,1.00,App Móvil,Completado
+V851,2024-05-01,32,9,1,497.44,27.00,Web,Completado
+V852,2024-02-17,54,13,5,205.88,6.00,Tienda Física,Completado
+V853,2024-07-17,59,14,3,753.30,2.00,App Móvil,Devuelto
+V854,2024-09-09,69,13,4,-99.99,30.00,Tienda Física,Pendiente
+V855,2024-12-04,4,10,2,625.08,10.00,App Móvil,Completado
+V856,2024-02-18,63,19,1,805.27,24.00,App Móvil,Completado
+V857,2024-08-09,20,7,5,1134.14,24.00,Teléfono,Pendiente
+V858,2024-08-11,60,4,5,964.19,13.00,Web,Devuelto
+V859,25/03/2024,16,16,4,156.63,5.00,Teléfono,Completado
+V860,2024-12-28,38,11,3,1145.49,19.00,Tienda Física,Pendiente
+V861,2024-11-06,27,11,3,334.10,29.00,App Móvil,Completado
+V861,2024-09-23,NULL,7,2,1291.37,6.00,Web,Pendiente
+V863,2024-08-11,77,1,3,1149.51,29.00,App Móvil,Completado
+V864,2024-05-27,94,7,5,1215.26,2.00,App Móvil,Completado
+V865,2024-12-07,14,19,5,998.21,19.00,Tienda Física,Pendiente
+V866,2024-11-16,NULL,6,2,1046.33,15.00,Web,Completado
+V867,2024-02-02,55,13,3,990.41,12.00,Teléfono,Devuelto
+V868,2024-06-10,11,5,2,1229.68,26.00,Teléfono,Pendiente
+V869,2024-08-16,16,15,4,239.64,24.00,Tienda Física,Devuelto
+V870,2024-04-20,25,12,2,1294.12,16.00,App Móvil,Completado
+V871,2024-10-10,33,16,1,53.25,12.00,Web,Completado
+V872,2024-05-21,4,16,4,825.59,23.00,Web,Completado
+V873,2024-06-01,91,15,2,1085.94,20.00,Web,Completado
+V874,2024-02-28,25,6,1,876.87,28.00,Tienda Física,Pendiente
+V875,2024-01-22,86,3,2,656.97,5.00,Teléfono,Completado
+V876,2024-05-20,23,15,1,733.12,18.00,Web,Pendiente
+V877,2024-08-03,94,1,3,1255.84,6.00,Tienda Física,Devuelto
+V878,2024-02-24,88,13,2,962.16,22.00,Tienda Física,Completado
+V879,2024-05-05,25,9,2,390.46,2.00,Teléfono,Completado
+V880,2024-10-12,58,18,2,1086.79,18.00,App Móvil,Devuelto
+V881,2024-06-21,27,17,5,968.64,24.00,App Móvil,Completado
+V882,2024-04-15,67,19,2,612.75,12.00,Web,Completado
+V883,2024-12-04,2,12,4,845.77,9.00,App Móvil,Devuelto
+V884,2024-09-06,79,8,5,952.93,8.00,Tienda Física,Pendiente
+V885,2024-06-16,30,19,5,559.40,12.00,Web,Completado
+V886,2024-09-06,90,11,2,742.70,25.00,Web,Completado
+V887,2024-05-26,59,6,4,-99.99,9.00,Tienda Física,Completado
+V888,2024-03-08,93,12,5,492.79,3.00,Teléfono,Pendiente
+V889,2024-11-13,86,5,4,994.34,10.00,App Móvil,Devuelto
+V890,2024-06-10,55,19,5,639.92,0.00,App Móvil,Pendiente
+V891,2024-03-25,65,8,5,523.65,4.00,Teléfono,Completado
+V892,2024-01-07,50,16,4,411.31,1.00,Tienda Física,Devuelto
+V893,2024-03-06,14,13,1,955.15,25.00,Web,Completado
+V894,2024-06-05,59,2,-1,874.55,9.00,Teléfono,Completado
+V895,2024-12-21,58,4,4,1098.98,25.00,App Móvil,Devuelto
+V896,2024-09-25,20,17,-1,922.76,26.00,Teléfono,Devuelto
+V897,2024-01-15,63,11,1,895.44,21.00,Tienda Física,Completado
+V898,2024-09-09,3,2,3,778.55,17.00,Teléfono,Completado
+V899,2024-03-03,19,20,4,455.55,7.00,Teléfono,Completado
+V900,2024-02-11,93,10,1,1274.54,13.00,Teléfono,Completado
+V901,2024-03-24,11,10,4,1033.80,19.00,App Móvil,Completado
+V902,2024-06-19,56,6,2,876.16,21.00,Tienda Física,Completado
+V903,2024-01-14,85,4,3,1029.43,7.00,App Móvil,Completado
+V904,2024-12-11,94,13,4,828.86,15.00,Web,Completado
+V905,2024-06-11,60,9,4,910.07,12.00,Web,Pendiente
+V906,2024-02-21,11,15,5,386.45,0.00,App Móvil,Pendiente
+V907,2024-10-06,54,8,1,376.22,12.00,App Móvil,Devuelto
+V908,2024-10-28,28,13,5,1125.71,17.00,Teléfono,Completado
+V909,2024-04-14,99,11,1,896.03,16.00,Teléfono,Completado
+V910,2024-07-16,58,15,2,14.31,20.00,App Móvil,Completado
+V911,2024-07-19,53,3,1,188.76,19.00,Teléfono,Completado
+V912,2024-06-20,61,13,3,785.73,17.00,App Móvil,Completado
+V913,2024-08-12,61,7,2,387.95,18.00,Teléfono,Devuelto
+V914,2024-04-22,23,6,5,1046.76,7.00,Teléfono,Completado
+V915,24/01/2024,67,18,4,548.05,3.00,Web,Devuelto
+V916,2024-08-27,51,15,1,934.45,13.00,Web,Completado
+V917,2024-03-28,97,8,2,856.93,25.00,Teléfono,Completado
+V918,2024-05-04,59,15,4,986.50,10.00,Teléfono,Completado
+V919,2024-10-09,19,10,1,488.40,9.00,App Móvil,Pendiente
+V920,2024-11-10,38,8,2,387.11,0.00,App Móvil,Pendiente
+V921,2024-05-05,93,12,5,807.81,20.00,App Móvil,Pendiente
+V922,2024-09-11,63,3,5,634.36,10.00,App Móvil,Completado
+V923,2024-04-08,94,1,2,602.53,26.00,App Móvil,Completado
+V924,22/06/2024,43,3,3,699.83,25.00,Web,Devuelto
+V925,2024-10-17,95,20,2,935.42,8.00,Tienda Física,Completado
+V926,2024-12-07,17,16,1,324.68,14.00,Web,Pendiente
+V927,2024-01-11,62,20,1,138.84,15.00,Tienda Física,Pendiente
+V928,2024-01-19,93,1,2,829.06,8.00,Teléfono,Pendiente
+V929,2024-05-16,62,18,3,696.53,16.00,Tienda Física,Devuelto
+V930,2024-02-25,41,14,5,220.44,21.00,Tienda Física,Completado
+V931,2024-08-11,24,11,1,285.05,24.00,Teléfono,Completado
+V932,2024-11-10,87,6,2,521.15,19.00,App Móvil,Completado
+V933,2024-09-16,100,10,2,618.86,11.00,App Móvil,Completado
+V934,2024-06-24,58,13,5,548.09,1.00,Teléfono,Completado
+V935,2024-11-26,36,10,-1,279.11,26.00,Tienda Física,Completado
+V936,2024-06-14,72,3,2,577.73,7.00,App Móvil,Completado
+V937,2024-12-16,6,9,4,1182.46,19.00,Teléfono,Completado
+V938,2024-02-02,48,11,3,183.23,24.00,Teléfono,Completado
+V939,2024-03-19,12,17,3,994.00,26.00,Tienda Física,Completado
+V940,2024-03-25,90,7,3,475.99,5.00,Tienda Física,Devuelto
+V941,2024-04-15,91,14,5,39.85,13.00,Teléfono,Devuelto
+V942,2024-01-27,66,11,5,51.39,25.00,Teléfono,Completado
+V943,2024-10-11,73,3,5,695.97,18.00,Teléfono,Pendiente
+V944,2024-11-07,56,11,4,1145.90,2.00,App Móvil,Pendiente
+V945,2024-06-15,56,1,4,18.20,0.00,App Móvil,Completado
+V946,2024-07-05,87,19,5,868.37,29.00,Tienda Física,Pendiente
+V947,2024-03-07,24,18,5,1099.66,11.00,Web,Completado
+V948,2024-06-08,21,1,3,1196.64,4.00,Teléfono,Completado
+V949,2024-07-01,95,13,1,524.94,18.00,Web,Completado
+V950,2024-03-17,16,11,2,640.95,13.00,App Móvil,Completado
+V951,2024-02-26,66,14,4,-99.99,12.00,Web,Completado
+V952,2024-06-10,84,1,1,1055.12,30.00,Tienda Física,Completado
+V953,2024-01-05,2,20,2,616.06,25.00,App Móvil,Completado
+V954,2024-06-20,23,6,5,967.14,11.00,Web,Completado
+V955,2024-01-16,48,1,3,46.74,28.00,Teléfono,Completado
+V956,2024-12-28,70,12,5,228.96,28.00,App Móvil,Completado
+V957,2024-07-03,54,1,5,1115.42,9.00,Teléfono,Devuelto
+V958,2024-05-05,79,7,1,975.85,4.00,App Móvil,Pendiente
+V959,2024-03-26,11,9,4,803.37,5.00,Tienda Física,Completado
+V960,2024-12-15,74,5,3,179.90,18.00,Web,Devuelto
+V961,2024-11-02,2,1,1,316.80,18.00,Teléfono,Devuelto
+V962,2024-06-07,74,9,2,349.02,20.00,Tienda Física,Completado
+V963,2024-03-09,99,3,1,451.66,25.00,Tienda Física,Devuelto
+V964,2024-11-01,30,12,1,929.38,9.00,Teléfono,Devuelto
+V965,2024-09-03,24,1,5,1093.62,6.00,Tienda Física,Pendiente
+V966,2024-10-25,68,17,5,307.25,5.00,Tienda Física,Completado
+V967,2024-02-22,80,7,2,1242.12,8.00,Web,Devuelto
+V968,2024-05-13,61,18,2,396.99,21.00,Tienda Física,Completado
+V969,2024-12-20,97,8,2,216.73,12.00,App Móvil,Devuelto
+V970,2024-07-19,10,19,3,527.86,30.00,App Móvil,Completado
+V971,2024-08-05,2,16,5,142.37,7.00,Teléfono,Completado
+V972,2024-02-18,10,9,3,1234.84,3.00,Teléfono,Devuelto
+V973,2024-10-06,63,20,2,124.26,27.00,Tienda Física,Completado
+V974,2024-11-16,54,9,1,371.46,28.00,Tienda Física,Pendiente
+V975,2024-06-14,46,8,1,636.36,18.00,Teléfono,Completado
+V976,2024-02-25,78,2,4,1132.81,19.00,Web,Pendiente
+V977,2024-11-04,98,13,5,1175.89,22.00,Web,Completado
+V978,2024-11-26,67,1,4,820.27,6.00,App Móvil,Completado
+V979,2024-11-11,4,8,3,891.09,8.00,Teléfono,Completado
+V980,2024-06-15,99,13,2,1123.89,24.00,Tienda Física,Completado
+V981,2024-08-28,69,3,2,404.53,20.00,Teléfono,Completado
+V982,2024-10-16,26,6,4,1049.61,30.00,App Móvil,Completado
+V983,2024-01-04,65,20,5,732.30,22.00,Web,Completado
+V984,2024-02-03,85,5,3,448.81,29.00,Teléfono,Completado
+V985,2024-12-27,79,8,1,300.02,17.00,App Móvil,Completado
+V986,2024-01-16,29,10,2,1056.87,7.00,Web,Pendiente
+V987,2024-08-27,73,13,2,759.36,23.00,Tienda Física,Completado
+V988,2024-05-14,31,8,3,904.23,25.00,App Móvil,Completado
+V989,2024-09-23,78,8,3,842.01,14.00,Tienda Física,Pendiente
+V990,2024-01-15,56,12,2,588.52,15.00,App Móvil,Completado
+V991,2024-11-12,73,5,1,643.14,12.00,App Móvil,Devuelto
+V992,2024-05-18,30,19,5,196.06,10.00,Web,Pendiente
+V993,2024-01-23,100,7,5,543.69,7.00,App Móvil,Completado
+V994,2024-01-21,43,14,4,1234.25,12.00,Teléfono,Completado
+V995,2024-06-06,91,8,3,248.09,11.00,Web,Completado
+V996,2024-08-25,78,17,5,491.36,0.00,Web,Completado
+V997,10/07/2024,73,6,1,253.14,17.00,App Móvil,Completado
+V998,2024-02-28,48,5,4,1144.78,26.00,Teléfono,Completado
+V999,2024-10-02,16,19,3,149.03,16.00,App Móvil,Completado
+V1000,2024-08-07,44,18,5,1021.44,2.00,Tienda Física,Completado
+V1001,2024-06-05,25,19,1,1192.43,3.00,Web,Completado
+V1002,2024-09-19,51,10,2,184.76,30.00,Teléfono,Devuelto
+V1003,2024-07-13,NULL,10,5,511.56,24.00,Web,Pendiente
+V1004,2024-01-07,76,18,5,836.80,0.00,Web,Completado
+V1005,2024-07-07,88,2,5,239.99,29.00,App Móvil,Completado
+V1005,2024-08-06,10,13,4,836.14,6.00,Web,Completado
+V1007,2024-01-08,43,2,4,489.60,4.00,App Móvil,Pendiente
+V1008,2024-04-20,55,9,3,1143.50,13.00,Web,Devuelto
+V1009,2024-07-13,100,2,5,-99.99,22.00,Teléfono,Completado
+V1010,2024-11-23,15,9,4,702.65,30.00,Teléfono,Completado
+V1011,2024-09-10,14,18,4,1150.39,27.00,Teléfono,Completado
+V1012,2024-03-17,14,3,1,247.98,7.00,Teléfono,Pendiente
+V1013,2024-06-15,99,11,5,253.77,1.00,Web,Completado
+V1014,2024-06-28,45,3,1,207.50,7.00,App Móvil,Completado
+V1015,2024-06-22,NULL,18,2,381.27,30.00,Tienda Física,Completado
+V1016,2024-02-22,3,4,2,424.94,21.00,App Móvil,Completado
+V1017,2024-07-01,99,1,2,55.40,20.00,Teléfono,Pendiente
+V1018,2024-11-13,58,15,2,800.26,15.00,App Móvil,Devuelto
+V1019,2024-09-12,94,1,4,1147.70,13.00,Tienda Física,Completado
+V1020,2024-01-15,30,14,2,465.29,28.00,Teléfono,Devuelto
+V1021,2024-12-15,47,7,4,693.62,18.00,App Móvil,Pendiente
+V1022,2024-06-15,53,15,3,192.32,9.00,Teléfono,Completado
+V1023,2024-04-07,85,7,5,1226.73,12.00,App Móvil,Completado
+V1024,2024-12-22,52,5,2,418.27,24.00,Teléfono,Completado
+V1025,2024-10-25,5,2,1,21.18,10.00,Web,Completado
+V1026,2024-06-07,40,15,3,417.00,15.00,Tienda Física,Completado
+V1027,2024-05-10,20,18,1,807.59,20.00,Teléfono,Completado
+V1028,2024-12-28,85,16,4,60.80,12.00,Teléfono,Completado
+V1029,2024-01-19,57,19,2,35.62,11.00,Tienda Física,Completado
+V1030,2024-06-03,87,7,2,1216.19,30.00,Tienda Física,Completado
+V1031,2024-12-26,78,14,4,-99.99,5.00,Tienda Física,Completado
+V1032,2024-04-17,4,15,2,318.06,13.00,Tienda Física,Completado
+V1033,2024-05-24,85,1,5,1134.93,23.00,Web,Completado
+V1034,2024-07-07,5,14,3,442.97,13.00,Tienda Física,Completado
+V1035,2024-06-24,37,11,4,119.39,27.00,Web,Completado
+V1036,2024-03-26,23,3,2,315.66,0.00,Web,Completado
+V1037,2024-10-03,59,5,3,146.52,6.00,Web,Completado
+V1038,2024-02-23,NULL,17,2,934.90,6.00,Teléfono,Completado
+V1039,2024-12-16,37,1,5,89.03,2.00,App Móvil,Completado
+V1040,2024-05-05,25,8,1,1104.72,5.00,Teléfono,Pendiente
+V1041,2024-05-20,28,9,3,694.41,9.00,App Móvil,Completado
+V1042,2024-01-03,8,1,4,996.12,23.00,Web,Completado
+V1043,2024-10-25,88,12,1,948.02,23.00,Teléfono,Completado
+V1044,2024-08-10,96,15,5,901.22,10.00,Teléfono,Devuelto
+V1045,2024-08-15,50,5,1,1026.86,12.00,Tienda Física,Completado
+V1046,2024-07-26,20,9,2,31.14,10.00,App Móvil,Completado
+V1047,2024-08-13,71,6,2,943.61,15.00,Web,Completado
+V1048,2024-02-03,78,16,2,647.56,0.00,Tienda Física,Completado
+V1049,2024-06-21,79,5,2,450.02,11.00,Teléfono,Completado
+V1050,2024-01-15,42,9,3,1173.37,17.00,Tienda Física,Pendiente
+V1051,2024-06-23,42,8,5,305.32,26.00,App Móvil,Devuelto
+V1052,2024-10-16,13,20,2,114.89,28.00,Tienda Física,Completado
+V1053,2024-08-13,36,1,3,86.14,10.00,Tienda Física,Pendiente
+V1054,2024-08-18,41,7,3,701.84,30.00,Web,Completado
+V1054,2024-12-02,65,9,4,1065.98,6.00,App Móvil,Completado
+V1056,2024-01-01,11,15,2,502.81,24.00,Tienda Física,Completado
+V1057,2024-05-15,59,11,5,1243.38,17.00,Teléfono,Completado
+V1058,2024-03-11,4,2,3,431.33,20.00,Tienda Física,Completado
+V1059,2024-10-25,8,4,2,1205.76,16.00,App Móvil,Completado
+V1060,2024-02-25,11,13,1,713.19,22.00,App Móvil,Pendiente
+V1061,2024-02-27,98,1,3,82.90,1.00,App Móvil,Devuelto
+V1062,2024-01-02,20,13,2,426.61,0.00,Tienda Física,Devuelto
+V1063,2024-01-22,9,12,5,306.06,22.00,Web,Pendiente
+V1064,2024-06-17,28,18,1,970.09,11.00,Teléfono,Completado
+V1065,2024-04-25,42,20,4,378.14,30.00,Teléfono,Completado
+V1066,04/03/2024,96,7,2,745.57,28.00,Tienda Física,Completado
+V1067,2024-08-02,33,11,1,289.19,6.00,Teléfono,Devuelto
+V1068,2024-12-11,97,8,4,779.80,2.00,Web,Completado
+V1069,2024-01-20,NULL,6,1,502.03,3.00,Web,Completado
+V1070,2024-04-21,48,4,4,393.74,9.00,App Móvil,Completado
+V1071,2024-08-26,82,4,1,1212.34,2.00,App Móvil,Devuelto
+V1072,2024-10-23,90,13,1,207.75,0.00,Web,Devuelto
+V1073,2024-07-27,2,10,1,1247.66,23.00,Teléfono,Completado
+V1074,2024-05-01,25,19,4,1294.63,26.00,Teléfono,Pendiente
+V1075,2024-12-16,96,18,3,483.81,5.00,Tienda Física,Completado
+V1076,2024-12-18,82,10,2,490.02,4.00,Teléfono,Pendiente
+V1077,2024-07-12,33,18,3,842.65,27.00,App Móvil,Completado
+V1078,2024-06-17,19,19,5,970.78,4.00,App Móvil,Devuelto
+V1079,2024-02-27,65,6,5,15.21,23.00,App Móvil,Completado
+V1080,2024-08-04,48,12,4,1066.98,23.00,Teléfono,Completado
+V1081,2024-04-21,89,4,2,1162.21,15.00,App Móvil,Completado
+V1081,2024-12-10,27,10,1,256.40,3.00,App Móvil,Completado
+V1083,2024-11-03,16,11,3,23.63,12.00,Tienda Física,Completado
+V1084,2024-05-14,82,12,1,1270.35,0.00,Tienda Física,Devuelto
+V1085,2024-07-25,89,13,3,893.45,1.00,Teléfono,Completado
+V1086,2024-08-09,93,16,1,976.28,1.00,Tienda Física,Completado
+V1087,2024-09-25,79,1,1,775.52,29.00,Teléfono,Completado
+V1088,2024-09-06,50,17,5,72.84,15.00,App Móvil,Devuelto
+V1089,2024-05-28,43,8,2,109.10,0.00,Teléfono,Completado
+V1090,2024-07-02,88,4,4,583.62,3.00,App Móvil,Completado
+V1091,2024-03-24,4,12,3,564.67,20.00,Web,Devuelto
+V1092,2024-08-02,55,13,1,1233.77,16.00,App Móvil,Completado
+V1093,2024-02-01,86,6,5,349.28,18.00,Teléfono,Completado
+V1094,2024-09-02,18,1,4,-99.99,3.00,Tienda Física,Pendiente
+V1095,2024-09-01,41,16,4,253.38,6.00,Web,Completado
+V1096,2024-07-18,10,16,2,197.57,16.00,Web,Pendiente
+V1097,2024-03-08,81,2,2,534.24,27.00,Tienda Física,Devuelto
+V1098,2024-01-07,51,17,2,174.25,28.00,Teléfono,Completado
+V1099,2024-04-20,10,5,1,734.58,24.00,Web,Completado
+V1100,2024-05-13,44,16,5,1195.93,16.00,Teléfono,Devuelto
+V1101,2024-12-19,78,11,5,444.83,17.00,Web,Completado
+V1102,2024-11-09,77,7,3,428.17,11.00,Tienda Física,Completado
+V1103,2024-06-17,77,10,2,1158.81,6.00,Tienda Física,Pendiente
+V1104,2024-09-11,67,11,3,275.40,5.00,Teléfono,Completado
+V1105,2024-04-13,73,13,3,791.72,26.00,Teléfono,Completado
+V1106,2024-02-07,64,7,5,367.45,8.00,Web,Devuelto
+V1107,2024-11-16,50,2,2,476.12,1.00,Web,Completado
+V1108,2024-02-18,13,1,4,1159.79,3.00,Tienda Física,Pendiente
+V1109,2024-12-09,29,8,5,1206.93,4.00,Web,Pendiente
+V1110,2024-10-11,50,19,5,-99.99,23.00,Tienda Física,Devuelto
+V1111,2024-02-04,31,1,2,1193.74,7.00,Tienda Física,Devuelto
+V1112,2024-10-28,28,13,1,582.93,27.00,Teléfono,Completado
+V1113,2024-09-25,63,13,5,36.72,26.00,Teléfono,Pendiente
+V1114,2024-04-12,90,13,2,277.20,8.00,App Móvil,Completado
+V1115,2024-04-13,4,1,5,909.88,12.00,Tienda Física,Completado
+V1116,2024-07-01,55,9,3,357.17,15.00,App Móvil,Completado
+V1117,2024-04-28,68,3,1,480.30,22.00,App Móvil,Completado
+V1118,2024-10-23,68,6,4,192.71,7.00,Teléfono,Completado
+V1119,2024-03-17,80,6,2,616.62,7.00,Web,Completado
+V1120,2024-10-23,35,12,2,1014.99,23.00,App Móvil,Completado
+V1121,2024-09-06,NULL,2,3,36.73,12.00,App Móvil,Completado
+V1122,2024-01-16,78,4,5,606.50,22.00,App Móvil,Completado
+V1123,2024-11-20,49,13,3,1040.50,17.00,Teléfono,Pendiente
+V1124,2024-08-21,78,17,4,685.28,27.00,Teléfono,Completado
+V1125,2024-01-07,39,16,4,396.38,6.00,Web,Completado
+V1126,2024-07-25,76,1,2,399.54,28.00,App Móvil,Devuelto
+V1127,2024-05-16,48,5,4,1247.91,28.00,Web,Completado
+V1128,2024-06-02,84,16,1,467.66,1.00,Teléfono,Completado
+V1129,2024-06-11,22,2,-1,970.20,0.00,App Móvil,Pendiente
+V1130,2024-06-01,79,19,5,484.68,3.00,Teléfono,Devuelto
+V1131,2024-07-25,71,13,5,1298.25,10.00,Teléfono,Completado
+V1131,2024-03-05,79,5,4,66.78,6.00,Teléfono,Pendiente
+V1133,2024-04-14,55,6,3,281.69,27.00,Web,Completado
+V1134,2024-12-16,22,11,4,873.55,19.00,Tienda Física,Devuelto
+V1135,2024-05-19,95,19,3,871.40,16.00,Tienda Física,Pendiente
+V1136,2024-04-08,35,2,5,1264.86,30.00,Tienda Física,Completado
+V1137,2024-02-27,29,18,2,207.70,16.00,Tienda Física,Devuelto
+V1138,2024-12-13,11,11,5,1207.65,29.00,Web,Devuelto
+V1139,2024-07-27,4,16,3,314.03,29.00,Teléfono,Pendiente
+V1140,2024-04-13,32,3,2,781.40,3.00,Web,Completado
+V1141,2024-12-01,12,5,2,12.69,9.00,Tienda Física,Completado
+V1142,2024-11-19,40,1,1,116.23,26.00,App Móvil,Completado
+V1143,2024-07-27,76,15,5,800.43,19.00,Tienda Física,Completado
+V1144,2024-11-25,78,16,3,1109.28,25.00,Teléfono,Completado
+V1145,2024-09-10,52,7,2,1102.79,7.00,Teléfono,Completado
+V1146,05/12/2024,16,11,4,942.37,22.00,Tienda Física,Pendiente
+V1147,2024-04-23,83,16,5,400.28,20.00,Web,Completado
+V1148,2024-03-13,5,13,3,1058.15,25.00,Tienda Física,Devuelto
+V1149,2024-03-27,55,6,5,247.31,30.00,Tienda Física,Devuelto
+V1150,2024-02-16,6,7,2,649.01,23.00,App Móvil,Devuelto
+V1151,25/01/2024,44,17,3,144.93,6.00,App Móvil,Completado
+V1152,2024-06-22,65,20,4,1291.78,6.00,Teléfono,Completado
+V1153,2024-08-24,97,3,3,535.46,15.00,Teléfono,Devuelto
+V1154,2024-10-19,76,8,3,851.15,21.00,Tienda Física,Devuelto
+V1155,2024-05-01,58,9,1,1246.64,17.00,Teléfono,Completado
+V1156,2024-09-28,82,18,5,650.66,21.00,Tienda Física,Completado
+V1157,2024-04-13,70,16,1,112.78,0.00,Web,Completado
+V1158,2024-12-24,86,4,2,273.28,24.00,Tienda Física,Completado
+V1159,2024-09-23,20,9,1,95.12,30.00,App Móvil,Completado
+V1160,2024-08-11,100,3,5,871.72,11.00,Web,Completado
+V1161,2024-03-13,33,3,5,1033.37,5.00,App Móvil,Completado
+V1162,2024-03-17,62,14,3,1111.02,3.00,Teléfono,Completado
+V1163,2024-03-07,76,16,1,970.60,17.00,Teléfono,Devuelto
+V1164,2024-06-21,5,12,1,32.09,20.00,Tienda Física,Devuelto
+V1165,27/12/2024,60,5,1,734.22,15.00,Teléfono,Pendiente
+V1166,2024-09-24,5,2,3,702.84,27.00,Web,Completado
+V1167,2024-05-22,34,17,2,1106.16,11.00,Web,Devuelto
+V1168,2024-05-24,NULL,17,3,130.07,19.00,Web,Completado
+V1169,2024-02-04,41,2,2,761.07,8.00,Tienda Física,Pendiente
+V1170,2024-09-28,74,13,5,722.55,24.00,Web,Completado
+V1171,2024-07-03,7,16,1,768.91,1.00,Teléfono,Completado
+V1172,2024-07-18,72,19,2,227.21,22.00,Web,Completado
+V1173,2024-08-07,95,9,5,536.20,18.00,App Móvil,Devuelto
+V1174,2024-09-08,86,14,5,185.71,29.00,Tienda Física,Completado
+V1175,2024-04-20,54,7,5,1271.38,23.00,Tienda Física,Completado
+V1176,2024-10-06,86,3,1,332.49,21.00,Teléfono,Completado
+V1177,2024-04-09,84,7,1,27.75,14.00,App Móvil,Completado
+V1178,2024-12-21,42,7,4,887.61,27.00,App Móvil,Completado
+V1179,2024-07-12,85,14,4,574.31,14.00,App Móvil,Completado
+V1180,2024-01-24,53,1,3,370.33,15.00,Web,Pendiente
+V1181,2024-08-12,26,16,3,1252.93,7.00,Teléfono,Completado
+V1182,2024-01-25,29,12,5,1214.83,16.00,Tienda Física,Completado
+V1183,2024-05-28,96,10,1,1151.40,8.00,App Móvil,Pendiente
+V1184,2024-10-19,24,11,5,-99.99,24.00,Teléfono,Pendiente
+V1185,2024-06-01,94,13,4,1047.93,21.00,Tienda Física,Completado
+V1186,2024-07-16,42,16,3,989.02,7.00,Teléfono,Pendiente
+V1187,2024-01-23,18,3,1,541.94,3.00,Teléfono,Completado
+V1188,2024-04-24,5,15,5,1288.80,28.00,App Móvil,Completado
+V1189,2024-06-08,33,16,5,1220.37,22.00,Tienda Física,Pendiente
+V1190,2024-03-22,63,17,2,1154.83,18.00,App Móvil,Pendiente
+V1191,2024-05-01,46,19,5,44.70,0.00,Tienda Física,Completado
+V1192,2024-03-27,94,15,2,390.55,7.00,App Móvil,Completado
+V1193,2024-02-24,81,6,3,567.05,15.00,Teléfono,Completado
+V1194,12/03/2024,54,8,2,208.32,22.00,App Móvil,Completado
+V1195,2024-12-17,68,15,5,1193.11,5.00,App Móvil,Devuelto
+V1196,2024-07-06,36,1,5,956.10,6.00,Teléfono,Completado
+V1197,2024-07-25,75,4,2,306.36,17.00,Teléfono,Devuelto
+V1198,2024-11-19,7,2,5,1040.64,16.00,Web,Completado
+V1199,2024-09-18,12,16,3,1078.26,27.00,App Móvil,Completado
+V1200,2024-04-23,80,11,4,715.28,14.00,App Móvil,Completado
+V1201,01/06/2024,NULL,6,1,942.79,24.00,Web,Completado
+V1202,2024-12-07,57,20,5,83.85,0.00,App Móvil,Completado
+V1203,2024-06-13,65,20,3,119.70,21.00,Teléfono,Completado
+V1204,2024-08-17,23,16,3,1026.92,1.00,Teléfono,Devuelto
+V1205,2024-01-02,NULL,17,2,831.30,8.00,App Móvil,Devuelto
+V1206,2024-07-19,35,6,3,73.21,25.00,Teléfono,Completado
+V1207,23/09/2024,53,12,4,802.33,25.00,Web,Pendiente
+V1208,2024-11-28,9,17,1,1126.17,3.00,Web,Completado
+V1209,2024-11-24,23,13,4,1210.86,22.00,App Móvil,Pendiente
+V1210,2024-11-03,87,19,4,390.74,20.00,Tienda Física,Devuelto
+V1211,06/05/2024,97,4,3,1100.10,9.00,Tienda Física,Completado
+V1212,28/08/2024,81,2,3,492.03,5.00,Teléfono,Completado
+V1213,2024-12-22,24,9,1,616.08,27.00,Tienda Física,Pendiente
+V1214,2024-10-27,3,6,1,727.36,26.00,Tienda Física,Completado
+V1215,2024-12-05,8,10,3,896.01,7.00,App Móvil,Completado
+V1216,2024-04-25,68,5,3,167.61,25.00,Web,Completado
+V1217,2024-02-23,93,19,1,792.33,2.00,App Móvil,Devuelto
+V1218,2024-04-05,29,20,4,943.14,24.00,Teléfono,Completado
+V1219,2024-07-04,53,1,5,23.77,25.00,Web,Pendiente
+V1220,2024-02-11,17,16,5,325.26,20.00,Teléfono,Completado
+V1221,2024-12-10,93,20,1,887.36,25.00,Tienda Física,Completado
+V1222,2024-01-03,16,13,5,705.61,16.00,Teléfono,Completado
+V1223,2024-01-19,25,3,2,792.47,7.00,Teléfono,Completado
+V1224,2024-06-11,5,2,3,701.58,26.00,Tienda Física,Completado
+V1225,2024-06-08,56,14,1,133.82,24.00,Web,Completado
+V1226,2024-04-28,27,1,4,124.01,12.00,App Móvil,Devuelto
+V1227,2024-02-11,23,17,3,468.98,17.00,App Móvil,Devuelto
+V1228,2024-10-04,55,10,2,1279.26,23.00,Web,Completado
+V1229,2024-04-10,NULL,18,4,451.97,23.00,App Móvil,Devuelto
+V1230,2024-01-07,93,20,1,592.48,26.00,Web,Pendiente
+V1231,2024-06-19,38,9,2,931.90,18.00,App Móvil,Devuelto
+V1232,2024-10-23,54,18,5,1131.76,20.00,Teléfono,Completado
+V1233,2024-09-10,75,1,5,436.16,24.00,Tienda Física,Pendiente
+V1234,2024-10-26,23,10,1,1016.63,24.00,App Móvil,Devuelto
+V1235,2024-07-19,53,4,1,620.14,14.00,Teléfono,Completado
+V1236,2024-11-15,72,20,2,294.31,29.00,Tienda Física,Completado
+V1237,2024-09-05,3,4,3,1167.45,4.00,Teléfono,Completado
+V1238,2024-01-18,52,3,3,199.13,25.00,Teléfono,Pendiente
+V1239,2024-07-12,28,5,-1,559.48,24.00,App Móvil,Pendiente
+V1240,2024-06-19,16,19,2,524.28,25.00,Tienda Física,Pendiente
+V1241,2024-05-21,22,17,2,-99.99,13.00,Teléfono,Devuelto
+V1242,2024-02-02,50,1,1,259.40,1.00,Web,Devuelto
+V1243,2024-09-02,38,6,1,424.60,27.00,App Móvil,Pendiente
+V1244,2024-08-21,94,20,3,1165.48,9.00,Teléfono,Completado
+V1245,2024-01-23,93,18,4,779.24,25.00,Web,Devuelto
+V1246,2024-12-21,7,9,5,786.32,0.00,Teléfono,Pendiente
+V1247,2024-11-18,26,12,2,181.14,22.00,App Móvil,Completado
+V1248,2024-06-13,11,4,2,1169.86,2.00,App Móvil,Completado
+V1249,2024-07-04,66,12,3,649.52,12.00,Web,Completado
+V1250,2024-04-15,38,11,5,1250.00,1.00,App Móvil,Devuelto
+V1251,17/05/2024,56,4,1,274.31,12.00,Teléfono,Pendiente
+V1252,2024-02-05,64,3,2,106.98,28.00,Teléfono,Pendiente
+V1253,2024-09-27,34,16,4,714.50,25.00,Teléfono,Completado
+V1254,2024-07-28,70,11,1,238.61,13.00,Web,Completado
+V1255,2024-04-19,3,4,5,831.28,14.00,Teléfono,Completado
+V1256,2024-07-28,52,13,2,29.95,17.00,App Móvil,Completado
+V1257,2024-11-27,45,12,2,517.43,0.00,Tienda Física,Pendiente
+V1258,2024-08-04,20,19,5,1218.82,4.00,Tienda Física,Pendiente
+V1259,2024-07-15,72,18,3,814.23,27.00,Web,Completado
+V1260,2024-03-02,78,20,2,709.54,22.00,Tienda Física,Pendiente
+V1261,2024-05-21,44,10,5,822.08,11.00,Teléfono,Pendiente
+V1262,2024-09-15,5,18,4,1201.51,12.00,Teléfono,Devuelto
+V1263,2024-08-07,24,20,5,500.78,2.00,Teléfono,Devuelto
+V1264,2024-10-18,80,5,4,936.92,10.00,App Móvil,Devuelto
+V1265,2024-12-02,88,12,4,890.22,1.00,Tienda Física,Completado
+V1266,2024-11-28,49,4,3,744.26,5.00,Tienda Física,Pendiente
+V1267,2024-03-25,35,12,5,775.74,26.00,Tienda Física,Completado
+V1268,2024-11-08,69,7,3,1081.10,17.00,Web,Completado
+V1269,2024-07-06,42,11,3,1212.49,12.00,App Móvil,Pendiente
+V1270,2024-03-13,89,17,5,895.50,3.00,Teléfono,Completado
+V1271,2024-06-01,34,10,5,796.75,26.00,Tienda Física,Completado
+V1272,2024-01-07,87,20,5,1083.79,15.00,App Móvil,Completado
+V1273,2024-04-17,31,3,1,479.85,10.00,Tienda Física,Devuelto
+V1274,2024-02-11,28,17,3,286.66,3.00,App Móvil,Devuelto
+V1275,2024-08-28,NULL,3,2,839.87,1.00,Tienda Física,Completado
+V1276,2024-08-13,16,5,5,87.58,24.00,Teléfono,Completado
+V1277,2024-05-12,68,18,3,1158.34,25.00,Teléfono,Devuelto
+V1278,2024-01-11,54,5,4,370.60,15.00,Tienda Física,Pendiente
+V1279,2024-06-24,81,20,5,479.19,9.00,App Móvil,Pendiente
+V1280,2024-03-10,11,1,4,42.76,28.00,Web,Completado
+V1281,2024-03-26,76,4,2,314.98,25.00,Tienda Física,Completado
+V1282,07/02/2024,5,10,4,244.97,9.00,Teléfono,Devuelto
+V1283,2024-10-20,64,10,2,1169.54,20.00,Teléfono,Completado
+V1284,2024-12-01,95,7,3,1235.12,25.00,App Móvil,Pendiente
+V1285,2024-02-24,17,20,2,842.24,2.00,Web,Devuelto
+V1286,2024-12-01,54,18,2,723.04,5.00,Teléfono,Devuelto
+V1287,2024-09-23,24,18,4,345.84,20.00,Tienda Física,Devuelto
+V1288,2024-03-13,5,15,5,1063.50,12.00,App Móvil,Completado
+V1289,2024-07-02,57,15,4,599.75,25.00,App Móvil,Pendiente
+V1290,2024-11-19,4,7,2,1242.20,23.00,Teléfono,Completado
+V1291,2024-02-24,75,6,3,720.35,10.00,Tienda Física,Completado
+V1292,2024-10-28,72,16,3,640.94,7.00,App Móvil,Devuelto
+V1293,2024-05-08,34,4,5,1009.66,5.00,Teléfono,Pendiente
+V1294,15/10/2024,57,17,1,870.07,29.00,Teléfono,Completado
+V1295,2024-04-16,18,1,5,679.44,25.00,Web,Completado
+V1296,2024-06-13,7,16,2,67.36,19.00,Teléfono,Pendiente
+V1297,2024-09-17,88,18,3,471.00,12.00,Web,Completado
+V1298,2024-04-01,50,3,5,750.27,11.00,App Móvil,Completado
+V1299,2024-12-19,3,12,5,1205.65,21.00,Web,Completado
+V1299,2024-05-07,95,14,1,263.27,15.00,Web,Completado
+V1301,2024-11-19,15,6,1,953.96,3.00,Teléfono,Devuelto
+V1302,2024-08-25,78,6,1,503.53,1.00,Web,Pendiente
+V1303,2024-12-02,85,20,5,1212.80,23.00,App Móvil,Completado
+V1304,2024-05-19,27,17,2,1141.17,3.00,App Móvil,Completado
+V1305,2024-03-04,NULL,1,4,191.39,18.00,Tienda Física,Completado
+V1306,2024-03-20,76,3,3,461.47,25.00,Web,Completado
+V1307,2024-12-22,100,15,4,1011.51,3.00,App Móvil,Completado
+V1308,2024-04-14,70,9,3,178.13,30.00,Web,Completado
+V1309,2024-01-05,55,2,5,307.74,5.00,Web,Devuelto
+V1310,2024-12-24,76,4,2,1119.41,10.00,Tienda Física,Completado
+V1310,2024-03-27,1,12,3,85.66,29.00,Teléfono,Devuelto
+V1312,2024-10-25,40,12,3,883.42,9.00,Teléfono,Completado
+V1313,2024-04-09,33,17,1,725.87,3.00,Web,Completado
+V1314,2024-01-26,71,6,4,994.84,13.00,Web,Pendiente
+V1315,2024-01-17,47,11,2,1130.28,22.00,Web,Devuelto
+V1316,2024-02-07,14,10,4,438.46,11.00,Tienda Física,Devuelto
+V1317,2024-05-07,91,17,1,244.43,21.00,Tienda Física,Devuelto
+V1318,2024-07-23,4,7,5,-99.99,19.00,Teléfono,Completado
+V1319,2024-08-09,56,5,1,92.66,22.00,Teléfono,Completado
+V1320,2024-01-02,55,4,3,42.16,1.00,Teléfono,Pendiente
+V1321,2024-08-22,5,18,-1,765.38,2.00,Tienda Física,Pendiente
+V1322,2024-01-11,9,19,2,797.62,9.00,Teléfono,Devuelto
+V1323,2024-10-17,83,13,4,893.85,19.00,Tienda Física,Completado
+V1324,2024-07-13,63,6,1,746.61,24.00,Tienda Física,Devuelto
+V1325,2024-03-07,86,15,3,1186.44,25.00,Web,Completado
+V1326,2024-12-27,56,18,2,612.78,27.00,App Móvil,Completado
+V1327,2024-02-14,86,3,3,1210.85,7.00,Tienda Física,Pendiente
+V1328,2024-10-17,100,1,2,117.72,23.00,Tienda Física,Pendiente
+V1329,2024-01-27,70,15,3,188.33,30.00,Tienda Física,Pendiente
+V1330,2024-09-24,57,1,3,24.88,8.00,Web,Devuelto
+V1331,2024-08-11,24,3,4,396.43,29.00,App Móvil,Pendiente
+V1332,2024-08-22,22,13,4,661.05,18.00,Teléfono,Completado
+V1333,2024-05-02,16,2,1,556.34,15.00,App Móvil,Completado
+V1334,2024-08-10,71,15,3,466.71,18.00,Teléfono,Completado
+V1335,21/05/2024,54,9,3,495.45,29.00,Teléfono,Completado
+V1336,2024-05-15,57,12,-1,141.85,18.00,App Móvil,Devuelto
+V1337,2024-05-18,NULL,8,2,526.17,19.00,Web,Devuelto
+V1338,2024-03-09,97,3,5,558.14,2.00,Tienda Física,Completado
+V1339,2024-04-27,93,7,5,220.59,22.00,Teléfono,Completado
+V1340,2024-04-07,1,4,2,338.32,12.00,Tienda Física,Completado
+V1341,2024-03-12,39,2,3,135.60,27.00,App Móvil,Completado
+V1342,2024-05-01,9,17,4,1211.45,4.00,Tienda Física,Pendiente
+V1343,2024-09-19,70,4,1,605.63,8.00,Web,Devuelto
+V1344,2024-05-14,29,9,5,518.93,17.00,Teléfono,Pendiente
+V1345,2024-11-18,90,17,4,718.92,12.00,Tienda Física,Completado
+V1346,2024-06-11,85,2,1,941.87,27.00,Teléfono,Completado
+V1347,2024-04-23,6,8,1,555.00,26.00,Teléfono,Completado
+V1348,2024-07-11,83,13,5,432.67,15.00,Web,Completado
+V1349,2024-01-20,18,13,5,70.58,21.00,Tienda Física,Pendiente
+V1350,2024-10-14,42,11,3,1068.05,13.00,Tienda Física,Devuelto
+V1351,2024-08-11,NULL,17,3,1254.54,25.00,Web,Devuelto
+V1352,2024-03-08,52,10,2,247.78,1.00,Web,Devuelto
+V1353,2024-11-11,7,4,-1,558.89,5.00,App Móvil,Completado
+V1354,2024-03-25,62,3,4,183.29,12.00,Web,Completado
+V1355,2024-02-06,12,13,5,334.05,1.00,Web,Pendiente
+V1356,2024-01-04,51,6,4,174.93,18.00,Tienda Física,Devuelto
+V1357,2024-01-26,92,5,3,833.79,23.00,Web,Completado
+V1358,2024-01-07,98,13,3,455.98,27.00,Web,Devuelto
+V1359,2024-09-12,48,8,5,175.01,16.00,Tienda Física,Completado
+V1360,2024-06-26,7,15,4,852.14,10.00,App Móvil,Completado
+V1361,2024-02-04,92,16,3,803.06,21.00,Web,Devuelto
+V1362,2024-08-25,86,18,2,49.61,17.00,Teléfono,Completado
+V1363,2024-02-16,NULL,2,1,509.26,8.00,Tienda Física,Completado
+V1364,2024-01-13,30,8,5,196.83,10.00,App Móvil,Completado
+V1365,2024-01-02,82,17,5,1135.64,9.00,Web,Devuelto
+V1366,2024-06-06,86,18,3,79.00,28.00,Tienda Física,Completado
+V1367,2024-08-20,71,15,3,778.53,30.00,Tienda Física,Pendiente
+V1368,2024-12-13,55,20,5,209.95,1.00,Tienda Física,Completado
+V1369,2024-08-19,14,3,4,337.39,27.00,Teléfono,Completado
+V1370,2024-03-09,72,4,5,682.69,4.00,Web,Pendiente
+V1371,2024-08-01,73,19,2,673.94,17.00,App Móvil,Completado
+V1372,04/03/2024,24,13,1,-99.99,14.00,Teléfono,Devuelto
+V1373,2024-02-02,81,4,5,882.99,0.00,Web,Completado
+V1374,2024-04-12,8,8,2,383.28,20.00,Web,Pendiente
+V1375,25/09/2024,54,19,5,261.53,10.00,Web,Completado
+V1376,2024-01-07,59,9,4,14.53,30.00,Tienda Física,Pendiente
+V1377,2024-07-15,89,3,4,872.29,2.00,Web,Devuelto
+V1378,2024-06-10,91,11,2,12.05,3.00,Teléfono,Pendiente
+V1379,2024-10-09,67,18,3,990.67,6.00,Tienda Física,Pendiente
+V1380,2024-03-13,80,18,4,1022.54,13.00,Web,Devuelto
+V1381,2024-09-22,79,15,1,772.86,27.00,Web,Pendiente
+V1382,13/08/2024,17,12,1,1146.72,14.00,App Móvil,Devuelto
+V1383,2024-01-10,1,15,5,189.57,11.00,Tienda Física,Pendiente
+V1384,2024-06-04,91,3,2,506.77,3.00,App Móvil,Completado
+V1385,2024-02-20,18,17,2,788.07,18.00,Web,Devuelto
+V1386,2024-01-26,34,12,3,180.14,21.00,Tienda Física,Completado
+V1387,2024-08-27,100,12,1,192.58,15.00,Web,Pendiente
+V1388,24/01/2024,29,7,3,1236.32,26.00,App Móvil,Completado
+V1389,2024-08-06,79,17,3,-99.99,20.00,App Móvil,Completado
+V1390,2024-12-09,18,12,1,1214.81,0.00,Teléfono,Completado
+V1391,2024-01-26,90,20,1,750.93,5.00,Teléfono,Completado
+V1392,2024-11-03,96,2,3,1063.85,26.00,App Móvil,Completado
+V1393,2024-01-02,76,3,1,-99.99,28.00,Tienda Física,Pendiente
+V1394,2024-12-11,83,7,5,543.03,27.00,Teléfono,Completado
+V1395,2024-03-20,99,5,1,1033.01,15.00,App Móvil,Completado
+V1396,2024-09-03,100,20,3,208.31,12.00,App Móvil,Completado
+V1397,2024-02-15,94,5,3,1146.89,13.00,Web,Devuelto
+V1398,2024-05-18,58,10,5,935.89,29.00,App Móvil,Pendiente
+V1399,2024-05-06,81,11,3,187.89,1.00,Teléfono,Devuelto
+V1400,2024-05-23,80,6,1,522.22,23.00,Web,Pendiente
+V1401,2024-01-18,42,20,4,409.22,3.00,App Móvil,Completado
+V1402,2024-02-04,50,15,1,1049.02,21.00,Teléfono,Completado
+V1403,2024-11-23,52,9,3,416.51,22.00,Web,Completado
+V1403,2024-01-03,41,14,5,1250.95,24.00,Web,Completado
+V1405,2024-06-04,24,9,3,854.53,14.00,Tienda Física,Completado
+V1406,10/08/2024,13,12,2,608.17,22.00,Tienda Física,Completado
+V1407,2024-04-22,2,1,3,812.43,6.00,Web,Completado
+V1408,2024-05-12,28,3,5,1264.27,17.00,Tienda Física,Pendiente
+V1409,2024-02-08,79,8,2,473.33,29.00,Tienda Física,Pendiente
+V1410,05/06/2024,5,13,4,755.12,18.00,Teléfono,Pendiente
+V1411,2024-01-03,62,5,2,656.23,22.00,App Móvil,Completado
+V1412,2024-10-28,48,13,1,-99.99,24.00,App Móvil,Completado
+V1413,2024-06-01,2,13,2,413.90,5.00,Tienda Física,Completado
+V1414,2024-08-18,81,10,5,202.79,10.00,Web,Completado
+V1415,2024-01-24,83,18,4,69.85,17.00,Teléfono,Pendiente
+V1416,08/05/2024,15,1,4,1035.01,9.00,Tienda Física,Devuelto
+V1417,2024-06-25,70,19,5,123.17,24.00,Teléfono,Completado
+V1418,13/03/2024,31,12,2,1151.32,11.00,App Móvil,Completado
+V1419,2024-05-15,89,6,1,157.75,7.00,Web,Completado
+V1420,2024-04-14,83,4,2,1179.91,16.00,Teléfono,Completado
+V1421,2024-11-12,99,3,4,489.14,23.00,Tienda Física,Pendiente
+V1422,2024-12-15,91,11,4,67.35,29.00,App Móvil,Devuelto
+V1423,2024-09-25,28,16,4,209.40,28.00,App Móvil,Pendiente
+V1424,2024-05-11,7,1,5,941.87,1.00,App Móvil,Pendiente
+V1425,2024-04-20,30,9,2,124.40,20.00,App Móvil,Completado
+V1426,2024-12-28,54,5,3,926.60,23.00,Web,Completado
+V1427,2024-01-21,92,12,2,178.45,27.00,App Móvil,Completado
+V1428,2024-04-12,100,9,5,442.75,12.00,App Móvil,Completado
+V1429,2024-11-27,77,4,4,469.06,19.00,App Móvil,Completado
+V1430,22/02/2024,77,6,1,497.77,18.00,App Móvil,Completado
+V1431,2024-01-09,70,3,1,515.53,25.00,App Móvil,Completado
+V1432,16/07/2024,52,13,3,548.81,14.00,Web,Devuelto
+V1433,2024-04-23,74,9,4,87.97,9.00,Web,Devuelto
+V1434,2024-07-13,78,20,2,453.49,12.00,App Móvil,Devuelto
+V1435,2024-04-05,56,14,1,1259.57,21.00,App Móvil,Completado
+V1436,2024-11-18,20,18,5,830.74,23.00,Teléfono,Pendiente
+V1437,2024-11-20,53,20,2,1180.60,18.00,Teléfono,Completado
+V1438,2024-04-07,18,12,3,1266.60,21.00,Web,Completado
+V1439,2024-09-08,26,12,1,320.74,27.00,Teléfono,Devuelto
+V1440,2024-01-12,60,11,4,737.19,25.00,Teléfono,Devuelto
+V1441,2024-10-23,35,12,3,475.04,18.00,Teléfono,Completado
+V1442,2024-07-13,65,6,1,1178.67,10.00,Tienda Física,Completado
+V1443,2024-01-18,NULL,11,5,405.19,5.00,Teléfono,Pendiente
+V1444,2024-03-11,49,15,4,1110.95,27.00,Tienda Física,Completado
+V1445,2024-04-12,16,9,4,1059.59,20.00,App Móvil,Completado
+V1446,2024-03-14,41,8,2,82.03,21.00,Teléfono,Completado
+V1447,2024-02-22,NULL,6,1,694.77,4.00,Web,Completado
+V1448,2024-06-24,72,6,2,1062.18,13.00,Teléfono,Completado
+V1449,2024-05-28,64,1,4,1254.69,22.00,Teléfono,Completado
+V1450,2024-12-27,60,7,5,889.74,14.00,Web,Completado
+V1451,2024-05-02,98,3,3,1059.64,0.00,Tienda Física,Completado
+V1452,2024-11-17,4,10,4,239.85,5.00,Tienda Física,Devuelto
+V1453,2024-11-28,4,7,2,903.07,24.00,Teléfono,Pendiente
+V1454,2024-11-23,5,17,2,456.16,24.00,Teléfono,Completado
+V1455,2024-12-01,93,20,4,453.72,11.00,App Móvil,Completado
+V1456,2024-03-06,57,1,5,683.65,9.00,Tienda Física,Devuelto
+V1457,2024-12-23,29,12,2,555.96,1.00,Teléfono,Devuelto
+V1458,2024-02-02,66,6,5,1247.90,26.00,App Móvil,Devuelto
+V1459,04/01/2024,51,6,5,1251.94,22.00,Web,Devuelto
+V1460,2024-11-26,91,11,5,1015.36,14.00,Tienda Física,Completado
+V1461,2024-03-07,89,4,2,1196.34,24.00,Tienda Física,Completado
+V1462,2024-03-12,95,13,2,1246.28,5.00,Tienda Física,Completado
+V1463,21/06/2024,82,4,4,325.59,17.00,Web,Completado
+V1464,2024-07-22,31,10,-1,305.56,24.00,Web,Pendiente
+V1465,05/06/2024,29,13,2,83.96,7.00,Teléfono,Completado
+V1466,2024-07-03,61,3,3,103.81,11.00,Web,Devuelto
+V1467,2024-12-09,87,19,4,744.75,23.00,Teléfono,Pendiente
+V1468,2024-04-19,46,9,1,10.68,5.00,Teléfono,Completado
+V1469,2024-11-01,64,8,1,104.55,24.00,Teléfono,Pendiente
+V1470,2024-07-15,52,16,5,105.71,7.00,Web,Pendiente
+V1471,2024-03-05,98,16,3,1253.35,20.00,Teléfono,Completado
+V1472,2024-04-27,81,13,3,787.38,10.00,Tienda Física,Completado
+V1473,2024-01-17,82,3,2,68.93,11.00,Web,Completado
+V1473,2024-08-26,73,14,3,927.15,30.00,Teléfono,Devuelto
+V1475,2024-05-10,64,3,5,590.68,13.00,App Móvil,Devuelto
+V1476,2024-06-14,43,7,4,416.01,1.00,Teléfono,Completado
+V1477,2024-10-14,57,8,5,187.19,10.00,App Móvil,Completado
+V1478,2024-12-12,23,7,1,217.82,13.00,Tienda Física,Completado
+V1479,2024-02-28,68,12,5,994.85,29.00,Tienda Física,Devuelto
+V1480,2024-11-14,97,3,3,406.54,25.00,Tienda Física,Pendiente
+V1481,2024-02-13,32,19,2,1228.73,14.00,Tienda Física,Completado
+V1482,2024-10-09,68,17,5,299.64,13.00,App Móvil,Pendiente
+V1483,2024-12-16,74,9,5,1148.21,3.00,App Móvil,Completado
+V1484,2024-02-01,58,11,2,627.57,9.00,Tienda Física,Completado
+V1485,2024-05-21,44,1,5,1013.29,1.00,Tienda Física,Completado
+V1486,2024-10-14,9,12,5,80.44,3.00,App Móvil,Completado
+V1487,2024-04-24,51,11,5,515.17,20.00,Teléfono,Completado
+V1488,2024-09-14,74,9,1,475.04,22.00,Tienda Física,Devuelto
+V1489,2024-07-08,70,14,1,392.64,5.00,App Móvil,Completado
+V1490,2024-04-07,34,15,1,-99.99,22.00,Teléfono,Pendiente
+V1491,2024-12-23,70,11,1,1173.07,22.00,App Móvil,Pendiente
+V1492,2024-05-13,20,10,1,1264.24,2.00,Teléfono,Completado
+V1493,2024-04-02,8,6,5,1086.78,5.00,Tienda Física,Devuelto
+V1494,2024-07-11,94,20,2,182.18,25.00,App Móvil,Completado
+V1495,2024-03-01,14,15,1,293.10,14.00,Web,Completado
+V1496,2024-11-14,2,11,4,627.12,7.00,Web,Completado
+V1497,2024-05-21,23,8,5,343.23,0.00,App Móvil,Completado
+V1498,2024-12-26,38,1,5,1038.34,2.00,Teléfono,Completado
+V1499,2024-03-22,48,15,4,344.04,23.00,Web,Devuelto
+V1500,2024-11-21,34,9,5,784.93,1.00,Teléfono,Completado
+V1501,2024-11-18,57,3,4,447.93,5.00,App Móvil,Completado
+V1502,2024-10-02,89,17,4,373.45,23.00,App Móvil,Completado
+V1503,2024-08-08,99,4,2,119.05,16.00,Teléfono,Pendiente
+V1504,2024-01-08,71,3,5,1192.07,14.00,Web,Devuelto
+V1505,23/05/2024,29,12,3,1263.40,5.00,Tienda Física,Completado
+V1506,2024-08-04,64,1,3,729.25,11.00,Tienda Física,Completado
+V1507,2024-03-04,42,7,3,843.40,29.00,App Móvil,Completado
+V1508,2024-12-18,38,17,4,1085.23,15.00,Tienda Física,Completado
+V1509,15/05/2024,48,11,4,892.82,6.00,Teléfono,Devuelto
+V1510,2024-05-20,55,14,2,1142.17,7.00,Tienda Física,Completado
+V1511,2024-08-16,21,12,5,549.69,17.00,Web,Completado
+V1512,05/10/2024,93,14,2,160.96,6.00,Web,Completado
+V1513,2024-10-11,75,14,4,872.20,5.00,Tienda Física,Completado
+V1514,2024-01-14,34,7,1,721.08,23.00,Web,Completado
+V1515,2024-11-18,35,3,2,212.57,5.00,App Móvil,Completado
+V1516,2024-03-26,66,18,1,704.44,13.00,Teléfono,Devuelto
+V1517,2024-05-01,68,5,5,512.41,26.00,Web,Completado
+V1518,2024-07-06,64,13,5,1083.16,20.00,Teléfono,Completado
+V1519,2024-07-24,77,5,2,859.47,22.00,Teléfono,Completado
+V1520,2024-03-03,NULL,4,1,799.14,9.00,Teléfono,Pendiente
+V1521,2024-10-25,12,20,5,1074.74,19.00,Tienda Física,Pendiente
+V1522,2024-12-17,90,14,5,-99.99,13.00,Teléfono,Completado
+V1523,2024-12-23,8,7,-1,974.91,17.00,Teléfono,Completado
+V1523,2024-02-01,23,12,5,719.28,17.00,App Móvil,Devuelto
+V1525,2024-10-06,79,15,4,909.78,24.00,Teléfono,Completado
+V1526,2024-04-06,27,7,5,507.12,6.00,Teléfono,Devuelto
+V1527,2024-12-03,81,18,4,596.79,9.00,Web,Completado
+V1528,2024-02-07,21,17,2,206.54,23.00,App Móvil,Completado
+V1529,2024-03-15,9,1,3,995.89,12.00,Teléfono,Devuelto
+V1530,2024-07-04,81,17,5,828.90,3.00,Tienda Física,Completado
+V1531,2024-02-20,53,19,5,464.52,27.00,App Móvil,Pendiente
+V1532,2024-12-10,95,13,2,496.16,17.00,Teléfono,Completado
+V1533,2024-10-28,18,6,2,664.33,10.00,Tienda Física,Completado
+V1534,2024-10-09,2,15,3,757.34,8.00,Teléfono,Completado
+V1535,2024-10-14,39,1,4,521.30,17.00,Teléfono,Completado
+V1536,2024-11-22,88,7,5,365.78,25.00,Tienda Física,Completado
+V1537,2024-07-15,67,18,3,955.67,3.00,Teléfono,Completado
+V1538,18/10/2024,2,1,2,674.05,10.00,App Móvil,Completado
+V1538,2024-01-06,6,18,3,1173.23,5.00,Tienda Física,Pendiente
+V1540,2024-05-12,1,2,5,255.04,10.00,Teléfono,Completado
+V1541,2024-11-27,77,12,3,969.13,13.00,App Móvil,Completado
+V1542,2024-03-15,7,13,-1,454.94,3.00,Tienda Física,Completado
+V1543,2024-01-12,34,10,2,1272.58,13.00,Teléfono,Pendiente
+V1544,2024-01-17,3,2,5,544.63,0.00,Web,Completado
+V1545,2024-07-12,30,20,3,1259.92,30.00,Web,Devuelto
+V1546,2024-08-09,72,2,4,492.75,12.00,App Móvil,Completado
+V1547,2024-02-11,56,6,2,558.86,3.00,Web,Completado
+V1548,2024-04-07,38,10,1,406.42,17.00,Tienda Física,Completado
+V1549,2024-06-20,22,3,2,413.18,4.00,Tienda Física,Completado
+V1550,2024-12-12,77,3,2,859.35,29.00,Teléfono,Completado
+V1551,2024-11-05,21,12,3,713.80,17.00,Tienda Física,Completado
+V1552,2024-09-11,40,4,3,1118.39,16.00,Tienda Física,Devuelto
+V1553,2024-06-20,44,3,5,70.84,8.00,Teléfono,Devuelto
+V1554,2024-05-09,82,10,2,1137.26,3.00,Teléfono,Completado
+V1555,2024-06-19,74,11,3,1172.68,7.00,Teléfono,Pendiente
+V1556,2024-09-01,28,20,1,319.14,5.00,Teléfono,Completado
+V1556,2024-09-16,72,18,2,623.03,13.00,App Móvil,Completado
+V1558,2024-11-03,89,8,3,284.39,15.00,Web,Completado
+V1559,2024-09-19,88,16,3,502.16,14.00,Teléfono,Completado
+V1560,2024-10-26,40,13,4,789.94,20.00,Teléfono,Completado
+V1561,2024-06-02,4,8,1,778.29,18.00,Web,Pendiente
+V1562,2024-04-27,21,10,1,538.38,5.00,Tienda Física,Devuelto
+V1563,2024-05-24,39,18,5,761.86,29.00,Tienda Física,Devuelto
+V1564,2024-06-21,67,5,5,1096.94,2.00,Teléfono,Pendiente
+V1565,2024-08-24,85,20,1,396.02,29.00,Teléfono,Completado
+V1566,2024-08-01,68,7,3,1056.04,13.00,Teléfono,Completado
+V1567,2024-09-13,24,18,1,658.58,3.00,Web,Pendiente
+V1568,2024-04-20,69,20,3,1154.89,21.00,App Móvil,Completado
+V1569,2024-08-15,19,12,4,764.91,2.00,Tienda Física,Pendiente
+V1570,25/09/2024,96,13,-1,420.76,0.00,Web,Completado
+V1571,2024-10-08,32,5,5,749.82,20.00,Tienda Física,Completado
+V1572,2024-02-08,8,4,3,1038.91,1.00,Tienda Física,Completado
+V1573,2024-01-05,27,7,3,1035.65,12.00,Teléfono,Completado
+V1574,2024-08-03,93,2,5,465.67,22.00,Web,Completado
+V1575,2024-09-11,56,13,3,327.74,26.00,Teléfono,Completado
+V1576,2024-10-16,15,5,3,1243.91,26.00,App Móvil,Devuelto
+V1577,2024-08-06,70,6,4,452.62,16.00,Web,Devuelto
+V1578,2024-05-09,53,11,1,908.57,20.00,App Móvil,Completado
+V1579,2024-09-28,53,18,1,1252.70,17.00,Web,Completado
+V1580,07/08/2024,54,9,2,666.75,21.00,Tienda Física,Devuelto
+V1581,2024-02-17,41,16,1,751.92,12.00,Tienda Física,Pendiente
+V1582,2024-11-23,23,11,3,666.80,24.00,Tienda Física,Completado
+V1583,2024-12-08,69,7,4,643.34,0.00,Teléfono,Pendiente
+V1584,2024-09-04,35,17,1,1231.77,28.00,Web,Pendiente
+V1585,2024-08-07,96,16,5,311.91,14.00,Web,Completado
+V1586,2024-02-08,80,1,3,1075.42,5.00,App Móvil,Devuelto
+V1587,2024-03-12,6,3,1,229.80,19.00,Web,Completado
+V1588,2024-08-15,36,9,1,648.22,3.00,App Móvil,Completado
+V1589,2024-05-12,71,5,1,931.82,4.00,Tienda Física,Pendiente
+V1590,2024-08-01,61,7,4,1126.56,5.00,App Móvil,Completado
+V1591,2024-02-16,24,6,3,905.13,13.00,Web,Completado
+V1592,2024-09-27,40,1,4,502.11,4.00,Teléfono,Devuelto
+V1593,2024-12-21,20,14,1,1015.47,23.00,App Móvil,Completado
+V1594,2024-10-12,75,4,3,790.34,15.00,App Móvil,Completado
+V1595,2024-06-26,NULL,2,2,125.42,20.00,Teléfono,Completado
+V1596,2024-03-03,49,5,5,107.49,5.00,Web,Completado
+V1597,2024-05-11,36,3,1,153.14,15.00,Web,Devuelto
+V1598,2024-05-10,19,6,3,1024.61,11.00,App Móvil,Completado
+V1599,13/11/2024,28,1,3,193.07,18.00,Tienda Física,Completado
+V1600,2024-12-27,24,12,1,245.59,10.00,Web,Completado
+V1601,2024-03-16,78,12,5,1262.17,26.00,Tienda Física,Pendiente
+V1602,2024-09-12,14,3,1,1209.88,5.00,Teléfono,Pendiente
+V1603,2024-07-25,69,17,3,562.07,21.00,Teléfono,Completado
+V1604,2024-04-15,2,8,3,343.88,14.00,Web,Pendiente
+V1605,19/02/2024,73,17,4,74.95,29.00,App Móvil,Devuelto
+V1606,2024-10-24,42,2,3,667.72,16.00,App Móvil,Completado
+V1607,2024-04-19,36,6,2,22.55,6.00,Teléfono,Completado
+V1608,2024-01-12,NULL,18,2,-99.99,16.00,Teléfono,Completado
+V1609,2024-05-24,31,19,5,-99.99,24.00,Web,Completado
+V1610,2024-05-04,NULL,8,1,981.33,4.00,Teléfono,Completado
+V1611,2024-08-24,99,18,4,806.93,25.00,Tienda Física,Completado
+V1612,2024-09-27,71,20,3,62.41,26.00,Tienda Física,Completado
+V1613,2024-04-14,32,3,1,685.17,21.00,Tienda Física,Completado
+V1614,2024-06-17,40,1,1,345.11,2.00,Tienda Física,Completado
+V1615,2024-06-25,4,19,4,793.30,28.00,Tienda Física,Devuelto
+V1616,2024-07-15,8,18,3,940.11,29.00,Web,Pendiente
+V1617,2024-03-05,77,5,3,202.59,1.00,Tienda Física,Pendiente
+V1618,2024-02-16,18,8,3,258.52,11.00,Teléfono,Completado
+V1619,2024-01-10,99,14,2,438.30,30.00,Web,Completado
+V1620,2024-11-11,NULL,6,4,50.90,7.00,Web,Completado
+V1621,14/07/2024,72,6,2,48.22,6.00,App Móvil,Pendiente
+V1621,2024-12-21,17,14,3,932.78,13.00,Tienda Física,Completado
+V1623,2024-12-25,6,14,3,1163.05,7.00,Tienda Física,Devuelto
+V1624,2024-01-04,1,9,2,408.77,7.00,Tienda Física,Pendiente
+V1625,2024-07-03,22,15,3,976.79,21.00,App Móvil,Devuelto
+V1626,2024-08-01,91,5,3,1020.29,8.00,Web,Pendiente
+V1627,2024-08-14,35,19,3,1080.53,1.00,App Móvil,Completado
+V1628,2024-01-02,66,8,5,398.72,10.00,Tienda Física,Completado
+V1629,2024-05-02,95,14,5,152.50,26.00,Tienda Física,Pendiente
+V1630,2024-12-25,74,10,1,861.30,20.00,Web,Completado
+V1630,2024-02-22,26,14,1,608.04,7.00,Tienda Física,Completado
+V1632,2024-06-22,65,18,1,367.62,0.00,Teléfono,Devuelto
+V1633,2024-05-28,13,10,1,217.69,6.00,Tienda Física,Completado
+V1634,2024-12-06,NULL,1,1,969.73,26.00,App Móvil,Devuelto
+V1635,2024-03-04,65,4,1,90.60,19.00,Teléfono,Pendiente
+V1636,2024-10-20,11,16,3,27.04,26.00,Web,Completado
+V1637,2024-02-25,76,13,5,1017.07,28.00,App Móvil,Completado
+V1638,2024-11-23,7,15,3,845.94,26.00,Tienda Física,Completado
+V1639,2024-01-21,57,6,3,920.96,17.00,Teléfono,Pendiente
+V1640,2024-12-01,77,1,2,1229.69,17.00,Web,Pendiente
+V1641,2024-08-27,87,4,5,505.61,17.00,App Móvil,Devuelto
+V1642,2024-06-27,54,18,1,19.00,0.00,Tienda Física,Completado
+V1643,2024-08-28,22,13,3,1000.76,30.00,App Móvil,Completado
+V1644,2024-02-13,50,16,4,1102.52,0.00,Teléfono,Devuelto
+V1645,2024-11-22,89,5,5,1189.56,2.00,Tienda Física,Completado
+V1646,2024-12-04,19,2,1,22.44,30.00,Tienda Física,Completado
+V1647,2024-05-28,15,17,2,382.24,2.00,App Móvil,Completado
+V1648,2024-01-10,77,5,1,418.15,3.00,Tienda Física,Completado
+V1649,2024-07-16,92,8,4,531.52,21.00,Tienda Física,Completado
+V1650,2024-05-18,NULL,14,-1,991.76,8.00,App Móvil,Devuelto
+V1651,2024-09-27,16,4,2,424.03,4.00,Web,Devuelto
+V1652,2024-08-11,76,5,5,137.02,12.00,Web,Pendiente
+V1653,2024-08-06,20,9,3,962.21,13.00,Teléfono,Devuelto
+V1654,2024-03-02,4,9,1,608.36,24.00,Teléfono,Pendiente
+V1655,2024-11-25,8,6,4,1272.52,28.00,Teléfono,Completado
+V1656,2024-02-27,91,9,2,218.98,24.00,Teléfono,Pendiente
+V1657,2024-07-05,67,15,1,562.91,20.00,Teléfono,Completado
+V1658,2024-03-16,91,16,3,717.55,13.00,App Móvil,Completado
+V1659,2024-10-05,93,1,4,534.30,25.00,Tienda Física,Pendiente
+V1660,2024-09-13,8,1,3,345.02,21.00,App Móvil,Devuelto
+V1660,2024-04-19,42,7,4,342.01,21.00,Tienda Física,Devuelto
+V1662,2024-08-02,60,19,3,214.83,22.00,Web,Completado
+V1663,2024-09-09,27,6,2,276.05,5.00,App Móvil,Devuelto
+V1664,2024-02-04,48,14,4,165.69,5.00,Web,Completado
+V1665,2024-03-20,37,6,5,723.96,30.00,Web,Devuelto
+V1666,2024-10-01,23,18,2,1293.42,0.00,Web,Completado
+V1667,2024-03-22,10,1,5,102.17,29.00,App Móvil,Completado
+V1668,2024-07-07,44,15,1,265.79,5.00,Tienda Física,Completado
+V1669,2024-07-19,57,18,3,568.87,0.00,App Móvil,Pendiente
+V1670,2024-01-24,34,11,3,800.45,3.00,App Móvil,Pendiente
+V1671,2024-04-05,98,13,5,216.48,7.00,Tienda Física,Completado
+V1672,2024-05-25,17,15,4,843.19,27.00,App Móvil,Pendiente
+V1672,2024-11-10,63,18,5,593.91,13.00,Tienda Física,Completado
+V1674,2024-07-24,53,4,1,713.88,18.00,App Móvil,Pendiente
+V1675,2024-01-06,48,9,3,317.27,17.00,Web,Pendiente
+V1676,2024-04-06,25,12,2,-99.99,2.00,Web,Completado
+V1677,2024-06-21,8,2,2,375.95,7.00,Teléfono,Pendiente
+V1678,2024-09-27,89,6,5,1010.74,9.00,App Móvil,Devuelto
+V1679,2024-03-19,NULL,8,3,965.14,3.00,App Móvil,Completado
+V1680,2024-05-03,57,20,5,1180.90,4.00,Web,Completado
+V1681,2024-03-08,10,1,3,368.43,12.00,App Móvil,Pendiente
+V1682,2024-05-21,58,8,1,243.25,3.00,Teléfono,Completado
+V1683,2024-04-24,36,9,2,666.22,12.00,Web,Completado
+V1684,2024-12-01,58,18,2,746.70,28.00,Tienda Física,Completado
+V1685,2024-03-09,14,9,2,467.47,6.00,App Móvil,Completado
+V1686,2024-10-21,7,9,4,772.75,14.00,App Móvil,Completado
+V1687,2024-12-24,12,11,2,338.14,22.00,Web,Pendiente
+V1688,2024-03-24,NULL,19,4,566.53,6.00,App Móvil,Completado
+V1689,2024-03-19,46,18,5,224.05,21.00,Tienda Física,Devuelto
+V1690,2024-05-02,65,18,3,694.22,5.00,Tienda Física,Devuelto
+V1691,2024-12-26,23,19,-1,523.29,24.00,App Móvil,Completado
+V1692,2024-05-07,41,6,1,515.41,5.00,Tienda Física,Completado
+V1693,2024-02-18,85,6,4,1148.97,17.00,Teléfono,Completado
+V1694,2024-10-25,2,10,2,326.93,18.00,App Móvil,Pendiente
+V1694,26/01/2024,54,11,4,538.78,26.00,Web,Pendiente
+V1696,2024-06-14,37,3,1,802.73,18.00,App Móvil,Completado
+V1697,2024-06-25,18,1,4,1235.03,22.00,Web,Devuelto
+V1698,2024-01-17,5,2,3,1201.27,15.00,Teléfono,Completado
+V1699,2024-07-10,46,9,-1,304.47,13.00,Web,Devuelto
+V1700,2024-07-22,15,20,2,157.92,8.00,Tienda Física,Completado
+V1701,2024-07-10,13,7,3,381.14,14.00,App Móvil,Devuelto
+V1702,2024-08-22,62,20,1,903.39,9.00,App Móvil,Pendiente
+V1702,2024-01-27,9,3,3,720.12,26.00,Teléfono,Pendiente
+V1704,2024-10-19,24,9,2,292.76,2.00,Teléfono,Completado
+V1705,2024-04-09,26,1,4,588.74,5.00,Tienda Física,Completado
+V1706,2024-09-12,98,7,5,372.33,16.00,Teléfono,Completado
+V1707,21/02/2024,77,9,5,817.31,5.00,Web,Devuelto
+V1708,2024-12-09,78,18,-1,760.20,2.00,Tienda Física,Devuelto
+V1709,2024-01-10,53,9,3,661.69,8.00,App Móvil,Devuelto
+V1710,2024-01-13,97,15,3,340.77,4.00,Teléfono,Completado
+V1711,2024-07-18,9,17,3,122.40,23.00,Web,Completado
+V1712,2024-03-15,74,15,1,407.40,20.00,Teléfono,Completado
+V1713,2024-05-08,55,14,1,329.89,18.00,App Móvil,Completado
+V1714,2024-01-13,28,18,4,1030.98,29.00,App Móvil,Completado
+V1715,2024-12-06,61,15,3,802.46,16.00,Teléfono,Completado
+V1716,2024-04-17,6,6,2,273.61,22.00,Teléfono,Devuelto
+V1717,2024-01-24,82,5,1,831.47,26.00,Web,Devuelto
+V1718,2024-01-09,98,1,1,527.90,13.00,Teléfono,Completado
+V1719,2024-03-27,98,6,1,1227.12,24.00,Web,Pendiente
+V1720,2024-09-06,54,1,2,311.06,17.00,Teléfono,Completado
+V1721,2024-10-09,21,3,5,1240.25,21.00,App Móvil,Completado
+V1722,2024-05-22,3,1,3,797.54,12.00,App Móvil,Completado
+V1723,2024-10-11,1,18,5,1246.58,29.00,Tienda Física,Completado
+V1724,2024-01-23,87,17,1,705.02,27.00,Web,Devuelto
+V1725,2024-11-13,29,2,3,690.74,3.00,Teléfono,Completado
+V1726,2024-10-24,84,2,3,-99.99,3.00,Teléfono,Completado
+V1727,2024-10-05,58,3,2,821.54,14.00,App Móvil,Devuelto
+V1728,2024-03-17,71,1,3,1096.76,21.00,Web,Devuelto
+V1729,2024-03-17,44,3,2,612.34,13.00,Web,Devuelto
+V1730,2024-10-22,50,18,2,533.93,1.00,App Móvil,Completado
+V1731,2024-04-20,97,9,4,1172.75,6.00,Tienda Física,Pendiente
+V1731,2024-07-21,43,10,4,114.78,25.00,App Móvil,Completado
+V1733,2024-03-22,77,15,-1,1204.58,11.00,App Móvil,Completado
+V1734,2024-03-18,52,1,1,495.97,4.00,Tienda Física,Completado
+V1735,2024-07-11,89,17,3,910.94,24.00,Web,Pendiente
+V1736,2024-08-26,87,17,-1,526.14,17.00,App Móvil,Completado
+V1737,2024-06-28,64,7,3,928.87,30.00,App Móvil,Completado
+V1738,2024-07-02,78,19,5,765.05,9.00,Teléfono,Completado
+V1739,2024-03-24,78,1,2,539.84,12.00,Teléfono,Devuelto
+V1740,2024-02-15,53,20,3,1280.99,21.00,App Móvil,Pendiente
+V1741,2024-12-20,32,17,5,1126.06,14.00,Teléfono,Devuelto
+V1742,2024-10-06,2,9,2,232.74,28.00,App Móvil,Completado
+V1743,2024-06-07,98,3,2,529.16,9.00,Tienda Física,Completado
+V1744,2024-11-22,19,8,1,403.40,27.00,Web,Completado
+V1745,2024-12-19,3,18,5,206.47,15.00,App Móvil,Completado
+V1746,2024-10-20,86,10,2,870.60,29.00,Web,Completado
+V1747,2024-10-23,24,14,2,1212.91,19.00,Web,Pendiente
+V1748,2024-05-18,73,12,5,1272.91,12.00,App Móvil,Completado
+V1749,2024-02-16,1,11,4,1218.02,15.00,App Móvil,Completado
+V1750,2024-01-10,63,16,2,1254.03,21.00,Tienda Física,Devuelto
+V1751,2024-02-01,26,14,1,1262.18,2.00,App Móvil,Completado
+V1752,2024-03-23,75,15,1,675.17,1.00,App Móvil,Completado
+V1753,2024-12-06,40,16,4,795.52,13.00,Web,Devuelto
+V1754,2024-12-18,29,16,1,1151.46,13.00,Tienda Física,Completado
+V1755,2024-10-03,89,6,3,906.65,27.00,Tienda Física,Completado
+V1755,2024-05-12,5,12,1,466.68,17.00,Web,Completado
+V1757,2024-06-27,80,2,3,869.66,20.00,Teléfono,Devuelto
+V1758,2024-01-02,2,1,3,161.23,24.00,App Móvil,Pendiente
+V1759,2024-12-18,70,2,2,517.82,7.00,Tienda Física,Pendiente
+V1760,2024-09-13,89,6,4,26.06,19.00,Tienda Física,Completado
+V1761,2024-07-10,27,7,2,548.61,19.00,Teléfono,Completado
+V1762,28/05/2024,7,18,4,662.21,15.00,Web,Pendiente
+V1763,2024-03-02,77,10,1,942.52,27.00,App Móvil,Completado
+V1764,2024-02-07,50,2,1,365.62,10.00,App Móvil,Devuelto
+V1765,2024-04-06,84,6,3,1040.35,4.00,Web,Completado
+V1766,2024-04-20,61,2,3,369.29,27.00,App Móvil,Completado
+V1767,2024-02-15,96,14,5,950.66,28.00,Teléfono,Devuelto
+V1768,2024-07-05,42,1,5,13.58,4.00,Teléfono,Completado
+V1769,2024-12-18,63,17,4,-99.99,12.00,Web,Completado
+V1770,2024-01-13,31,3,1,176.75,20.00,Teléfono,Completado
+V1771,2024-01-20,28,8,5,222.73,20.00,Web,Completado
+V1772,05/06/2024,21,12,4,743.27,7.00,Web,Pendiente
+V1773,2024-11-27,7,12,5,181.63,29.00,Teléfono,Completado
+V1774,2024-11-11,81,20,2,378.72,9.00,Tienda Física,Completado
+V1775,2024-04-17,81,7,5,458.74,9.00,Tienda Física,Completado
+V1776,2024-07-13,88,14,1,648.60,12.00,Web,Completado
+V1777,2024-07-04,40,5,1,392.27,24.00,Teléfono,Devuelto
+V1778,2024-01-05,9,1,3,493.05,2.00,Teléfono,Completado
+V1779,2024-11-24,64,2,3,457.45,11.00,App Móvil,Completado
+V1780,2024-05-10,42,12,5,925.46,6.00,Web,Completado
+V1781,2024-12-15,59,18,1,1212.80,12.00,Teléfono,Completado
+V1782,2024-12-13,50,16,5,1146.63,8.00,Teléfono,Devuelto
+V1783,2024-09-01,99,3,2,905.34,17.00,Tienda Física,Completado
+V1784,2024-01-26,21,5,3,322.05,22.00,Teléfono,Completado
+V1785,2024-11-05,52,8,1,733.27,24.00,App Móvil,Devuelto
+V1786,2024-08-13,24,6,4,315.42,7.00,Tienda Física,Completado
+V1787,2024-01-05,74,6,1,805.73,16.00,Tienda Física,Completado
+V1788,2024-03-07,10,16,5,794.46,10.00,Tienda Física,Completado
+V1789,2024-06-27,50,3,4,743.23,6.00,App Móvil,Completado
+V1790,2024-01-01,37,5,2,247.75,29.00,App Móvil,Devuelto
+V1791,2024-08-15,10,10,5,53.56,23.00,Teléfono,Completado
+V1792,2024-08-01,31,10,1,414.02,4.00,Tienda Física,Completado
+V1792,27/12/2024,91,14,1,649.92,15.00,Tienda Física,Pendiente
+V1794,2024-03-14,73,13,4,27.79,6.00,Tienda Física,Devuelto
+V1795,2024-05-14,58,7,5,766.20,18.00,Teléfono,Pendiente
+V1796,2024-09-23,10,11,5,770.17,26.00,Tienda Física,Completado
+V1797,2024-05-20,19,19,4,174.55,8.00,Teléfono,Completado
+V1798,2024-03-04,91,4,5,106.27,10.00,Tienda Física,Pendiente
+V1799,2024-06-08,NULL,6,4,911.73,4.00,App Móvil,Pendiente
+V1800,2024-09-23,39,16,2,932.52,2.00,App Móvil,Completado
+V1801,2024-04-15,62,2,5,384.26,12.00,Web,Completado
+V1802,2024-12-24,52,13,5,1264.48,0.00,Tienda Física,Pendiente
+V1803,2024-07-22,100,20,2,708.63,27.00,Teléfono,Completado
+V1804,2024-04-13,70,4,2,505.61,13.00,Tienda Física,Completado
+V1805,2024-06-24,36,12,5,425.99,28.00,Teléfono,Completado
+V1806,2024-02-06,1,14,-1,585.87,25.00,App Móvil,Completado
+V1807,2024-11-02,46,9,1,1160.39,2.00,Teléfono,Completado
+V1808,2024-01-05,26,11,5,31.92,26.00,Teléfono,Completado
+V1809,2024-12-03,53,7,5,1218.23,16.00,Teléfono,Completado
+V1810,2024-03-02,7,9,5,1278.22,23.00,Web,Completado
+V1811,2024-05-22,56,19,5,635.38,28.00,Teléfono,Completado
+V1812,2024-05-11,15,2,4,689.35,14.00,App Móvil,Completado
+V1813,2024-07-25,66,8,1,652.76,18.00,Tienda Física,Completado
+V1814,2024-06-19,6,9,4,-99.99,8.00,App Móvil,Completado
+V1814,2024-04-03,98,7,5,1095.58,27.00,Tienda Física,Completado
+V1816,2024-01-08,86,4,3,603.76,21.00,Tienda Física,Completado
+V1817,2024-09-14,88,5,2,656.11,26.00,Tienda Física,Pendiente
+V1818,2024-07-23,14,14,2,998.72,0.00,Tienda Física,Pendiente
+V1819,2024-07-23,59,15,4,676.10,6.00,Web,Devuelto
+V1820,2024-07-06,83,3,1,1276.43,14.00,App Móvil,Completado
+V1821,2024-03-13,73,5,5,1088.41,7.00,App Móvil,Devuelto
+V1822,2024-12-05,58,16,5,205.44,21.00,Web,Completado
+V1823,2024-12-27,41,18,5,587.95,8.00,Teléfono,Devuelto
+V1824,2024-10-11,57,18,3,775.42,17.00,Web,Devuelto
+V1825,2024-12-07,75,17,4,729.60,19.00,Teléfono,Completado
+V1826,2024-07-27,71,1,4,39.48,21.00,Teléfono,Devuelto
+V1827,2024-02-05,14,18,5,1106.14,28.00,Web,Completado
+V1828,2024-10-21,50,16,1,182.62,0.00,Teléfono,Devuelto
+V1829,2024-12-25,16,18,5,630.55,4.00,Teléfono,Pendiente
+V1830,2024-10-08,66,2,4,793.64,7.00,Tienda Física,Completado
+V1831,2024-07-16,53,15,2,256.40,0.00,Teléfono,Devuelto
+V1832,2024-04-24,85,11,2,434.76,14.00,Web,Completado
+V1833,2024-03-21,78,2,2,927.07,9.00,Tienda Física,Pendiente
+V1834,2024-09-07,9,5,4,850.31,29.00,App Móvil,Completado
+V1835,2024-01-07,15,2,4,1011.61,18.00,Teléfono,Devuelto
+V1836,2024-10-15,19,17,3,819.56,9.00,Tienda Física,Devuelto
+V1837,2024-08-19,NULL,10,2,556.00,26.00,Web,Completado
+V1838,2024-07-07,62,19,4,278.72,30.00,Teléfono,Completado
+V1839,2024-08-23,91,7,4,666.67,22.00,Web,Completado
+V1840,2024-10-27,91,3,2,302.53,12.00,Tienda Física,Completado
+V1841,2024-09-12,32,10,4,611.87,25.00,Teléfono,Devuelto
+V1842,2024-12-09,45,16,5,375.63,8.00,Web,Devuelto
+V1843,15/02/2024,NULL,18,2,867.08,2.00,Tienda Física,Completado
+V1844,2024-04-26,86,16,1,339.14,25.00,Teléfono,Completado
+V1845,2024-01-24,93,7,5,867.12,24.00,Web,Completado
+V1846,2024-07-28,96,7,5,1066.73,13.00,Teléfono,Devuelto
+V1847,2024-08-04,54,13,1,-99.99,29.00,App Móvil,Completado
+V1848,2024-03-26,17,7,2,769.01,23.00,Teléfono,Devuelto
+V1849,2024-09-08,80,5,1,593.52,20.00,Tienda Física,Completado
+V1850,2024-07-04,NULL,13,2,462.10,29.00,Tienda Física,Devuelto
+V1851,2024-05-05,7,3,4,979.57,18.00,Tienda Física,Devuelto
+V1852,2024-10-21,21,3,4,494.56,9.00,Web,Completado
+V1853,2024-04-28,71,7,2,441.53,26.00,Tienda Física,Completado
+V1854,2024-11-09,19,8,5,11.02,30.00,App Móvil,Completado
+V1855,2024-05-12,90,3,4,1080.00,3.00,Tienda Física,Pendiente
+V1855,2024-08-17,41,11,2,20.42,9.00,App Móvil,Devuelto
+V1857,2024-08-21,25,18,5,657.64,15.00,App Móvil,Completado
+V1858,2024-05-07,9,1,4,542.19,15.00,Web,Pendiente
+V1859,04/08/2024,81,2,4,436.56,13.00,Web,Completado
+V1859,2024-07-27,93,2,3,968.53,1.00,App Móvil,Completado
+V1861,2024-01-06,43,5,3,34.34,5.00,Tienda Física,Completado
+V1862,2024-02-10,NULL,19,1,107.25,18.00,App Móvil,Completado
+V1863,2024-02-28,27,2,5,185.03,1.00,Tienda Física,Completado
+V1864,2024-10-05,48,2,1,865.60,27.00,Web,Completado
+V1865,2024-04-09,74,4,2,479.07,25.00,App Móvil,Completado
+V1866,2024-04-24,53,10,3,402.52,24.00,Tienda Física,Pendiente
+V1867,2024-08-14,75,19,4,234.29,30.00,Tienda Física,Completado
+V1868,2024-07-25,81,12,2,748.97,5.00,Teléfono,Completado
+V1869,2024-06-13,89,19,4,531.53,27.00,Web,Completado
+V1870,2024-08-25,48,4,5,1191.80,8.00,Teléfono,Completado
+V1871,2024-04-08,48,13,4,1234.17,13.00,Tienda Física,Completado
+V1872,2024-06-07,90,11,2,1146.10,23.00,App Móvil,Completado
+V1873,2024-05-07,50,6,5,143.20,20.00,Teléfono,Devuelto
+V1874,2024-04-24,42,8,3,433.80,21.00,Web,Devuelto
+V1875,2024-02-13,73,3,2,980.15,13.00,Web,Completado
+V1876,2024-04-22,51,8,5,906.08,0.00,Teléfono,Completado
+V1877,2024-08-05,22,16,1,363.29,30.00,Web,Pendiente
+V1878,2024-03-13,16,10,1,523.72,25.00,Teléfono,Devuelto
+V1879,2024-03-11,96,13,2,916.27,6.00,App Móvil,Pendiente
+V1880,2024-02-15,76,19,3,-99.99,8.00,Web,Completado
+V1881,2024-03-21,92,1,4,538.90,13.00,App Móvil,Completado
+V1882,2024-06-08,50,8,3,746.87,18.00,Tienda Física,Pendiente
+V1883,2024-01-25,30,16,3,1193.76,21.00,App Móvil,Completado
+V1884,2024-09-26,73,14,3,90.08,15.00,App Móvil,Completado
+V1885,2024-02-09,52,3,-1,854.24,24.00,Web,Completado
+V1886,2024-05-21,5,4,5,548.23,12.00,Web,Completado
+V1887,20/10/2024,16,10,2,1164.96,17.00,Tienda Física,Completado
+V1888,2024-01-07,8,19,5,134.06,3.00,App Móvil,Pendiente
+V1889,2024-07-02,13,4,1,159.65,18.00,Tienda Física,Completado
+V1890,2024-03-10,1,4,5,855.21,4.00,Teléfono,Completado
+V1891,2024-06-05,10,12,5,572.62,15.00,Teléfono,Completado
+V1892,2024-07-07,11,13,4,1262.11,3.00,Tienda Física,Completado
+V1893,2024-04-21,7,14,2,442.81,19.00,Teléfono,Completado
+V1894,2024-07-03,45,3,3,856.22,0.00,App Móvil,Completado
+V1895,2024-05-16,91,12,5,801.52,13.00,Teléfono,Pendiente
+V1896,2024-05-17,29,11,1,772.19,13.00,Teléfono,Completado
+V1897,2024-11-13,65,3,2,247.66,14.00,App Móvil,Devuelto
+V1898,2024-07-05,47,3,4,624.57,9.00,Tienda Física,Completado
+V1899,2024-04-01,83,17,4,346.27,14.00,Web,Completado
+V1900,2024-01-21,70,5,3,1047.43,17.00,App Móvil,Completado
+V1901,2024-08-14,15,6,2,194.24,17.00,App Móvil,Completado
+V1902,2024-01-18,20,1,3,772.46,8.00,Web,Completado
+V1903,2024-12-25,15,1,1,1217.46,26.00,Tienda Física,Completado
+V1903,2024-06-25,22,14,5,1201.36,9.00,Web,Completado
+V1905,2024-08-18,60,1,1,707.18,28.00,Tienda Física,Completado
+V1906,2024-10-10,43,17,1,1134.35,24.00,Web,Completado
+V1907,2024-05-16,37,18,2,236.12,29.00,App Móvil,Completado
+V1908,2024-07-08,72,4,1,303.27,21.00,App Móvil,Completado
+V1909,2024-04-27,92,11,2,529.22,26.00,Tienda Física,Pendiente
+V1910,2024-06-12,76,1,1,368.95,26.00,Teléfono,Pendiente
+V1910,2024-07-19,46,3,5,710.76,23.00,Web,Devuelto
+V1912,2024-06-14,97,15,4,117.06,13.00,Web,Completado
+V1913,2024-07-22,71,16,3,36.44,23.00,Teléfono,Pendiente
+V1914,2024-10-06,38,11,4,653.58,25.00,Web,Pendiente
+V1915,2024-05-22,33,15,3,999.16,22.00,App Móvil,Completado
+V1916,2024-02-24,51,19,3,416.77,29.00,Web,Devuelto
+V1917,2024-03-27,2,7,2,89.25,7.00,App Móvil,Pendiente
+V1918,2024-06-22,29,13,3,1198.89,7.00,Web,Completado
+V1919,2024-01-27,24,10,5,580.98,30.00,App Móvil,Pendiente
+V1920,2024-03-27,53,6,2,473.35,28.00,Teléfono,Devuelto
+V1921,2024-10-07,1,4,2,979.47,26.00,App Móvil,Pendiente
+V1922,17/03/2024,46,2,-1,549.20,3.00,App Móvil,Completado
+V1923,2024-04-12,63,6,1,-99.99,22.00,Tienda Física,Devuelto
+V1924,2024-02-13,49,12,3,92.55,19.00,Tienda Física,Completado
+V1925,2024-12-15,19,7,3,453.93,4.00,App Móvil,Completado
+V1926,2024-07-21,69,8,3,383.62,14.00,Web,Completado
+V1927,2024-10-10,87,14,1,874.40,13.00,Teléfono,Completado
+V1928,2024-01-12,98,11,2,752.39,15.00,Web,Devuelto
+V1929,2024-11-03,20,15,1,514.12,0.00,Teléfono,Devuelto
+V1930,2024-11-14,20,5,4,468.90,12.00,Tienda Física,Pendiente
+V1931,2024-06-14,11,8,2,258.41,14.00,Tienda Física,Completado
+V1932,2024-10-25,20,17,1,344.95,27.00,Teléfono,Devuelto
+V1933,2024-10-07,69,16,1,724.33,13.00,Tienda Física,Pendiente
+V1934,2024-02-11,18,13,1,870.82,25.00,Tienda Física,Completado
+V1935,2024-12-14,57,16,2,485.75,5.00,Tienda Física,Completado
+V1936,2024-06-08,63,20,3,415.08,15.00,Teléfono,Completado
+V1937,2024-09-15,21,10,5,484.21,13.00,App Móvil,Completado
+V1938,2024-01-14,54,2,5,1117.79,27.00,Teléfono,Completado
+V1939,2024-08-14,30,9,1,763.76,27.00,App Móvil,Completado
+V1940,2024-03-19,85,16,1,1025.77,14.00,Web,Completado
+V1941,2024-06-16,18,7,5,855.52,7.00,App Móvil,Completado
+V1942,2024-05-15,19,2,2,953.17,29.00,Tienda Física,Completado
+V1943,2024-02-23,99,5,1,535.03,27.00,Teléfono,Completado
+V1944,2024-01-04,20,17,1,938.85,29.00,Tienda Física,Completado
+V1945,2024-07-27,70,1,2,592.25,30.00,App Móvil,Pendiente
+V1946,2024-10-13,11,9,4,-99.99,19.00,Tienda Física,Devuelto
+V1947,05/10/2024,54,12,1,252.26,24.00,Web,Pendiente
+V1948,12/04/2024,1,17,3,151.54,22.00,Web,Pendiente
+V1949,2024-01-07,74,2,1,833.09,8.00,App Móvil,Completado
+V1950,2024-06-13,10,17,3,828.25,20.00,App Móvil,Devuelto
+V1951,2024-05-15,26,13,1,530.28,9.00,Teléfono,Completado
+V1952,2024-08-27,5,4,5,1156.26,12.00,App Móvil,Devuelto
+V1953,2024-12-04,67,3,4,677.39,18.00,Teléfono,Devuelto
+V1954,2024-08-12,26,11,2,624.67,27.00,Web,Completado
+V1955,2024-09-07,83,18,5,432.02,11.00,App Móvil,Completado
+V1956,2024-04-08,98,15,3,526.23,28.00,Teléfono,Completado
+V1957,2024-09-02,35,7,4,790.13,0.00,App Móvil,Pendiente
+V1958,2024-06-07,23,9,4,732.63,10.00,Web,Completado
+V1958,2024-12-23,67,18,3,1259.08,14.00,App Móvil,Completado
+V1960,2024-09-19,93,6,4,298.65,30.00,Teléfono,Devuelto
+V1961,2024-08-15,15,16,5,421.56,20.00,Teléfono,Completado
+V1962,2024-01-25,NULL,9,2,1077.19,4.00,App Móvil,Completado
+V1963,2024-11-10,7,16,4,902.34,3.00,Teléfono,Completado
+V1964,2024-11-19,49,15,5,1005.73,13.00,Tienda Física,Completado
+V1965,2024-10-20,31,12,3,-99.99,4.00,App Móvil,Completado
+V1966,2024-03-22,26,3,5,905.98,18.00,Web,Completado
+V1967,2024-04-20,47,11,4,553.52,15.00,Web,Completado
+V1968,2024-06-02,9,13,2,49.64,11.00,App Móvil,Completado
+V1969,2024-08-11,27,3,3,930.71,19.00,App Móvil,Completado
+V1970,2024-05-19,33,10,5,1280.59,21.00,App Móvil,Completado
+V1971,2024-01-07,64,10,4,198.67,12.00,Tienda Física,Completado
+V1972,2024-10-06,17,5,1,899.08,0.00,Teléfono,Completado
+V1973,2024-02-10,3,5,5,997.74,15.00,Web,Devuelto
+V1974,2024-11-07,90,7,2,552.84,12.00,App Móvil,Completado
+V1975,2024-02-02,7,4,5,95.10,23.00,Web,Completado
+V1976,2024-09-02,30,6,3,711.44,19.00,Web,Pendiente
+V1977,08/12/2024,29,6,4,322.75,17.00,Web,Pendiente
+V1978,2024-02-05,55,15,3,1126.13,28.00,Tienda Física,Devuelto
+V1979,2024-01-28,10,7,1,460.02,21.00,App Móvil,Completado
+V1980,2024-10-14,58,4,3,132.12,23.00,Tienda Física,Completado
+V1981,2024-11-14,53,16,3,987.13,13.00,Teléfono,Completado
+V1982,2024-09-16,17,14,5,289.60,17.00,Tienda Física,Completado
+V1983,2024-02-24,82,14,4,215.00,14.00,Web,Pendiente
+V1984,2024-12-23,11,18,3,719.88,30.00,Web,Devuelto
+V1985,2024-05-19,73,5,2,813.01,13.00,Tienda Física,Pendiente
+V1986,2024-08-13,25,3,3,696.54,29.00,Tienda Física,Completado
+V1987,2024-08-04,43,19,5,100.26,30.00,Tienda Física,Devuelto
+V1988,2024-06-26,11,12,3,60.80,24.00,Web,Completado
+V1989,2024-12-20,91,12,5,733.92,20.00,Teléfono,Completado
+V1990,2024-11-08,76,1,1,1141.57,2.00,Teléfono,Completado
+V1991,2024-08-09,3,7,5,1294.15,13.00,App Móvil,Completado
+V1991,18/11/2024,6,5,-1,834.23,25.00,Tienda Física,Completado
+V1993,2024-07-21,90,10,4,615.75,0.00,Tienda Física,Devuelto
+V1994,2024-12-03,40,16,5,536.33,8.00,Web,Devuelto
+V1995,2024-09-16,39,13,3,436.10,20.00,Teléfono,Pendiente
+V1996,2024-09-22,66,8,3,1024.65,21.00,Tienda Física,Pendiente
+V1997,2024-07-21,64,1,4,677.68,27.00,Teléfono,Devuelto
+V1998,2024-06-17,78,20,2,849.07,17.00,App Móvil,Completado
+V1999,2024-05-08,77,10,5,40.68,10.00,Web,Completado
+V2000,2024-12-02,52,20,1,264.23,24.00,App Móvil,Pendiente

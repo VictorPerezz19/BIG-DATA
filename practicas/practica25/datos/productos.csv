@@ -1,0 +1,21 @@
+producto_id,nombre,categoria,precio_base,stock,proveedor
+1,Bicicleta Estática Domyos,Deportes,299.99,286,Proveedor_1
+2,Mancuernas Ajustables 20kg,Deportes,79.99,497,Proveedor_6
+3,Esterilla de Yoga Premium,Deportes,39.99,124,Proveedor_2
+4,Zapatillas Running Nike,Deportes,119.99,409,Proveedor_1
+5,Casco Ciclismo Scott Supra,Deportes,89.99,396,Proveedor_1
+6,Smartphone Samsung Galaxy A54,Electrónica,349.99,496,Proveedor_4
+7,Auriculares Sony WH-1000XM5,Electrónica,279.99,112,Proveedor_1
+8,Tablet iPad Air,Electrónica,699.99,328,Proveedor_3
+9,Smartwatch Garmin Venu 2,Electrónica,299.99,132,Proveedor_3
+10,Portátil Lenovo IdeaPad,Electrónica,549.99,252,Proveedor_2
+11,Robot aspirador iRobot Roomba,Hogar,299.99,298,Proveedor_4
+12,Cafetera DeLonghi Magnifica,Hogar,449.99,248,Proveedor_5
+13,Freidora de Aire Philips,Hogar,89.99,402,Proveedor_6
+14,Purificador de Aire Dyson,Hogar,499.99,95,Proveedor_10
+15,Robot de Cocina Thermomix TM6,Hogar,1299.99,320,Proveedor_2
+16,Chaqueta The North Face,Moda,179.99,408,Proveedor_3
+17,Mochila Samsonite Guardit,Moda,89.99,169,Proveedor_2
+18,Gafas Ray-Ban Aviator,Moda,149.99,306,Proveedor_1
+19,Reloj Casio G-Shock,Moda,109.99,485,Proveedor_5
+20,Bolso Loewe Puzzle Mini,Moda,1450.0,304,Proveedor_7

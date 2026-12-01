@@ -17,9 +17,3 @@ BIG-DATA/
 | [practicas](practicas/) | Prácticas de Scala, SQL, Python, Azure, Hadoop, Spark, PySpark, Databricks y Fabric, entre otras. |
 | [laboratorios](laboratorios/) | Laboratorios de [DP-750](laboratorios/DP750/) y de [DP-800](laboratorios/DP800/). |
 
-## Convención de nombres
-
-- Prácticas: `Practica-NN-Titulo`, con el número de dos dígitos y el título del enunciado, sin acentos ni espacios.
-- Laboratorios: `labNN-DPXXX`, por ejemplo `lab05-DP750` o `lab05-DP800`.
-
-Cada práctica y cada laboratorio funciona como un mini repositorio: lleva su propio README y sus propios ficheros.

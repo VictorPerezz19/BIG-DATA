@@ -1,0 +1,7 @@
+# Conclusiones para dirección – NébulaPlay (Práctica 26)
+
+**¿Compensó la subida de precio del plan Estándar (marzo 2026)?**
+Sí, con matices. El ARPU del plan Estándar pasó de ~10 € a ~12 € y el MRR subió de 80.454 € (feb-26) a 88.953 € (mar-26), manteniéndose en ~89.000 € en abril y mayo (88.583 € y 89.159 €), y llegó a 93.655 € en agosto. A cambio, las bajas mensuales pasaron de ~343 de media (dic–feb: 349, 335, 345) a ~502 (mar–may: 503, 523, 479), es decir ~160 bajas extra al mes (~480 en el trimestre), y el churn medio subió del 4,25 % (feb) al 6,03 % (mar). Aun así, el MRR ganado (≈ +8.500 €/mes) supera con holgura el MRR perdido por esas bajas extra, de modo que la subida compensó en ingresos; el coste es un mayor desgaste de la base que conviene frenar.
+
+**¿Qué hacer con los 843 clientes de riesgo alto?**
+El modelo ganador (GBT: AUC-ROC 0,843, AUC-PR 0,273, lift top 10 % = 4,85, recall 0,74) identifica 843 clientes de riesgo alto que representan ≈ 8,3 mil € de MRR en riesgo. Plan de acción: (1) priorizar por probabilidad de baja y actuar primero sobre el decil superior, donde el modelo concentra ~4,9 veces más bajas que el azar; (2) retención proactiva en 30 días: oferta o descuento temporal para los de plan Estándar sensibles al precio y recomendaciones de contenido para los de pocas horas/días sin sesión; (3) resolver ya los pagos fallidos (reintento y aviso de método de pago); (4) medir con un grupo de control y reentrenar el modelo mensualmente.

@@ -1,0 +1,24 @@
+[
+  {
+    "modelo":"Regresión logística",
+    "auc_roc":0.821,
+    "auc_pr":0.215,
+    "precision":0.122,
+    "recall":0.78,
+    "f1":0.211,
+    "precision_top10":0.2,
+    "recall_top10":0.41,
+    "lift_top10":4.104
+  },
+  {
+    "modelo":"GBT",
+    "auc_roc":0.843,
+    "auc_pr":0.273,
+    "precision":0.14,
+    "recall":0.74,
+    "f1":0.236,
+    "precision_top10":0.237,
+    "recall_top10":0.485,
+    "lift_top10":4.854
+  }
+]
